@@ -137,23 +137,17 @@
 [주석 번역 Groc 적용 버전](http://zziuni.github.io/backbone.js-kr/backbone.html) - 원문 : [Backbone.js](http://backbonejs.org/)
 
 
-[Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html)
- - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
+[Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
 
-[Parse: 로그인과 가입 뷰](http://www.appilogue.kr/2844416)
- - 원문 : [Login and Signup Views](https://www.parse.com/tutorials/login-and-signup-views)
+[Parse: 로그인과 가입 뷰](http://www.appilogue.kr/2844416) - 원문 : [Login and Signup Views](https://www.parse.com/tutorials/login-and-signup-views)
 
-[Parse를 사용하여 JavaScript로 만드는 Todo 앱](http://www.appilogue.kr/2844436)
- - 원문 : [Todo App with JavaScript](https://www.parse.com/tutorials/todo-app-with-javascript)
+[Parse를 사용하여 JavaScript로 만드는 Todo 앱](http://www.appilogue.kr/2844436) - 원문 : [Todo App with JavaScript](https://www.parse.com/tutorials/todo-app-with-javascript)
 
-[javascript 성능향상을 위한 10가지 팁](http://nodejs-kr.org/insidejs/archives/522)
- - 원문 : [10 Javascript Performance Boosting Tips from Nicholas Zakas](http://jonraasch.com/blog/10-javascript-performance-boosting-tips-from-nicholas-zakas)
+[javascript 성능향상을 위한 10가지 팁](http://nodejs-kr.org/insidejs/archives/522) - 원문 : [10 Javascript Performance Boosting Tips from Nicholas Zakas](http://jonraasch.com/blog/10-javascript-performance-boosting-tips-from-nicholas-zakas)
 
-[asm.js : 컴파일러를 위한 low level, 고도로 최적화 가능한 JavaScript의 서브셋](http://atconsole.com/2013/04/04/%EB%B2%88%EC%97%AD-asm-js-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-low-level-%EA%B3%A0%EB%8F%84%EB%A1%9C-%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B0%80%EB%8A%A5%ED%95%9C-javascript/)
- - 원문 : [asm.js: A Low Level, Highly Optimizable Subset of JavaScript for Compilers](http://badassjs.com/post/43420901994/asm-js-a-low-level-highly-optimizable-subset-of)
+[asm.js : 컴파일러를 위한 low level, 고도로 최적화 가능한 JavaScript의 서브셋](http://atconsole.com/2013/04/04/%EB%B2%88%EC%97%AD-asm-js-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-low-level-%EA%B3%A0%EB%8F%84%EB%A1%9C-%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B0%80%EB%8A%A5%ED%95%9C-javascript/) - 원문 : [asm.js: A Low Level, Highly Optimizable Subset of JavaScript for Compilers](http://badassjs.com/post/43420901994/asm-js-a-low-level-highly-optimizable-subset-of)
 
-[D3.js API Doc Translated to korean](https://github.com/zziuni/d3)
- - 원문 : [D3.js](http://d3js.org/)
+[D3.js API Doc Translated to korean](https://github.com/zziuni/d3) - 원문 : [D3.js](http://d3js.org/)
 
 ### Nodejs
 
@@ -161,45 +155,33 @@
 
 [The Node Beginner Book 0.6.11](http://www.nodebeginner.org/index-kr.html)
 
-[The Node Beginner Book 0.10.12](http://codeflow.co.kr/question/670/the-nodejs-beginner-book/)
- - 원문 : [The Node Beginner Book](http://www.nodebeginner.org/)
+[The Node Beginner Book 0.10.12](http://codeflow.co.kr/question/670/the-nodejs-beginner-book/) - 원문 : [The Node Beginner Book](http://www.nodebeginner.org/)
 
-[Felix’s Node.js Guide](http://pismute.github.io/nodeguide.com/)
- - 원문 : [Felix’s Node.js Guide](http://nodeguide.com/)
+[Felix’s Node.js Guide](http://pismute.github.io/nodeguide.com/) - 원문 : [Felix’s Node.js Guide](http://nodeguide.com/)
 
-[An Introduction to Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-an-introduction-to-node-dot-j-s/)
- - 원문 : [An Introduction to Node.js](http://www.sitepoint.com/an-introduction-to-node-js/)
+[An Introduction to Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-an-introduction-to-node-dot-j-s/) - 원문 : [An Introduction to Node.js](http://www.sitepoint.com/an-introduction-to-node-js/)
 
-[Introduction to Node.js Streams](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-introduction-to-node-dot-j-s-streams/)
- - 원문 : [Introduction to Node.js Streams](http://www.sitepoint.com/introduction-to-streams/)
+[Introduction to Node.js Streams](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-introduction-to-node-dot-j-s-streams/) - 원문 : [Introduction to Node.js Streams](http://www.sitepoint.com/introduction-to-streams/)
 
-[Creating a HTTP Server in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-creating-a-http-server-in-node-dot-j-s/)
- - 원문 : [Creating a HTTP Server in Node.js](http://www.sitepoint.com/creating-a-http-server-in-node-js/)
+[Creating a HTTP Server in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-creating-a-http-server-in-node-dot-j-s/) - 원문 : [Creating a HTTP Server in Node.js](http://www.sitepoint.com/creating-a-http-server-in-node-js/)
 
-[HTTP Authentication in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-http-authentication-in-node-dot-j-s/)
- - 원문 : [HTTP Authentication in Node.js](http://www.sitepoint.com/http-authentication-in-node-js/)
+[HTTP Authentication in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-http-authentication-in-node-dot-j-s/) - 원문 : [HTTP Authentication in Node.js](http://www.sitepoint.com/http-authentication-in-node-js/)
 
-[Cloud Deployment of Node.js Applications with Nodejitsu](http://j.mp/187gbAb)
- - 원문 : [Cloud Deployment of Node.js Applications with Nodejitsu](http://www.sitepoint.com/cloud-deployment-of-node-js-applications-with-nodejitsu/)
+[Cloud Deployment of Node.js Applications with Nodejitsu](http://j.mp/187gbAb) - 원문 : [Cloud Deployment of Node.js Applications with Nodejitsu](http://www.sitepoint.com/cloud-deployment-of-node-js-applications-with-nodejitsu/)
 
-[Accessing the File System in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-accessing-the-file-system-in-node-dot-j-s/)
- - 원문 : [Accessing the File System in Node.js](http://www.sitepoint.com/accessing-the-file-system-in-node-js/)
+[Accessing the File System in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-accessing-the-file-system-in-node-dot-j-s/) - 원문 : [Accessing the File System in Node.js](http://www.sitepoint.com/accessing-the-file-system-in-node-js/)
 
-[Making HTTP Requests in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-making-http-requests-in-node-dot-j-s/)
- - 원문 : [Making HTTP Requests in Node.js](http://www.sitepoint.com/making-http-requests-in-node-js/)
+[Making HTTP Requests in Node.js](http://juhoi.github.io/post/%EB%B2%88%EC%97%AD]-making-http-requests-in-node-dot-j-s/) - 원문 : [Making HTTP Requests in Node.js](http://www.sitepoint.com/making-http-requests-in-node-js/)
 
 [node.js에서 비동기로 코드 디자인하기](http://nodejs-kr.org/insidejs/archives/531) - 원문 : [Asynchronous Code Design with Node.js](http://blog.shinetech.com/2011/08/26/asynchronous-code-design-with-node-js/)
 
 [Node.js에서 Async 모듈을 통한 중첩 콜백 문제 해결하기](http://nodejs-kr.org/insidejs/archives/879) - 원문 : [Managing Nested Asynchronous Callbacks in Node.js](http://www.hacksparrow.com/managing-nested-asynchronous-callbacks-in-node-js.html)
 
-[Node.js를 활용하여 웹페이지 긁어오기](http://nodejs-kr.org/insidejs/archives/670)
- - 원문 : [How to Scrape Web Pages with Node.js and jQuery](http://net.tutsplus.com/tutorials/javascript-ajax/how-to-scrape-web-pages-with-node-js-and-jquery/)
+[Node.js를 활용하여 웹페이지 긁어오기](http://nodejs-kr.org/insidejs/archives/670) - 원문 : [How to Scrape Web Pages with Node.js and jQuery](http://net.tutsplus.com/tutorials/javascript-ajax/how-to-scrape-web-pages-with-node-js-and-jquery/)
 
-[expressjs Framework](http://firejune.io/express/)
- - 원문 : [express 3.0.0 web application framework for node](http://expressjs.com/)
+[expressjs Framework](http://firejune.io/express/) - 원문 : [express 3.0.0 web application framework for node](http://expressjs.com/)
 
-[Meteor 0.5.0 문서](http://docs-ko.meteor.com/)
- - 원문 : [Meteor Document](http://docs.meteor.com/)
+[Meteor 0.5.0 문서](http://docs-ko.meteor.com/) - 원문 : [Meteor Document](http://docs.meteor.com/)
 
 [Angular.js는 왜 좋은가?](http://blog.outsider.ne.kr/975) - 원문 : [Why Does Angular.js Rock?](http://angular-tips.com/blog/2013/08/why-does-angular-dot-js-rock/)
 
@@ -213,19 +195,15 @@
 
 ## Ruby on Rails
 
-[Ruby on Rails Tutorial (Rails3.2) 번역 - 1장 (총11장)](http://bzwear.blog.me/70138914244)
- - 원문 : [Ruby on Rails Tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+[Ruby on Rails Tutorial (Rails3.2) 번역 - 1장 (총11장)](http://bzwear.blog.me/70138914244) - 원문 : [Ruby on Rails Tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
 
 ## PHP
 
-[PHP: The Right Way](http://wafe.github.io/php-the-right-way/)
- - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
+[PHP: The Right Way](http://wafe.github.io/php-the-right-way/) - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
 
-[PHP 코드를 최적화하는 40가지 팁](http://j.mp/12Dr8tw)
- - 원문 : [40 Tips for optimizing your php Code](http://reinholdweber.com/?p=3)
+[PHP 코드를 최적화하는 40가지 팁](http://j.mp/12Dr8tw) - 원문 : [40 Tips for optimizing your php Code](http://reinholdweber.com/?p=3)
 
-[PHP: 잘못된 디자인의 프랙탈](http://ko.blog.influx.kr/2012/04/php.html)
- - 원문 : [PHP: a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/)
+[PHP: 잘못된 디자인의 프랙탈](http://ko.blog.influx.kr/2012/04/php.html) - 원문 : [PHP: a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/)
 
 [Laravel 한글 매뉴얼](http://laravel-korea.org/docs/introduction) - 원문 : [Laravel Documentation](http://laravel.com/docs)
 
@@ -235,27 +213,21 @@
 
 [Perl 튜토리얼](http://ko.perlmaven.com/perl-tutorial "9/19") - 원문 [Perl tutorial](http://perlmaven.com/perl-tutorial)
 
-[2시간 반만에 펄 익히기](http://qntm.org/files/perl/perl_kr.html)
- - 원문 : [Learn Perl in about 2 hours 30 minutes](http://qntm.org/perl)
+[2시간 반만에 펄 익히기](http://qntm.org/files/perl/perl_kr.html) - 원문 : [Learn Perl in about 2 hours 30 minutes](http://qntm.org/perl)
 
-[Perl 에디터](http://ko.perlmaven.com/perl-editor)
- - 원문 : [Perl Editor](http://perlmaven.com/perl-editor)
+[Perl 에디터](http://ko.perlmaven.com/perl-editor) - 원문 : [Perl Editor](http://perlmaven.com/perl-editor)
 
-[Perl 스크립트 디버깅](http://ko.perlmaven.com/debugging-perl-scripts)
- - 원문 : [Debugging Perl scripts](http://perlmaven.com/debugging-perl-scripts)
+[Perl 스크립트 디버깅](http://ko.perlmaven.com/debugging-perl-scripts) - 원문 : [Debugging Perl scripts](http://perlmaven.com/debugging-perl-scripts)
 
-[Perl 객체지향(OOP) 프로그래밍](https://github.com/aero/perl_docs/blob/master/hatena_perl_oop.md)
- - 원문 : [Perl によるオブジェクト指向プログラミング](https://github.com/hatena/Hatena-Textbook/blob/master/oop-for-perl.md)
+[Perl 객체지향(OOP) 프로그래밍](https://github.com/aero/perl_docs/blob/master/hatena_perl_oop.md) - 원문 : [Perl によるオブジェクト指向プログラミング](https://github.com/hatena/Hatena-Textbook/blob/master/oop-for-perl.md)
 
-[Perl 정규표현식](http://gypark.pe.kr/wiki/Perl/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D)
- - 원문 : [perlretut](http://perldoc.perl.org/perlretut.html)
+[Perl 정규표현식](http://gypark.pe.kr/wiki/Perl/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D) - 원문 : [perlretut](http://perldoc.perl.org/perlretut.html)
 
 ## Python
 
 [파이썬 10 분만에 배우기](http://j.mp/15LFDNo "9/9") - 원문 : [Tutorial - Learn Python in 10 minutes](http://www.stavros.io/tutorials/python/)
 
-[Python Ecosystem - An Introduction](http://songhun.blogspot.kr/2011/12/python-ecosystem-introduction.html)
- - 원문 : [Python Ecosystem - An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/)
+[Python Ecosystem - An Introduction](http://songhun.blogspot.kr/2011/12/python-ecosystem-introduction.html) - 원문 : [Python Ecosystem - An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/)
 
 [Flask 0.9 documentation](http://kswa.codingstar.net:14705/html/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
 
@@ -267,36 +239,27 @@
 
 [Xcode 와 함께하는 Git 소스관리 - iOS7 용](http://j.mp/192q3ML "12/5") - 원문 : [How To Use Git Source Control with Xcode in iOS 7](http://www.raywenderlich.com/51351/how-to-use-git-source-control-with-xcode-in-ios-7)
 
-[iOS 프로젝트에서 리소스 번들만들어 여러개 사용하기](http://www.iosappdev.co.kr/?p=1854)
- - 원문 : [How to build and use multiple resource bundles in an iOS project](http://www.weston-fl.com/blog/?=1927)
+[iOS 프로젝트에서 리소스 번들만들어 여러개 사용하기](http://www.iosappdev.co.kr/?p=1854) - 원문 : [How to build and use multiple resource bundles in an iOS project](http://www.weston-fl.com/blog/?=1927)
 
-[iOS 5에서 아이클라우드 시작하기 파트 1](http://www.raywenderlich.com/ko/25498/ios-5%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%ED%8C%8C%ED%8A%B8-1)
- - 원문 : [Beginning iCloud in iOS 5 Tutorial Part 1](http://www.raywenderlich.com/6015/beginning-icloud-in-ios-5-tutorial-part-1)
+[iOS 5에서 아이클라우드 시작하기 파트 1](http://www.raywenderlich.com/ko/25498/ios-5%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%ED%8C%8C%ED%8A%B8-1) - 원문 : [Beginning iCloud in iOS 5 Tutorial Part 1](http://www.raywenderlich.com/6015/beginning-icloud-in-ios-5-tutorial-part-1)
 
-[iOS 5에서 아이클라우드 시작하기 파트 2](http://www.raywenderlich.com/ko/25546/ios-5%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%ED%8C%8C%ED%8A%B8-2)
- - 원문 : [Beginning iCloud in iOS 5 Tutorial Part 2](http://www.raywenderlich.com/6031/beginning-icloud-in-ios-5-tutorial-part-2)
+[iOS 5에서 아이클라우드 시작하기 파트 2](http://www.raywenderlich.com/ko/25546/ios-5%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%ED%8C%8C%ED%8A%B8-2) - 원문 : [Beginning iCloud in iOS 5 Tutorial Part 2](http://www.raywenderlich.com/6031/beginning-icloud-in-ios-5-tutorial-part-2)
 
 ## MongoDB
 
-[MongoDB With RAID 10 on Ubuntu 11.04](http://charsyam.wordpress.com/2012/01/15/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-with-raid-10-on-ubuntu-11-04/)
- - 원문 : [MongoDB with RAID 10 on Ubuntu 11.04](http://blog.troygrosfield.com/2011/11/08/mongodb-with-raid-10-on-ubuntu-11-04/)
+[MongoDB With RAID 10 on Ubuntu 11.04](http://charsyam.wordpress.com/2012/01/15/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-with-raid-10-on-ubuntu-11-04/) - 원문 : [MongoDB with RAID 10 on Ubuntu 11.04](http://blog.troygrosfield.com/2011/11/08/mongodb-with-raid-10-on-ubuntu-11-04/)
 
-[MongoDB Best Practices](http://charsyam.wordpress.com/2011/12/25/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-best-practices/)
- - 원문 : [MongoDB Best Practices](http://blog.engineyard.com/2011/mongodb-best-practices)
+[MongoDB Best Practices](http://charsyam.wordpress.com/2011/12/25/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-best-practices/) - 원문 : [MongoDB Best Practices](http://blog.engineyard.com/2011/mongodb-best-practices)
 
 ## Game
 
-[게임 테스팅하기](http://angel927.tistory.com/116)
- - 원문 : [testingexperience.com](http://www.testingexperience.com/)
+[게임 테스팅하기](http://angel927.tistory.com/116) - 원문 : [testingexperience.com](http://www.testingexperience.com/)
 
-[인디 게임 개발자의 원칙들.pdf](http://pig-min.com/tt/4184)
- - 원문 : [Principles of an Indie Game Bottom Feeder](http://www.gamasutra.com/view/feature/135065/principles_of_an_indie_game_bottom_.php)
+[인디 게임 개발자의 원칙들.pdf](http://pig-min.com/tt/4184) - 원문 : [Principles of an Indie Game Bottom Feeder](http://www.gamasutra.com/view/feature/135065/principles_of_an_indie_game_bottom_.php)
 
-[팝캡의 캐주얼 게임 디자인 비결 10가지](http://sunbkim.tistory.com/99)
- - 원문 : [Popcap: the 10 secrets of casual game design](http://www.theguardian.com/technology/gamesblog/2012/aug/08/popcap-secrets-of-game-design)
+[팝캡의 캐주얼 게임 디자인 비결 10가지](http://sunbkim.tistory.com/99) - 원문 : [Popcap: the 10 secrets of casual game design](http://www.theguardian.com/technology/gamesblog/2012/aug/08/popcap-secrets-of-game-design)
 
-[Cliff Bleszinski 가 쓴 게임개발자의 플래시카드](http://breadceo.wordpress.com/2012/08/10/cliff-bleszinskis-game-developer-flashcards/)
- - 원문 : [Cliff Bleszinski’s Game Developer Flashcards](http://www.gamasutra.com/view/feature/175586/cliff_bleszinskis_game_developer_.php)
+[Cliff Bleszinski 가 쓴 게임개발자의 플래시카드](http://breadceo.wordpress.com/2012/08/10/cliff-bleszinskis-game-developer-flashcards/) - 원문 : [Cliff Bleszinski’s Game Developer Flashcards](http://www.gamasutra.com/view/feature/175586/cliff_bleszinskis_game_developer_.php)
 
 ## 기타(아직 분류하기 애매한 것들)
 
@@ -333,31 +296,23 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [ChooseALicense](http://liks79.github.io/choosealicense.com/) - 원문 : [ChooseALicense](http://choosealicense.com/)
 
-[P2P 웹 앱 - 긴장하라, 모든 것이 바뀔 것이다](http://gc8134.tistory.com/42)
- - 원문 : [P2P Web Apps – Brace yourselves, everything is about to change](http://happyworm.com/blog/2011/03/07/p2p-web-apps-brace-yourselves-everything-is-about-to-change/)
+[P2P 웹 앱 - 긴장하라, 모든 것이 바뀔 것이다](http://gc8134.tistory.com/42) - 원문 : [P2P Web Apps – Brace yourselves, everything is about to change](http://happyworm.com/blog/2011/03/07/p2p-web-apps-brace-yourselves-everything-is-about-to-change/)
 
-[추천 시스템 분석 – 어떻게 아마존과 넷플릭스가 당신의 취향을 예상하는가?](http://dev.kthcorp.com/2013/01/23/deconstructing-recommender-systems/)
- - 원문 : [Deconstructing Recommender Systems](http://spectrum.ieee.org/computing/software/deconstructing-recommender-systems)
+[추천 시스템 분석 – 어떻게 아마존과 넷플릭스가 당신의 취향을 예상하는가?](http://dev.kthcorp.com/2013/01/23/deconstructing-recommender-systems/) - 원문 : [Deconstructing Recommender Systems](http://spectrum.ieee.org/computing/software/deconstructing-recommender-systems)
 
-[페이스북이 쿨하게 1조에 산 Instagram의 아키텍처](http://charsyam.wordpress.com/2012/04/20/%EB%B0%9C-%EB%B2%88%EC%97%AD-%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B6%81%EC%9D%B4-%EC%BF%A8%ED%95%98%EA%B2%8C-1%EC%A1%B0%EC%97%90-%EC%82%B0-instagram%EC%9D%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/)
- - 원문 : [The Instagram Architecture Facebook Bought For A Cool Billion Dollars](http://highscalability.com/blog/2012/4/9/the-instagram-architecture-facebook-bought-for-a-cool-billio.html)
+[페이스북이 쿨하게 1조에 산 Instagram의 아키텍처](http://charsyam.wordpress.com/2012/04/20/%EB%B0%9C-%EB%B2%88%EC%97%AD-%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B6%81%EC%9D%B4-%EC%BF%A8%ED%95%98%EA%B2%8C-1%EC%A1%B0%EC%97%90-%EC%82%B0-instagram%EC%9D%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/) - 원문 : [The Instagram Architecture Facebook Bought For A Cool Billion Dollars](http://highscalability.com/blog/2012/4/9/the-instagram-architecture-facebook-bought-for-a-cool-billio.html)
 
-[함수형 프로그래밍 기초](http://kwangshin.pe.kr/blog/2013/01/21/%EB%B2%88%EC%97%AD-%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8Dfunctional-programming-%EA%B8%B0%EC%B4%88/)
- - 원문 : [Functional Programming Basics](http://pragprog.com/magazines/2013-01/functional-programming-basics)
+[함수형 프로그래밍 기초](http://kwangshin.pe.kr/blog/2013/01/21/%EB%B2%88%EC%97%AD-%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8Dfunctional-programming-%EA%B8%B0%EC%B4%88/) - 원문 : [Functional Programming Basics](http://pragprog.com/magazines/2013-01/functional-programming-basics)
 
-[Twitter API V1.1에서 다가올 변화들](http://www.mimul.com/pebble/default/2012/08/29/1346213290672.html)
- - 원문 : [Changes coming in Version 1.1 of the Twitter API](https://dev.twitter.com/blog/changes-coming-to-twitter-api)
+[Twitter API V1.1에서 다가올 변화들](http://www.mimul.com/pebble/default/2012/08/29/1346213290672.html) - 원문 : [Changes coming in Version 1.1 of the Twitter API](https://dev.twitter.com/blog/changes-coming-to-twitter-api)
 
-[왜 오픈 API를 만들어야 하나?](http://subokim.wordpress.com/2011/09/21/why-open-api/)
- - 원문 : [Why Every Brand Needs an Open APIs for Developers](http://mashable.com/2011/01/04/brand-open-api-developers/)
+[왜 오픈 API를 만들어야 하나?](http://subokim.wordpress.com/2011/09/21/why-open-api/) - 원문 : [Why Every Brand Needs an Open APIs for Developers](http://mashable.com/2011/01/04/brand-open-api-developers/)
 
-[웹소켓(WebSocket) 시작하기(강의,번역)](http://www.html5korea.co.kr/html5lec/900)
- - 원문 : [Start Using HTML5 WebSockets Today](http://net.tutsplus.com/tutorials/javascript-ajax/start-using-html5-websockets-today/)
+[웹소켓(WebSocket) 시작하기(강의,번역)](http://www.html5korea.co.kr/html5lec/900) - 원문 : [Start Using HTML5 WebSockets Today](http://net.tutsplus.com/tutorials/javascript-ajax/start-using-html5-websockets-today/)
 
 [High Performance Browser Networking 15장 XMLHttpRequest](http://blog.woosum.net/archives/1368) - 원문 : [High Performance Browser Networking - 무료 온라인 북](http://chimera.labs.oreilly.com/books/1230000000545)
 
-[Gimp 2.8 사용자 설명서 - 진행중](http://docs.gimp.org/2.8/ko/)
- - 원문 : [Gimp 2.8 User Manual](http://docs.gimp.org/2.8/en/)
+[Gimp 2.8 사용자 설명서 - 진행중](http://docs.gimp.org/2.8/ko/) - 원문 : [Gimp 2.8 User Manual](http://docs.gimp.org/2.8/en/)
 
 ## Git
 
@@ -372,60 +327,45 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Git 은 어떻게 동작하는가? - Git from the bottom up](http://j.mp/18xm9qy) - 원문 : [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
 
-[Pro Git book](http://git-scm.com/book/ko)
- - 원문 : [Pro Git book](http://git-scm.com/book)
+[Pro Git book](http://git-scm.com/book/ko) - 원문 : [Pro Git book](http://git-scm.com/book)
 
-[git - 간편 안내서](http://rogerdudler.github.io/git-guide/index.ko.html)
- - 원문 : [git - the simple guide](http://rogerdudler.github.io/git-guide/)
+[git - 간편 안내서](http://rogerdudler.github.io/git-guide/index.ko.html) - 원문 : [git - the simple guide](http://rogerdudler.github.io/git-guide/)
 
-[Why Git is Better than X](http://pismute.github.io/whygitisbetter/)
- - 원문 : [Why Git is Better than X](http://thkoch2001.github.io/whygitisbetter/)
+[Why Git is Better than X](http://pismute.github.io/whygitisbetter/) - 원문 : [Why Git is Better than X](http://thkoch2001.github.io/whygitisbetter/)
 
-[A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-ko.html)
- - 원문 : [A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-en.html)
+[A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-ko.html) - 원문 : [A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-en.html)
 
-[Git 브랜치 배우기](http://learnbranch.urigit.com/)
- - 원문 : [LearnGitBranching](http://pcottle.github.io/learnGitBranching/)
+[Git 브랜치 배우기](http://learnbranch.urigit.com/) - 원문 : [LearnGitBranching](http://pcottle.github.io/learnGitBranching/)
 
 [A successful git branching model](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html)
 
-[GIT 작업 흐름](http://dalinaum-kr.tumblr.com/post/15516936704/git-work-flow)
- - 원문 : [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+[GIT 작업 흐름](http://dalinaum-kr.tumblr.com/post/15516936704/git-work-flow) - 원문 : [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 
-[Useful Github Patterns](http://dogfeet.github.io/articles/2013/git-useful-github-pattern.html)
- - 원문 : [Useful Github Patterns](http://blog.quickpeople.co.uk/2013/07/10/useful-github-patterns/)
+[Useful Github Patterns](http://dogfeet.github.io/articles/2013/git-useful-github-pattern.html) - 원문 : [Useful Github Patterns](http://blog.quickpeople.co.uk/2013/07/10/useful-github-patterns/)
 
 [Git Secrets](http://dogfeet.github.io/articles/2012/git-secrets.html)
 
-[Github Secrets](http://dogfeet.github.io/articles/2012/git-github-secrets.html)
- - 원문 : [GIT AND GITHUB SECRETS](http://zachholman.com/talk/git-github-secrets/)
+[Github Secrets](http://dogfeet.github.io/articles/2012/git-github-secrets.html) - 원문 : [GIT AND GITHUB SECRETS](http://zachholman.com/talk/git-github-secrets/)
 
-[GitHub(깃허브)와 프로그래밍의 민주화](http://www.looah.com/article/view/866)
- - 원문 : [GitHub and the Democratization of Programming](http://www.forbes.com/sites/venkateshrao/2012/03/27/github-and-the-democratization-of-programming/)
+[GitHub(깃허브)와 프로그래밍의 민주화](http://www.looah.com/article/view/866) - 원문 : [GitHub and the Democratization of Programming](http://www.forbes.com/sites/venkateshrao/2012/03/27/github-and-the-democratization-of-programming/)
 
-[리눅스와 Git을 싫어하게 된 리누스 토발즈 - 가짜 인터뷰](http://www.looah.com/article/view/1692)
- - 원문 : [Linus Torvalds goes off on Linux and Git](http://typicalprogrammer.com/?p=143)
+[리눅스와 Git을 싫어하게 된 리누스 토발즈 - 가짜 인터뷰](http://www.looah.com/article/view/1692) - 원문 : [Linus Torvalds goes off on Linux and Git](http://typicalprogrammer.com/?p=143)
 
 ## Java
 
-[The Grails Framework - Reference Documentation 1.0](http://dogfeet.github.io/grails-doc/guide/)
- - 원문 : [The Grails Framework - Reference Documentation](http://grails.org/doc/latest/)
+[The Grails Framework - Reference Documentation 1.0](http://dogfeet.github.io/grails-doc/guide/) - 원문 : [The Grails Framework - Reference Documentation](http://grails.org/doc/latest/)
 
 ## UI &amp; UX
 
 [플랫디자인의 5가지 특징](http://trendw.kr/design/201309/9012.t1m "9/17") - 원문 : [Principles of Flat Design](http://designmodo.com/flat-design-principles/)
 
-[사용자 인터페이스 디자인의 원칙](http://nastory.com/post/44099803302)
- - 원문 : [Principles of User Interface Design](http://bokardo.com/principles-of-user-interface-design/)
+[사용자 인터페이스 디자인의 원칙](http://nastory.com/post/44099803302) - 원문 : [Principles of User Interface Design](http://bokardo.com/principles-of-user-interface-design/)
 
-[바람직한 UI](http://gokgo.tistory.com/94)
- - 원문 : [A Good User Interface](http://www.goodui.org/)
+[바람직한 UI](http://gokgo.tistory.com/94) - 원문 : [A Good User Interface](http://www.goodui.org/)
 
-[User Experience design에 관한 가장 흔한 10가지 오해](http://yoda.co.kr/wordpress/?p=1928)
- - 원문 : [10 Most Common Misconceptions About User Experience Design](http://mashable.com/2009/01/09/user-experience-design/)
+[User Experience design에 관한 가장 흔한 10가지 오해](http://yoda.co.kr/wordpress/?p=1928) - 원문 : [10 Most Common Misconceptions About User Experience Design](http://mashable.com/2009/01/09/user-experience-design/)
 
-[디자이너의 다섯가지 덕목](http://blog.creation.net/471)
- - 원문 : [So You Want To Be A Designer: Top 5 List](http://www.azarask.in/blog/post/be-a-designer/)
+[디자이너의 다섯가지 덕목](http://blog.creation.net/471) - 원문 : [So You Want To Be A Designer: Top 5 List](http://www.azarask.in/blog/post/be-a-designer/)
 
 ## 경영
 
@@ -483,8 +423,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [해커와 화가 – 5](http://sangminpark.wordpress.com/2013/08/05/%EB%B2%88%EC%97%AD-%ED%95%B4%EC%BB%A4%EC%99%80-%ED%99%94%EA%B0%80-5-%EB%81%9D/) - 원문 : [Hackers and Painters](http://paulgraham.com/hp.html)
 
-[8살 아이들이 코딩을 배워야하는 이유](http://profjkim.egloos.com/2087651)
- - 원문 : [Why your 8-year-old should be coding](http://venturebeat.com/2013/04/12/why-your-8-year-old-should-be-coding/)
+[8살 아이들이 코딩을 배워야하는 이유](http://profjkim.egloos.com/2087651) - 원문 : [Why your 8-year-old should be coding](http://venturebeat.com/2013/04/12/why-your-8-year-old-should-be-coding/)
 
 [What makes a good engineering culture?](http://jhrogue.blogspot.kr/2012/05/b-what-makes-good-engineering-culture.html) - 원문 : [What makes a good engineering culture?](http://www.quora.com/Software-Engineering/What-makes-a-good-engineering-culture)
 
