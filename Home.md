@@ -1,36 +1,34 @@
----
-layout: post
-title: "한글 번역글 모음 페이지"
-date: 2013-11-29 14:40:45
----
+# 한글 번역글 위키
 
-* _공유된 번역 글과 사이트를 **카테고리별**로 모으려고 합니다. 널리 알리고 싶은 번역 글과 사이트을 댓글로 제보해주시면 추가하도록 하겠습니다._
-* 원문을 항상 참조하는 습관을 가지는 것이 좋습니다. 여기 선정된 글은 대부분 원문이 좋은 경우가 많고, 댓글을 읽는 재미도 쏠쏠!
-* 9월부터 추가된 글에는 일정 기간 동안 ***NEW*** 라고 헤드를 붙여 페이지에 최근 글을 구별합니다.
+* _공유할만한 번역 글과 사이트를 크라우드 소싱 방식으로 이 위키에 모으려고 합니다. 널리 알리고 싶은 번역 글과 사이트을 마음대로 추가해주십시요._
+* 위키 본문의 형식은 마크다운을 기본합니다. 마크다운은 배우기 쉬우니 처음 접하신 분은 [존 그루버 마크다운 페이지 번역](http://j.mp/157wQmp)을 참조하시기 바랍니다.
+* 카테고리는 먼저 마크다운 형식의 헤더로 구분하고 숫자가 많아지면 별도의 페이지로 독립시킨 후 위키 홈에서는 링크를 거는 방식을 취합니다.
+* 현재 카테고리가 프로그래밍과 스타트업 경영에 치우쳐 있으나, 올리시는 분이 직접 카테고리를 만들어 올려주시면 됩니다.
 
+---
 ## 블로그
 
-***NEW*** [jekyll 공식사이트 한글 번역](http://j.mp/1aAjkcX "11/22") - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
+[jekyll 공식사이트 한글 번역](http://j.mp/1aAjkcX "11/22") - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
 
-***NEW*** [Harp로 블로그 만들기](http://j.mp/174gpKP) - 원문 : [Start a blog with Harp](http://kennethormandy.com/journal/start-a-blog-with-harp)
+[Harp로 블로그 만들기](http://j.mp/174gpKP) - 원문 : [Start a blog with Harp](http://kennethormandy.com/journal/start-a-blog-with-harp)
 
 ## HTML & CSS
 
-***NEW*** [큰 스크린 살펴보기](http://j.mp/1fd4RVu "12/9") - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
+[큰 스크린 살펴보기](http://j.mp/1fd4RVu "12/9") - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
 
-***NEW*** [부트스트랩 3 한글 번역](http://j.mp/1cWUjMB) - 원문 : [Bootstrap](http://getbootstrap.com/)
+[부트스트랩 3 한글 번역](http://j.mp/1cWUjMB) - 원문 : [Bootstrap](http://getbootstrap.com/)
 
-***NEW*** [불필요한 페인트 회피하기](http://html5rocksko.blogspot.kr/2013/10/avoiding-unnecessary-paints.html) - 원문 : [Avoiding Unnecessary Paints](http://www.html5rocks.com/en/tutorials/speed/unnecessary-paints/)
+[불필요한 페인트 회피하기](http://html5rocksko.blogspot.kr/2013/10/avoiding-unnecessary-paints.html) - 원문 : [Avoiding Unnecessary Paints](http://www.html5rocks.com/en/tutorials/speed/unnecessary-paints/)
 
-***NEW*** [불필요한 페인트 회피하기: Animated GIF 에디션](http://www.html5rocks.com/ko/tutorials/speed/animated-gifs/) - 원문 : [Avoiding Unnecessary Paints: Animated GIF Edition](http://www.html5rocks.com/en/tutorials/speed/animated-gifs/)
+[불필요한 페인트 회피하기: Animated GIF 에디션](http://www.html5rocks.com/ko/tutorials/speed/animated-gifs/) - 원문 : [Avoiding Unnecessary Paints: Animated GIF Edition](http://www.html5rocks.com/en/tutorials/speed/animated-gifs/)
 
-***NEW*** [구글 웹폰트를 빠르게 로드하는 팁 7가지](http://j.mp/18FVmMD) - 원문 : [7 Tips to Load Google Web Fonts Faster](http://www.quickonlinetips.com/archives/2013/10/load-google-web-fonts-faster/)
+[구글 웹폰트를 빠르게 로드하는 팁 7가지](http://j.mp/18FVmMD) - 원문 : [7 Tips to Load Google Web Fonts Faster](http://www.quickonlinetips.com/archives/2013/10/load-google-web-fonts-faster/)
 
-***NEW*** [HTML, CSS, JavaScript 의 의존성 줄이기](http://j.mp/16FrHhA) - 원문 : [Decoupling Your HTML, CSS, and JavaScript](http://philipwalton.com/articles/decoupling-html-css-and-javascript/)
+[HTML, CSS, JavaScript 의 의존성 줄이기](http://j.mp/16FrHhA) - 원문 : [Decoupling Your HTML, CSS, and JavaScript](http://philipwalton.com/articles/decoupling-html-css-and-javascript/)
 
-***NEW*** [MDN CSS 기술문서 모음](http://j.mp/1aupjhz) - 원문 : [MDN - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[MDN CSS 기술문서 모음](http://j.mp/1aupjhz) - 원문 : [MDN - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-***NEW*** [HTML5 캔버스에서 드래그 앤 드롭을 이용하여 섬네일 만들기](http://j.mp/18cJ7Y7 "11/9") - 원문 : [Creating thumbnails with drag and drop and HTML5 canvas](https://hacks.mozilla.org/2012/02/creating-thumbnails-with-drag-and-drop-and-html5-canvas/)
+[HTML5 캔버스에서 드래그 앤 드롭을 이용하여 섬네일 만들기](http://j.mp/18cJ7Y7 "11/9") - 원문 : [Creating thumbnails with drag and drop and HTML5 canvas](https://hacks.mozilla.org/2012/02/creating-thumbnails-with-drag-and-drop-and-html5-canvas/)
 
 * [효율적인 CSS 작성하기](https://developer.mozilla.org/ko/docs/ko/Writing_Efficient_CSS)
 * [여러개의 배경 지정하기](https://developer.mozilla.org/ko/docs/CSS/Using_CSS_multiple_backgrounds)
@@ -42,15 +40,15 @@ date: 2013-11-29 14:40:45
 * [임의의 Element hover에서 발생하는 문제들](https://developer.mozilla.org/ko/docs/ko/Issues_Arising_From_Arbitrary-Element_hover)
 * [일관된 리스트 들여쓰기](https://developer.mozilla.org/ko/docs/ko/Consistent_List_Indentation)
 
-***NEW*** [CSS로 웹사이트를 인쇄가능하게 만들기](http://j.mp/14L2ANN) - 원문 : [Make your website printable with CSS](http://www.creativebloq.com/responsive-web-design/make-your-website-printable-css-3132929)
+[CSS로 웹사이트를 인쇄가능하게 만들기](http://j.mp/14L2ANN) - 원문 : [Make your website printable with CSS](http://www.creativebloq.com/responsive-web-design/make-your-website-printable-css-3132929)
 
-***NEW*** [부트스트랩 3에서 새롭게 바뀐 것](http://j.mp/15Ae2ME) - 원문 : [What’s new in Twitter Bootstrap 3?](http://julienrenaux.fr/2013/08/11/whats-new-in-twitter-bootstrap-3/)
+[부트스트랩 3에서 새롭게 바뀐 것](http://j.mp/15Ae2ME) - 원문 : [What’s new in Twitter Bootstrap 3?](http://julienrenaux.fr/2013/08/11/whats-new-in-twitter-bootstrap-3/)
 
 [Codecademy 웹 기초 강좌](http://www.codecademy.com/tracks/korean-web) - 원문 : [Web Fundamentals](http://www.codecademy.com/tracks/web)
 
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/) - 원문 : [Learn CSS Layout](http://learnlayout.com/)
 
-***NEW*** [CSS 에서 마이너스 마진 사용하기](http://j.mp/17JoZdh) - 원문 : [The Definitive Guide to Using Negative Margins](http://coding.smashingmagazine.com/2009/07/27/the-definitive-guide-to-using-negative-margins/)
+[CSS 에서 마이너스 마진 사용하기](http://j.mp/17JoZdh) - 원문 : [The Definitive Guide to Using Negative Margins](http://coding.smashingmagazine.com/2009/07/27/the-definitive-guide-to-using-negative-margins/)
 
 [HTML & CSS 초보자 가이드 - 1강 : 용어, 문법, 소개](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-1-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 1 : Terminology, Syntax, & Introduction](http://learn.shayhowe.com/html-css/terminology-syntax-intro)
 
@@ -110,15 +108,15 @@ date: 2013-11-29 14:40:45
 
 ## Javascript
 
-***NEW*** [에어비엔비 자바스크립트 스타일 가이드](http://j.mp/HMllYI) - 원문 : [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+[에어비엔비 자바스크립트 스타일 가이드](http://j.mp/HMllYI) - 원문 : [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
-***NEW*** [디자이너를 위한 자바스크립트](http://j.mp/1e9Ptev) - 원문 : [JavaScript for Designers with Rachel Nabors](http://nolboo.github.io/trans/)
+[디자이너를 위한 자바스크립트](http://j.mp/1e9Ptev) - 원문 : [JavaScript for Designers with Rachel Nabors](http://nolboo.github.io/trans/)
 
-***NEW*** [Grunt:Getting Started](http://j.mp/19VYhmm) - 원문 : [Getting started](http://gruntjs.com/getting-started)
+[Grunt:Getting Started](http://j.mp/19VYhmm) - 원문 : [Getting started](http://gruntjs.com/getting-started)
 
-***NEW*** [자바스크립트 다시 배우기](http://j.mp/1eZkf8k) - 원문 : [A re-introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+[자바스크립트 다시 배우기](http://j.mp/1eZkf8k) - 원문 : [A re-introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 
-***NEW*** [javascript 의 this 란 무엇인가](http://j.mp/1erdOgN) - 원문 : [What is “this”?](http://howtonode.org/what-is-this)
+[javascript 의 this 란 무엇인가](http://j.mp/1erdOgN) - 원문 : [What is “this”?](http://howtonode.org/what-is-this)
 
 [자바스크립트를 배우는 좋은 방법](http://nundefined.tistory.com/archive/20130216) - 원문 : [The Best Way to Learn JavaScript](http://net.tutsplus.com/tutorials/javascript-ajax/the-best-way-to-learn-javascript/)
 
@@ -130,7 +128,7 @@ date: 2013-11-29 14:40:45
 
 [HTML & CSS 중급자 가이드 - 6강 : jQuery](http://nolboo.github.io/blog/2013/07/22/advanced-guide-to-html-and-css-6-slash-10/) - 원문 : [An Advanced Guide to HTML & CSS – LESSON 6 : jQuery](http://learn.shayhowe.com/advanced-html-css/jquery)
 
-***NEW*** [Javascript의 핵심 - ECMAScript](http://www.internetmap.kr/1412)  
+[Javascript의 핵심 - ECMAScript](http://www.internetmap.kr/1412)  
 [JavaScript. The Core](http://frends.kr/post/javascript-the-core/) - 원문 : [JavaScript. The core.](http://dmitrysoshnikov.com/ecmascript/javascript-the-core/)
 
 [JavaScript Scoping and Hoisting](http://nodejs-kr.org/insidejs/archives/161) - 원문 : [JavaScript Scoping and Hoisting](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
@@ -159,7 +157,7 @@ date: 2013-11-29 14:40:45
 
 ### Nodejs
 
-**_NEW_** [Node.js Manual &amp; Documentation](http://nodejs.sideeffect.kr/docs/ "10/24") - 원문 : [Node.js Manual &amp; Documentation](http://nodejs.org/api/)
+[Node.js Manual &amp; Documentation](http://nodejs.sideeffect.kr/docs/ "10/24") - 원문 : [Node.js Manual &amp; Documentation](http://nodejs.org/api/)
 
 [The Node Beginner Book 0.6.11](http://www.nodebeginner.org/index-kr.html)
 
@@ -207,11 +205,11 @@ date: 2013-11-29 14:40:45
 
 [AngularJS의 MVC 패턴 개요](http://j.mp/19GRNaY) - 원문 : [About MVC in Angular](http://docs.angularjs.org/guide/dev_guide.mvc)
 
-**_NEW_** [Ember.js Docs 한국어 번역](http://j.mp/1cpc43g "10/15") - 원문 : 제보 주세요! by [@haruair](https://twitter.com/haruair)
+[Ember.js Docs 한국어 번역](http://j.mp/1cpc43g "10/15") - 원문 : 제보 주세요! by [@haruair](https://twitter.com/haruair)
 
 ## Go
 
-**_NEW_** [Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
+[Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
 
 ## Ruby on Rails
 
@@ -235,7 +233,7 @@ date: 2013-11-29 14:40:45
 
 ## Perl
 
-**_NEW_** [Perl 튜토리얼](http://ko.perlmaven.com/perl-tutorial "9/19") - 원문 [Perl tutorial](http://perlmaven.com/perl-tutorial)
+[Perl 튜토리얼](http://ko.perlmaven.com/perl-tutorial "9/19") - 원문 [Perl tutorial](http://perlmaven.com/perl-tutorial)
 
 [2시간 반만에 펄 익히기](http://qntm.org/files/perl/perl_kr.html)
  - 원문 : [Learn Perl in about 2 hours 30 minutes](http://qntm.org/perl)
@@ -254,7 +252,7 @@ date: 2013-11-29 14:40:45
 
 ## Python
 
-**_NEW_** [파이썬 10 분만에 배우기](http://j.mp/15LFDNo "9/9") - 원문 : [Tutorial - Learn Python in 10 minutes](http://www.stavros.io/tutorials/python/)
+[파이썬 10 분만에 배우기](http://j.mp/15LFDNo "9/9") - 원문 : [Tutorial - Learn Python in 10 minutes](http://www.stavros.io/tutorials/python/)
 
 [Python Ecosystem - An Introduction](http://songhun.blogspot.kr/2011/12/python-ecosystem-introduction.html)
  - 원문 : [Python Ecosystem - An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/)
@@ -263,11 +261,11 @@ date: 2013-11-29 14:40:45
 
 ## R
 
-**_NEW_** [R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
+[R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
 
 ## iOS, OS X
 
-**_NEW_** [Xcode 와 함께하는 Git 소스관리 - iOS7 용](http://j.mp/192q3ML "12/5") - 원문 : [How To Use Git Source Control with Xcode in iOS 7](http://www.raywenderlich.com/51351/how-to-use-git-source-control-with-xcode-in-ios-7)
+[Xcode 와 함께하는 Git 소스관리 - iOS7 용](http://j.mp/192q3ML "12/5") - 원문 : [How To Use Git Source Control with Xcode in iOS 7](http://www.raywenderlich.com/51351/how-to-use-git-source-control-with-xcode-in-ios-7)
 
 [iOS 프로젝트에서 리소스 번들만들어 여러개 사용하기](http://www.iosappdev.co.kr/?p=1854)
  - 원문 : [How to build and use multiple resource bundles in an iOS project](http://www.weston-fl.com/blog/?=1927)
@@ -302,30 +300,30 @@ date: 2013-11-29 14:40:45
 
 ## 기타(아직 분류하기 애매한 것들)
 
-**_NEW_** [뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
+[뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
 
-**_NEW_** [프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](http://j.mp/19Bt5ap "11/6") - 원문 : [How to be a Programmer: A Short, Comprehensive, and
+[프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](http://j.mp/19Bt5ap "11/6") - 원문 : [How to be a Programmer: A Short, Comprehensive, and
 Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
-**_NEW_** [인포그래픽으로 보는 색채 심리학 : 디자이너들을 위한 색상 가이드](http://j.mp/HsDP0q "11/1") - 원문 : [Infographic — The Psychology of Color: A Color Guide For Designers](http://www.youthedesigner.com/2013/06/13/infographic-a-color-guide-for-designers/)
+[인포그래픽으로 보는 색채 심리학 : 디자이너들을 위한 색상 가이드](http://j.mp/HsDP0q "11/1") - 원문 : [Infographic — The Psychology of Color: A Color Guide For Designers](http://www.youthedesigner.com/2013/06/13/infographic-a-color-guide-for-designers/)
 
-**_NEW_** [디자인의 드리블화 - 폴 애덤스](http://j.mp/15ROxmV "10/5") - 원문 : [THE DRIBBBLISATION OF DESIGN](http://insideintercom.io/the-dribbblisation-of-design/)
+[디자인의 드리블화 - 폴 애덤스](http://j.mp/15ROxmV "10/5") - 원문 : [THE DRIBBBLISATION OF DESIGN](http://insideintercom.io/the-dribbblisation-of-design/)
 
-**_NEW_** [글을 덜 나쁘게 쓰기 위한 10가지 팁](http://j.mp/16EHInI "9/27") - 원문 : [10 Tips on How to Write Less Badly](https://chronicle.com/article/10-Tips-on-How-to-Write-Less/124268/)
+[글을 덜 나쁘게 쓰기 위한 10가지 팁](http://j.mp/16EHInI "9/27") - 원문 : [10 Tips on How to Write Less Badly](https://chronicle.com/article/10-Tips-on-How-to-Write-Less/124268/)
 
-**_NEW_** [데이터베이스 개발시 자주 범하는 실수들](http://j.mp/16O0oTh "9/27") - 원문 : [Database development mistakes made by application developers](http://stackoverflow.com/questions/621884/database-development-mistakes-made-by-application-developers?rq=1)
+[데이터베이스 개발시 자주 범하는 실수들](http://j.mp/16O0oTh "9/27") - 원문 : [Database development mistakes made by application developers](http://stackoverflow.com/questions/621884/database-development-mistakes-made-by-application-developers?rq=1)
 
-**_NEW_** [조엘 온 소프트웨어](http://korean.joelonsoftware.com/index.html "9/25") - 원문 : [Joel on Software](http://www.joelonsoftware.com/) 중 일부
+[조엘 온 소프트웨어](http://korean.joelonsoftware.com/index.html "9/25") - 원문 : [Joel on Software](http://www.joelonsoftware.com/) 중 일부
 
-**_NEW_** [확장성 있는 웹 아키텍처와 분산 시스템](http://helloworld.naver.com/helloworld/206816 "9/18") - 원문 : [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
+[확장성 있는 웹 아키텍처와 분산 시스템](http://helloworld.naver.com/helloworld/206816 "9/18") - 원문 : [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
 
-**_NEW_** [크롬 개발자 도구 혁신 2013](http://j.mp/1bphDAJ) - 원문 : [Chrome DevTools Revolutions 2013](http://www.html5rocks.com/en/tutorials/developertools/revolutions2013/)
+[크롬 개발자 도구 혁신 2013](http://j.mp/1bphDAJ) - 원문 : [Chrome DevTools Revolutions 2013](http://www.html5rocks.com/en/tutorials/developertools/revolutions2013/)
 
-**_NEW_** [카드는 웹의 미래다](http://j.mp/14EsQLS "9/10") - 원문 : [WHY CARDS ARE THE FUTURE OF THE WEB](http://insideintercom.io/why-cards-are-the-future-of-the-web/)
+[카드는 웹의 미래다](http://j.mp/14EsQLS "9/10") - 원문 : [WHY CARDS ARE THE FUTURE OF THE WEB](http://insideintercom.io/why-cards-are-the-future-of-the-web/)
 
-**_NEW_** [존 그루버 마크다운 페이지](http://j.mp/157wQmp "9/7") - 원문 : [Markdown syntax](http://daringfireball.net/projects/markdown/)
+[존 그루버 마크다운 페이지](http://j.mp/157wQmp "9/7") - 원문 : [Markdown syntax](http://daringfireball.net/projects/markdown/)
 
-**_NEW_** [영국 정부의 디지털 서비스 설계 10대 원칙](http://j.mp/1elwSKT "9/6") - 원문 : [Government Digital Service Design Principles](https://www.gov.uk/designprinciples)
+[영국 정부의 디지털 서비스 설계 10대 원칙](http://j.mp/1elwSKT "9/6") - 원문 : [Government Digital Service Design Principles](https://www.gov.uk/designprinciples)
 
 [Google C++ Style Guide](http://j.mp/19hwitB) - 원문 : [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
 
@@ -363,14 +361,14 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
-**_NEW_** [깃허브 완전 초보](http://j.mp/18GPAt2) - 원문 : 
+[깃허브 완전 초보](http://j.mp/18GPAt2) - 원문 : 
 
 1.  [GitHub For Beginners: Don’t Get Scared, Get Started](http://j.mp/1g3el6I)
 2.  [GitHub For Beginners: Commit, Push And Go](http://j.mp/GzCMeO)
 
-**_NEW_** [GitHub의 페이지 기능 이용하기](http://dogfeet.github.io/articles/2012/github-pages.html "9/16") - 원문 : [GitHubHelp - Pages](https://help.github.com/categories/20/articles)
+[GitHub의 페이지 기능 이용하기](http://dogfeet.github.io/articles/2012/github-pages.html "9/16") - 원문 : [GitHubHelp - Pages](https://help.github.com/categories/20/articles)
 
-**_NEW_** [글쓰기를 위한 GitHub](http://j.mp/17VuDZQ "9/10") - 원문 : [Github For Writers](http://madebyloren.com/github-for-writers)
+[글쓰기를 위한 GitHub](http://j.mp/17VuDZQ "9/10") - 원문 : [Github For Writers](http://madebyloren.com/github-for-writers)
 
 [Git 은 어떻게 동작하는가? - Git from the bottom up](http://j.mp/18xm9qy) - 원문 : [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
 
@@ -415,7 +413,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
-**_NEW_** [플랫디자인의 5가지 특징](http://trendw.kr/design/201309/9012.t1m "9/17") - 원문 : [Principles of Flat Design](http://designmodo.com/flat-design-principles/)
+[플랫디자인의 5가지 특징](http://trendw.kr/design/201309/9012.t1m "9/17") - 원문 : [Principles of Flat Design](http://designmodo.com/flat-design-principles/)
 
 [사용자 인터페이스 디자인의 원칙](http://nastory.com/post/44099803302)
  - 원문 : [Principles of User Interface Design](http://bokardo.com/principles-of-user-interface-design/)
@@ -431,43 +429,43 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
-**_NEW_** [’10억 달러’ 스타트업들의 성공에는 공통점이 있다?](http://j.mp/Ivi40K "11/29") - 원문 : [Welcome To The Unicorn Club: Learning From Billion-Dollar Startups](http://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/)
+[’10억 달러’ 스타트업들의 성공에는 공통점이 있다?](http://j.mp/Ivi40K "11/29") - 원문 : [Welcome To The Unicorn Club: Learning From Billion-Dollar Startups](http://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/)
 
-**_NEW_** [OS/2의 흥망성쇠 이야기](http://http://j.mp/1a3eEbr "11/27") - 원문 : [Half an operating system: The triumph and tragedy of OS/2](http://arstechnica.com/business/2013/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/)
+[OS/2의 흥망성쇠 이야기](http://http://j.mp/1a3eEbr "11/27") - 원문 : [Half an operating system: The triumph and tragedy of OS/2](http://arstechnica.com/business/2013/11/half-an-operating-system-the-triumph-and-tragedy-of-os2/)
 
-**_NEW_** [폴 그레이엄이 말하는 글로벌 스타트업 투자 트렌드](http://j.mp/1inMr6O "11/18") - 원문 : [Startup Investing Trends](http://www.paulgraham.com/invtrend.html)
+[폴 그레이엄이 말하는 글로벌 스타트업 투자 트렌드](http://j.mp/1inMr6O "11/18") - 원문 : [Startup Investing Trends](http://www.paulgraham.com/invtrend.html)
 
-**_NEW_** [창업의 실체](http://design-play-textcube.blogspot.kr/2009/10/창업의-실체.html "10/31") - 원문 : [What Startups Are Really Like](http://www.paulgraham.com/really.html)
+[창업의 실체](http://design-play-textcube.blogspot.kr/2009/10/창업의-실체.html "10/31") - 원문 : [What Startups Are Really Like](http://www.paulgraham.com/really.html)
 
-**_NEW_** [트위터 탄생 설화](http://j.mp/HeTT5p "10/22") - 원문 : [All Is Fair in Love and Twitter](http://www.nytimes.com/2013/10/13/magazine/all-is-fair-in-love-and-twitter.html?_r=0)
+[트위터 탄생 설화](http://j.mp/HeTT5p "10/22") - 원문 : [All Is Fair in Love and Twitter](http://www.nytimes.com/2013/10/13/magazine/all-is-fair-in-love-and-twitter.html?_r=0)
 
-**_NEW_** [세상에 존재하는 모든 게임 수익화 방법 29가지](http://j.mp/16pYet3 "10/21") - 원문 : [29 business models for games](http://lsvp.com/2008/07/02/29-business-models-for-games/)
+[세상에 존재하는 모든 게임 수익화 방법 29가지](http://j.mp/16pYet3 "10/21") - 원문 : [29 business models for games](http://lsvp.com/2008/07/02/29-business-models-for-games/)
 
-**_NEW_** [우리가 ‘창업자 CEO’를 선호하는 이유](http://j.mp/15gJmQ4 "10/7") - 원문 : [Why We Prefer Founding CEOs](http://bhorowitz.com/2010/04/28/why-we-prefer-founding-ceos/)
+[우리가 ‘창업자 CEO’를 선호하는 이유](http://j.mp/15gJmQ4 "10/7") - 원문 : [Why We Prefer Founding CEOs](http://bhorowitz.com/2010/04/28/why-we-prefer-founding-ceos/)
 
-**_NEW_** [스티브께서 가라사대, “아이폰이 있으라”](http://j.mp/1a2qkLK "10/6") - 원문 : [And Then Steve Said, ‘Let There Be an iPhone’](And Then Steve Said, ‘Let There Be an iPhone’)
+[스티브께서 가라사대, “아이폰이 있으라”](http://j.mp/1a2qkLK "10/6") - 원문 : [And Then Steve Said, ‘Let There Be an iPhone’](And Then Steve Said, ‘Let There Be an iPhone’)
 
-**_NEW_** [블랙베리의 몰락](https://j.mp/18Jhtzm "10/1") - 원문 : [Inside the fall of BlackBerry: How the smartphone inventor failed to adapt](http://www.theglobeandmail.com/report-on-business/the-inside-story-of-why-blackberry-is-failing/article14563602/?page=all)
+[블랙베리의 몰락](https://j.mp/18Jhtzm "10/1") - 원문 : [Inside the fall of BlackBerry: How the smartphone inventor failed to adapt](http://www.theglobeandmail.com/report-on-business/the-inside-story-of-why-blackberry-is-failing/article14563602/?page=all)
 
-**_NEW_** [벤처캐피탈로부터 투자 유치 후 실패한 스타트업의 자기 반성 @Sonar Media](http://j.mp/1eTkZ0j "9/30") - 원문 : [Lessons Learned from the rise and fall of @Sonar](https://medium.com/p/72c6f8bec7df)
+[벤처캐피탈로부터 투자 유치 후 실패한 스타트업의 자기 반성 @Sonar Media](http://j.mp/1eTkZ0j "9/30") - 원문 : [Lessons Learned from the rise and fall of @Sonar](https://medium.com/p/72c6f8bec7df)
 
-**_NEW_** [야후 CEO, 매리사 메이어의 비공인 전기](http://j.mp/1bibZOs "9/29") - 원문 : [The Truth About Marissa Mayer: An Unauthorized Biography](http://www.businessinsider.com/marissa-mayer-biography-2013-8?op=1)
+[야후 CEO, 매리사 메이어의 비공인 전기](http://j.mp/1bibZOs "9/29") - 원문 : [The Truth About Marissa Mayer: An Unauthorized Biography](http://www.businessinsider.com/marissa-mayer-biography-2013-8?op=1)
 
-**_NEW_** [제프 베조스가 전하는 최고의 20가지 조언](http://j.mp/184nw2G "9/26") - 원문 : [The 20 Smartest Things Jeff Bezos Has Ever Said](http://www.fool.com/investing/general/2013/09/09/the-25-smartest-things-jeff-bezos-has-ever-said.aspx)
+[제프 베조스가 전하는 최고의 20가지 조언](http://j.mp/184nw2G "9/26") - 원문 : [The 20 Smartest Things Jeff Bezos Has Ever Said](http://www.fool.com/investing/general/2013/09/09/the-25-smartest-things-jeff-bezos-has-ever-said.aspx)
 
-**_NEW_** [내가 공짜로 일하지 않는 이유 7가지](http://www.haeyounglee.com/post/41832328767/no-free-lunch "9/25") - 원문 : [7 Reasons Why I Can’t Do “Free”](http://www.sharonhayes.com/musings/no-free-lunch/)
+[내가 공짜로 일하지 않는 이유 7가지](http://www.haeyounglee.com/post/41832328767/no-free-lunch "9/25") - 원문 : [7 Reasons Why I Can’t Do “Free”](http://www.sharonhayes.com/musings/no-free-lunch/)
 
-**_NEW_** [헛소리를 가려내는 법](http://www.haeyounglee.com/post/41682966835/how-to-detect-bullshit "9/25") - 원문 : [HOW TO DETECT BULLSHIT](http://scottberkun.com/essays/53-how-to-detect-bullshit/)
+[헛소리를 가려내는 법](http://www.haeyounglee.com/post/41682966835/how-to-detect-bullshit "9/25") - 원문 : [HOW TO DETECT BULLSHIT](http://scottberkun.com/essays/53-how-to-detect-bullshit/)
 
-**_NEW_** [학계를 떠나는 한 박사과정 학생의 뜨거운 질타](http://newspeppermint.com/2013/09/23/epfl/ "9/24") - 원문 : [An Aspiring Scientist’s Frustration with Modern-Day Academia: A Resignation](http://crypto.junod.info/2013/09/09/an-aspiring-scientists-frustration-with-modern-day-academia-a-resignation/)
+[학계를 떠나는 한 박사과정 학생의 뜨거운 질타](http://newspeppermint.com/2013/09/23/epfl/ "9/24") - 원문 : [An Aspiring Scientist’s Frustration with Modern-Day Academia: A Resignation](http://crypto.junod.info/2013/09/09/an-aspiring-scientists-frustration-with-modern-day-academia-a-resignation/)
 
-**_NEW_** [마케팅 비용 한푼도 안쓰고 10만 사용자를 얻는 방법](http://j.mp/1fYtxzc "9/11") - 원문 : [What are key strategies to acquire first 100K users with zero marketing budget?](http://www.quora.com/What-are-key-strategies-to-acquire-first-100K-users-with-zero-marketing-budget)
+[마케팅 비용 한푼도 안쓰고 10만 사용자를 얻는 방법](http://j.mp/1fYtxzc "9/11") - 원문 : [What are key strategies to acquire first 100K users with zero marketing budget?](http://www.quora.com/What-are-key-strategies-to-acquire-first-100K-users-with-zero-marketing-budget)
 
-**_NEW_** [회사를 세우고 운영하는데 대한 궁극의 치트시트](http://j.mp/1b0n09t "9/10") - 원문 : [The Ultimate Cheat Sheet For Starting And Running A Business](http://jamesaltucher.quora.com/The-Ultimate-Cheat-Sheet-For-Starting-And-Running-A-Business?srid=htAd&amp;share=1)
+[회사를 세우고 운영하는데 대한 궁극의 치트시트](http://j.mp/1b0n09t "9/10") - 원문 : [The Ultimate Cheat Sheet For Starting And Running A Business](http://jamesaltucher.quora.com/The-Ultimate-Cheat-Sheet-For-Starting-And-Running-A-Business?srid=htAd&amp;share=1)
 
 [골수 팬 1,000명](http://www.haeyounglee.com/post/59245010136/1000-true-fans) - 원문 : [1,000 True Fans](http://www.kk.org/thetechnium/archives/2008/03/1000_true_fans.php)
 
-**_NEW_** [엔지니어(개발자)와 일하는 방법](http://j.mp/1629vlV "9/5") - 원문 : [How to Work with Engineers](https://medium.com/the-year-of-the-looking-glass/a3163ff1eced)
+[엔지니어(개발자)와 일하는 방법](http://j.mp/1629vlV "9/5") - 원문 : [How to Work with Engineers](https://medium.com/the-year-of-the-looking-glass/a3163ff1eced)
 
 [PM(기획자)과 일하는 방법](http://j.mp/14rpBp7) - 원문 : [How to Work with PMs](https://medium.com/the-year-of-the-looking-glass/3e852d5eccf5)
 
@@ -538,4 +536,5 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [Jeff Bezos 의 10가지 리더쉽 레슨](http://allaboutetp.wordpress.com/2012/04/05/jeffbezos/)
  - 원문 : [Jeff Bezos’s Top 10 Leadership Lessons](http://www.forbes.com/sites/georgeanders/2012/04/04/bezos-tips/)
 
-오탈자나 잘못된 링크도 댓글로 제보해 주세요!
+---
+이 곳은 자유롭게 !
