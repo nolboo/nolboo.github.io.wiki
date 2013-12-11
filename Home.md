@@ -486,55 +486,38 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [8살 아이들이 코딩을 배워야하는 이유](http://profjkim.egloos.com/2087651)
  - 원문 : [Why your 8-year-old should be coding](http://venturebeat.com/2013/04/12/why-your-8-year-old-should-be-coding/)
 
-[What makes a good engineering culture?](http://jhrogue.blogspot.kr/2012/05/b-what-makes-good-engineering-culture.html)
- - 원문 : [What makes a good engineering culture?](http://www.quora.com/Software-Engineering/What-makes-a-good-engineering-culture)
+[What makes a good engineering culture?](http://jhrogue.blogspot.kr/2012/05/b-what-makes-good-engineering-culture.html) - 원문 : [What makes a good engineering culture?](http://www.quora.com/Software-Engineering/What-makes-a-good-engineering-culture)
 
-[왜 소프트웨어가 세상을 집어삼키고 있나?](http://undertheradar.co.kr/2013/07/22/%EC%99%9C-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B0%80-%EC%84%B8%EC%83%81%EC%9D%84-%EC%A7%91%EC%96%B4%EC%82%BC%ED%82%A4%EA%B3%A0-%EC%9E%88%EB%82%98why-software-is-eating-the-world/)
- - 원문 : [Why Software Is Eating The World](http://online.wsj.com/article/SB10001424053111903480904576512250915629460.html)
+[왜 소프트웨어가 세상을 집어삼키고 있나?](http://undertheradar.co.kr/2013/07/22/%EC%99%9C-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B0%80-%EC%84%B8%EC%83%81%EC%9D%84-%EC%A7%91%EC%96%B4%EC%82%BC%ED%82%A4%EA%B3%A0-%EC%9E%88%EB%82%98why-software-is-eating-the-world/) - 원문 : [Why Software Is Eating The World](http://online.wsj.com/article/SB10001424053111903480904576512250915629460.html)
 
-[왜 스타트업을 하지 않으면 안되는가?](http://www.allaboutetp.blogspot.kr/2012/01/blog-post.html)
- - 원문 : [Why to Not Not Start a Startup](http://www.paulgraham.com/notnot.html)
+[왜 스타트업을 하지 않으면 안되는가?](http://www.allaboutetp.blogspot.kr/2012/01/blog-post.html) - 원문 : [Why to Not Not Start a Startup](http://www.paulgraham.com/notnot.html)
 
-[스타트업, 어떻게 시작해야 하나?](http://jimmyrim.com/159)
- - 원문 : [How to Start a Startup](http://paulgraham.com/start.html)
+[스타트업, 어떻게 시작해야 하나?](http://jimmyrim.com/159) - 원문 : [How to Start a Startup](http://paulgraham.com/start.html)
 
-[우리가 바라는 창업가의 자질](http://www.jimmyrim.com/161)
- - 원문 : [What We Look fot in Founders](http://paulgraham.com/founders.html)
+[우리가 바라는 창업가의 자질](http://www.jimmyrim.com/161) - 원문 : [What We Look fot in Founders](http://paulgraham.com/founders.html)
 
-[스타트업 = 성장](http://yoonchee.com/post/34730792523)
- - 원문 : [Sartup = Growth](http://www.paulgraham.com/growth.html)
+[스타트업 = 성장](http://yoonchee.com/post/34730792523) - 원문 : [Sartup = Growth](http://www.paulgraham.com/growth.html)
 
-[세상에서 가장 웃긴 스타트업 아이디어들](http://sangminpark.wordpress.com/2013/06/24/%EC%84%B8%EC%83%81%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EC%9B%83%EA%B8%B4-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%93%A4/)
- - 원문 : [★What were the most ridiculous startup ideas that eventually became successful?](http://www.quora.com/What-were-the-most-ridiculous-startup-ideas-that-eventually-became-successful#ans2309896)
+[세상에서 가장 웃긴 스타트업 아이디어들](http://sangminpark.wordpress.com/2013/06/24/%EC%84%B8%EC%83%81%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EC%9B%83%EA%B8%B4-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%93%A4/) - 원문 : [★What were the most ridiculous startup ideas that eventually became successful?](http://www.quora.com/What-were-the-most-ridiculous-startup-ideas-that-eventually-became-successful#ans2309896)
 
-[Dropbox 의 초기 사업계획서 (YC funding제출)](http://v.daum.net/link/11726078)
- - 원문 : 드랍박스 링크 유실:;
+[Dropbox 의 초기 사업계획서 (YC funding제출)](http://v.daum.net/link/11726078) - 원문 : 드랍박스 링크 유실:;
 
-[왜 당신의 스타트업은 개발자에게 인기가 없나](http://techit.kr/12460)
- - 원문 : [Why Developers Aren’t Interested In Your Startup](http://numeratechoir.com/why-developers-arent-interested-in-your-startup/)
+[왜 당신의 스타트업은 개발자에게 인기가 없나](http://techit.kr/12460) - 원문 : [Why Developers Aren’t Interested In Your Startup](http://numeratechoir.com/why-developers-arent-interested-in-your-startup/)
 
-[Startup에서 채용오류를 줄이는 5가지 방법](http://subokim.wordpress.com/2012/01/30/startup-employ-error/)
- - 원문 : [How To Avoid Hiring The Wrong Person For Your Startup](http://mashable.com/2012/01/29/avoid-hiring-the-wrong-person/)
+[Startup에서 채용오류를 줄이는 5가지 방법](http://subokim.wordpress.com/2012/01/30/startup-employ-error/) - 원문 : [How To Avoid Hiring The Wrong Person For Your Startup](http://mashable.com/2012/01/29/avoid-hiring-the-wrong-person/)
 
 [번역: 스타트업 아이디어](http://j.mp/16ixSdY)
 
-[스타트업의 아이디어 얻는 방법](http://mimul.com/pebble/default/2013/07/24/1374675310384.html)
- - 원문 : [How to get startup ideas](http://paulgraham.com/startupideas.html)
+[스타트업의 아이디어 얻는 방법](http://mimul.com/pebble/default/2013/07/24/1374675310384.html) - 원문 : [How to get startup ideas](http://paulgraham.com/startupideas.html)
 
-[창의성의 비밀](http://abulaphiaa.wordpress.com/2012/03/21/how-to-be-creative/)
- - 원문 : [How To Be Creative](http://online.wsj.com/article/SB10001424052970203370604577265632205015846.html)
+[창의성의 비밀](http://abulaphiaa.wordpress.com/2012/03/21/how-to-be-creative/) - 원문 : [How To Be Creative](http://online.wsj.com/article/SB10001424052970203370604577265632205015846.html)
 
-[서비스 비즈니스의 원칙](http://story.pxd.co.kr/759)
- - 원문 : [The Laws of Service Businesses](http://davidmaister.com/articles/the-laws-of-service-businesses/)
+[서비스 비즈니스의 원칙](http://story.pxd.co.kr/759) - 원문 : [The Laws of Service Businesses](http://davidmaister.com/articles/the-laws-of-service-businesses/)
 
-[엔터프라이즈 S/W를 둘러싼 편견 5가지를 박살내보겠다](http://isao76.egloos.com/2262006)
- - 원문 : [エンタープライズ向けスタートアップを巡る5つの神話を論破する](http://jp.techcrunch.com/2012/01/03/20120101five-myths-of-the-enterprise-startup/)
+[엔터프라이즈 S/W를 둘러싼 편견 5가지를 박살내보겠다](http://isao76.egloos.com/2262006) - 원문 : [エンタープライズ向けスタートアップを巡る5つの神話を論破する](http://jp.techcrunch.com/2012/01/03/20120101five-myths-of-the-enterprise-startup/)
 
-[완벽한 블로그 포스트 작성법](http://goodgle.kr/4070)
- - 원문 : [How to Write the Perfect Blog Post](http://socialtriggers.com/perfect-blog-post/)
+[완벽한 블로그 포스트 작성법](http://goodgle.kr/4070) - 원문 : [How to Write the Perfect Blog Post](http://socialtriggers.com/perfect-blog-post/)
 
-[Jeff Bezos 의 10가지 리더쉽 레슨](http://allaboutetp.wordpress.com/2012/04/05/jeffbezos/)
- - 원문 : [Jeff Bezos’s Top 10 Leadership Lessons](http://www.forbes.com/sites/georgeanders/2012/04/04/bezos-tips/)
+[Jeff Bezos 의 10가지 리더쉽 레슨](http://allaboutetp.wordpress.com/2012/04/05/jeffbezos/) - 원문 : [Jeff Bezos’s Top 10 Leadership Lessons](http://www.forbes.com/sites/georgeanders/2012/04/04/bezos-tips/)
 
 ---
-이 곳은 자유롭게 !
