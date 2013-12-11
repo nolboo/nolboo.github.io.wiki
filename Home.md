@@ -314,6 +314,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Gimp 2.8 사용자 설명서 - 진행중](http://docs.gimp.org/2.8/ko/) - 원문 : [Gimp 2.8 User Manual](http://docs.gimp.org/2.8/en/)
 
+[Professional Frontend Engineering](http://elegantcoder.com/pro-ft-engineer) - 원문 : [Professional Frontend Engineering - Youtube](https://www.youtube.com/watch?v=B9n3Fy7rJmA)
 ## Git
 
 [깃허브 완전 초보](http://j.mp/18GPAt2) - 원문 : 
