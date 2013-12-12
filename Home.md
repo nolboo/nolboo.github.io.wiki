@@ -106,6 +106,10 @@
 
 [HTML5 모바일 App.의 대해부](http://abulaphiaa.wordpress.com/2011/09/08/anatomy-of-a-html5-mobile-app/) - 원문 : [Anatomy of a HTML5 Mobile Application](http://w3cubes.com/blog/2011/10/26/anatomy-of-a-html5-mobile-application/)
 
+[두개의 viewport 에 대하여 (part 1) - viewport, window, html 의 크기](http://codeflow.co.kr/question/756/%EB%91%90%EA%B0%9C%EC%9D%98-viewport-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-part-1-viewport-window-html-%EC%9D%98-%ED%81%AC%EA%B8%B0/) - 원문 : [A tale of two viewports — part one](http://www.quirksmode.org/mobile/viewports.html)
+
+[두개의 viewport 에 관하여 (part 2)](http://codeflow.co.kr/question/760/%EB%91%90%EA%B0%9C%EC%9D%98-viewport-%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC-part-2/) 원문 : [A tale of two viewports — part two](http://www.quirksmode.org/mobile/viewports2.html)
+
 ## Javascript
 
 [에어비엔비 자바스크립트 스타일 가이드](http://j.mp/HMllYI) - 원문 : [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
