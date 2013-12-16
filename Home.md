@@ -5,7 +5,6 @@
 * 카테고리는 먼저 마크다운 형식의 헤더로 구분하고 숫자가 많아지면 별도의 페이지로 독립시킨 후 위키 홈에서는 링크를 거는 방식을 취합니다.
 * 현재 카테고리가 프로그래밍과 스타트업 경영에 치우쳐 있으나, 올리시는 분이 직접 카테고리를 만들어 올려주시면 됩니다.
 
-[[_TOC_]]
 ---
 ## 블로그
 
@@ -271,6 +270,8 @@
 [Cliff Bleszinski 가 쓴 게임개발자의 플래시카드](http://breadceo.wordpress.com/2012/08/10/cliff-bleszinskis-game-developer-flashcards/) - 원문 : [Cliff Bleszinski’s Game Developer Flashcards](http://www.gamasutra.com/view/feature/175586/cliff_bleszinskis_game_developer_.php)
 
 ## 기타(아직 분류하기 애매한 것들)
+
+[부지런한 개발자, 게으른 개발자](http://j.mp/1bSvHSv) - 원문 : [Are Your Programmers Working Hard, Or Are They Lazy?](http://mikehadlow.blogspot.kr/2013/12/are-your-programmers-working-hard-or.html)
 
 [뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
 
