@@ -253,6 +253,10 @@
 
 [iOS 5에서 아이클라우드 시작하기 파트 2](http://www.raywenderlich.com/ko/25546/ios-5%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%ED%8C%8C%ED%8A%B8-2) - 원문 : [Beginning iCloud in iOS 5 Tutorial Part 2](http://www.raywenderlich.com/6031/beginning-icloud-in-ios-5-tutorial-part-2)
 
+[iOS 6에서 오토 레이아웃 시작하기. 파트 1/1](http://www.raywenderlich.com/ko/21139/ios-6에서-오토-레이아웃-시작하기-파트-1-1) - 원문 : [Beginning Auto Layout in iOS 6: Part 1/2](http://www.raywenderlich.com/20881/beginning-auto-layout-part-1-of-2)
+
+[iOS 6에서 오토 레이아웃 시작하기. 파트 2/2](http://www.raywenderlich.com/ko/21261/ios-6에서-오토-레이아웃-시작하기-파트-2) - 원문 : [Beginning Auto Layout in iOS 6: Part 2/2](http://www.raywenderlich.com/20897/beginning-auto-layout-part-2-of-2)
+
 ## MongoDB
 
 [MongoDB With RAID 10 on Ubuntu 11.04](http://charsyam.wordpress.com/2012/01/15/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-with-raid-10-on-ubuntu-11-04/) - 원문 : [MongoDB with RAID 10 on Ubuntu 11.04](http://blog.troygrosfield.com/2011/11/08/mongodb-with-raid-10-on-ubuntu-11-04/)
