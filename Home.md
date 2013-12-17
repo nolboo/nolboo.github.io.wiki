@@ -157,6 +157,10 @@
 
 [D3.js API Doc Translated to korean](https://github.com/zziuni/d3) - 원문 : [D3.js](http://d3js.org/)
 
+[자바스크립트의 변수범위와 호이스팅](http://chanlee.github.io/post/javascript-variable-scope-and-hoisting/) - 원문 : [JavaScript Variable Scope and Hoisting Explained](http://javascriptissexy.com/javascript-variable-scope-and-hoisting-explained/)
+
+[자바스크립트 클로저 쉽게 이해하기](http://chanlee.github.io/post/understand-javascript-closure/) - 원문 : [Understand JavaScript Closures With Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/) 
+
 ### Nodejs
 
 [Node.js Manual &amp; Documentation](http://nodejs.sideeffect.kr/docs/ "10/24") - 원문 : [Node.js Manual &amp; Documentation](http://nodejs.org/api/)
