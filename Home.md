@@ -207,9 +207,11 @@
 
 [Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
 
-## Ruby on Rails
+## Ruby
 
 [Ruby on Rails Tutorial (Rails3.2) 번역 - 1장 (총11장)](http://bzwear.blog.me/70138914244) - 원문 : [Ruby on Rails Tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
+
+[알아두면 도움이 되는 55가지 루비 기법](https://gist.github.com/nacyot/7624036) - 원문 : [知って得する！５５のRubyのトリビアな記法](http://melborne.github.io/2013/03/04/ruby-trivias-you-should-know-4/)
 
 ## PHP
 
