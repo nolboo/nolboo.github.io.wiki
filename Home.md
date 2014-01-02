@@ -116,6 +116,8 @@
 
 ## Javascript
 
+[자바스크립트에서 strict mode를 사용해야 하는 이유](http://bit.ly/19LHyB5) - 원문 : [What does “use strict” do in JavaScript, and what is the reasoning behind it?](http://stackoverflow.com/questions/1335851/what-does-use-strict-do-in-javascript-and-what-is-the-reasoning-behind-it)
+
 [에어비엔비 자바스크립트 스타일 가이드](http://j.mp/HMllYI) - 원문 : [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
 [디자이너를 위한 자바스크립트](http://j.mp/1e9Ptev) - 원문 : [JavaScript for Designers with Rachel Nabors](http://nolboo.github.io/trans/)
