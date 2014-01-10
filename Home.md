@@ -112,11 +112,17 @@
 
 [두개의 viewport 에 관하여 (part 2)](http://codeflow.co.kr/question/760/%EB%91%90%EA%B0%9C%EC%9D%98-viewport-%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC-part-2/) 원문 : [A tale of two viewports — part two](http://www.quirksmode.org/mobile/viewports2.html)
 
+### Prepocessor
+
+[Jade 매뉴얼](http://blog.doortts.com/223) - 원문 : []()
+
 ## Accessibility
 
 [WCAG 2.0](http://naradesign.net/wcag/) - 원문 : [http://www.w3.org/TR/WCAG20/#guidelines](http://www.w3.org/TR/WCAG20/#guidelines)
 
 ## Javascript
+
+[45 Useful Javascript Tips (번역본)](http://r2fresh.tumblr.com/post/72532030080/45-useful-javascript-tips) - 원문 : [45 Useful Javascript Tips](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
 
 [자바스크립트에서 strict mode를 사용해야 하는 이유](http://bit.ly/19LHyB5) - 원문 : [What does “use strict” do in JavaScript, and what is the reasoning behind it?](http://stackoverflow.com/questions/1335851/what-does-use-strict-do-in-javascript-and-what-is-the-reasoning-behind-it)
 
