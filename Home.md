@@ -415,6 +415,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [폴 그레이엄이 말하는 글로벌 스타트업 투자 트렌드](http://j.mp/1inMr6O "11/18") - 원문 : [Startup Investing Trends](http://www.paulgraham.com/invtrend.html)
 
+[“자신의 정체성 최소화하기” by 폴 그레이엄](http://bit.ly/1dBMlmq) - 원문 : [Keep Your Identity Small](http://paulgraham.com/identity.html)
+
 [창업의 실체](http://design-play-textcube.blogspot.kr/2009/10/창업의-실체.html "10/31") - 원문 : [What Startups Are Really Like](http://www.paulgraham.com/really.html)
 
 [트위터 탄생 설화](http://j.mp/HeTT5p "10/22") - 원문 : [All Is Fair in Love and Twitter](http://www.nytimes.com/2013/10/13/magazine/all-is-fair-in-love-and-twitter.html?_r=0)
