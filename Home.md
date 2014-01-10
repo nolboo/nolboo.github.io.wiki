@@ -293,6 +293,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[오픈 소스, 왜 해야 하나?](http://subokim.wordpress.com/2011/09/28/why-open-source/) - 원문 : [An exploration of open source business models, FOSS4G 2011 Keynote](http://presentations.opengeo.org/2011_FOSS4G/foss4g2011_keynote.pdf)
+
 [부지런한 개발자, 게으른 개발자](http://j.mp/1bSvHSv) - 원문 : [Are Your Programmers Working Hard, Or Are They Lazy?](http://mikehadlow.blogspot.kr/2013/12/are-your-programmers-working-hard-or.html)
 
 [뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
