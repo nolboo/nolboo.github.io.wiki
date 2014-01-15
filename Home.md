@@ -409,6 +409,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[혁신과 비혁신의 차이](http://bit.ly/1kBNQtX) - 원문 : [Can-Do vs. Can’t-Do Culture](http://recode.net/2014/01/01/can-do-vs-cant-do-culture/)
+
 ['더 똑똑하게’ 투자받는 방법](http://j.mp/1crAdUt) - 원문 : [How to Raise Money](http://paulgraham.com/fr.html)
 
 [’10억 달러’ 스타트업들의 성공에는 공통점이 있다?](http://j.mp/Ivi40K "11/29") - 원문 : [Welcome To The Unicorn Club: Learning From Billion-Dollar Startups](http://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/)
