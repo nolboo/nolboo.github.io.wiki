@@ -122,6 +122,8 @@
 
 ## Javascript
 
+[자바스크립트 자습서](http://www.codingnuri.com/javascript-tutorial/index.html) - 원문 : [IT In Practice](http://www.itinpractice.com/)
+
 [45 Useful Javascript Tips (번역본)](http://r2fresh.tumblr.com/post/72532030080/45-useful-javascript-tips) - 원문 : [45 Useful Javascript Tips](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
 
 [자바스크립트에서 strict mode를 사용해야 하는 이유](http://bit.ly/19LHyB5) - 원문 : [What does “use strict” do in JavaScript, and what is the reasoning behind it?](http://stackoverflow.com/questions/1335851/what-does-use-strict-do-in-javascript-and-what-is-the-reasoning-behind-it)
