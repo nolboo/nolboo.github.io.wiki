@@ -235,6 +235,8 @@
 
 [알아두면 도움이 되는 55가지 루비 기법](https://gist.github.com/nacyot/7624036) - 원문 : [知って得する！５５のRubyのトリビアな記法](http://melborne.github.io/2013/03/04/ruby-trivias-you-should-know-4/)
 
+[Sinatra 문서](http://www.sinatrarb.com/intro-ko.html) - 원문 : [Sinatra Documentation](http://www.sinatrarb.com/intro.html)
+
 ## PHP
 
 [PHP: The Right Way](http://wafe.github.io/php-the-right-way/) - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
