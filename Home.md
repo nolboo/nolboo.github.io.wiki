@@ -425,6 +425,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[대부분의 스타트업이 실패하는 이유](http://bit.ly/1aS1DZj) - 원문 : [The one reason why most startups fail](http://pando.com/2014/01/28/the-one-reason-why-most-startups-fail/)
+
 [혁신과 비혁신의 차이](http://bit.ly/1kBNQtX) - 원문 : [Can-Do vs. Can’t-Do Culture](http://recode.net/2014/01/01/can-do-vs-cant-do-culture/)
 
 ['더 똑똑하게’ 투자받는 방법](http://j.mp/1crAdUt) - 원문 : [How to Raise Money](http://paulgraham.com/fr.html)
