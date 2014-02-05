@@ -440,6 +440,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[관리자의 시간표와 생산자의 시간표](http://on.fb.me/1c2lEqL) - 원문 : [Maker's Schedule, Manager's Schedule](http://www.paulgraham.com/makersschedule.html)
+
 [수익 제로, 초기 기업의 가치 평가 방법](http://bit.ly/1nND6rv) - 원문 : [How Do Investors Value Pre-Revenue Companies? - Forbes](http://www.forbes.com/sites/quora/2014/01/24/how-do-investors-value-pre-revenue-companies/)
 
 [대부분의 스타트업이 실패하는 이유](http://bit.ly/1aS1DZj) - 원문 : [The one reason why most startups fail](http://pando.com/2014/01/28/the-one-reason-why-most-startups-fail/)
