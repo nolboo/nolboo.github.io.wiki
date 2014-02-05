@@ -153,6 +153,15 @@
 [Javascript의 핵심 - ECMAScript](http://www.internetmap.kr/1412)  
 [JavaScript. The Core](http://frends.kr/post/javascript-the-core/) - 원문 : [JavaScript. The core.](http://dmitrysoshnikov.com/ecmascript/javascript-the-core/)
 
+[[번역] ECMA-262-3 in detail. Chapter 1. Execution Contexts.](http://huns.me/%EB%B2%88%EC%97%AD-ecma-262-3-in-detail-chapter-1-execution-contexts/)  
+[[번역] ECMA-262-3 in detail. Chapter 2. Variable object.](http://huns.me/%EB%B2%88%EC%97%AD-ecma-262-3-in-detail-chapter-2-variable-object/)  
+[[번역] ECMA-262-3 in detail. Chapter 3. This.](http://huns.me/ecma-262-3-in-detail-chapter-3-this/)  
+[[번역] ECMA-262-3 in detail. Chapter 5. Functions.](http://huns.me/%EB%B2%88%EC%97%AD-ecma-262-3-in-detail-chapter-5-functions/)  
+
+
+
+
+
 [JavaScript Scoping and Hoisting](http://nodejs-kr.org/insidejs/archives/161) - 원문 : [JavaScript Scoping and Hoisting](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
 
 [Backbone.js 0.9.2 문서 한글 번역](http://iwidgets.kr/document/backbonejs.html)  
