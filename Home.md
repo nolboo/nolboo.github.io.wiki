@@ -98,7 +98,7 @@
 
 [실용적인 REST 이야기 1/2](http://m.blog.naver.com/PostView.nhn?blogId=huewu&logNo=110102472786&categoryNo=0&currentPage=2&sortType=recent) [실용적인 REST 이야기 2/2](http://m.blog.naver.com/PostView.nhn?blogId=huewu&logNo=110102524575&categoryNo=0&currentPage=2&sortType=recent) - 원문 : [A Brief Introduction to REST](http://www.infoq.com/articles/rest-introduction)
 
-[CSSLint 규칙](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99) - 원문[CSSLint Rules](https://github.com/stubbornella/csslint/wiki/Rules)
+[CSSLint 규칙](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99) - 원문 : [CSSLint Rules](https://github.com/stubbornella/csslint/wiki/Rules)
 
 ## Mobile
 
