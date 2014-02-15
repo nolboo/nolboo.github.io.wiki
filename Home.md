@@ -124,6 +124,8 @@
 
 ## Javascript
 
+[JavaScript Promises](http://www.html5rocks.com/ko/tutorials/es6/promises/) - 원본 : [JavaScript Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)
+
 [자바스크립트 자습서](http://www.codingnuri.com/javascript-tutorial/index.html) - 원문 : [IT In Practice](http://www.itinpractice.com/)
 
 [45 Useful Javascript Tips (번역본)](http://r2fresh.tumblr.com/post/72532030080/45-useful-javascript-tips) - 원문 : [45 Useful Javascript Tips](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
