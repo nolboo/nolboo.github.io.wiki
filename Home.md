@@ -392,6 +392,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
+[Reset 확실히 배우기](http://bit.ly/1bpCrcC) - 원문 : [Reset Demystified](http://git-scm.com/blog/2011/07/11/reset.html)
+
 [깃허브 완전 초보](http://j.mp/18GPAt2) - 원문 : 
 
 1.  [GitHub For Beginners: Don’t Get Scared, Get Started](http://j.mp/1g3el6I)
