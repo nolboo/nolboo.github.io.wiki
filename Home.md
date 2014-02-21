@@ -30,8 +30,6 @@
 
 [MDN CSS 기술문서 모음](http://j.mp/1aupjhz) - 원문 : [MDN - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-[HTML5 캔버스에서 드래그 앤 드롭을 이용하여 섬네일 만들기](http://j.mp/18cJ7Y7 "11/9") - 원문 : [Creating thumbnails with drag and drop and HTML5 canvas](https://hacks.mozilla.org/2012/02/creating-thumbnails-with-drag-and-drop-and-html5-canvas/)
-
 * [효율적인 CSS 작성하기](https://developer.mozilla.org/ko/docs/ko/Writing_Efficient_CSS)
 * [여러개의 배경 지정하기](https://developer.mozilla.org/ko/docs/CSS/Using_CSS_multiple_backgrounds)
 * [배경 이미지 크기 조정하기](https://developer.mozilla.org/ko/docs/CSS/Scaling_background_images)
@@ -41,6 +39,8 @@
 * [CSS3 컬럼](https://developer.mozilla.org/ko/docs/ko/CSS3_Columns)
 * [임의의 Element hover에서 발생하는 문제들](https://developer.mozilla.org/ko/docs/ko/Issues_Arising_From_Arbitrary-Element_hover)
 * [일관된 리스트 들여쓰기](https://developer.mozilla.org/ko/docs/ko/Consistent_List_Indentation)
+
+[HTML5 캔버스에서 드래그 앤 드롭을 이용하여 섬네일 만들기](http://j.mp/18cJ7Y7 "11/9") - 원문 : [Creating thumbnails with drag and drop and HTML5 canvas](https://hacks.mozilla.org/2012/02/creating-thumbnails-with-drag-and-drop-and-html5-canvas/)
 
 [CSS로 웹사이트를 인쇄가능하게 만들기](http://j.mp/14L2ANN) - 원문 : [Make your website printable with CSS](http://www.creativebloq.com/responsive-web-design/make-your-website-printable-css-3132929)
 
