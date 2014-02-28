@@ -229,6 +229,8 @@
 
 #### Meteor
 
+[Discover Meteor](http://kr.discovermeteor.com/) - 원문 : [Discover Meteor](https://www.discovermeteor.com/)
+
 [Meteor 0.5.0 문서](http://docs-ko.meteor.com/) - 원문 : [Meteor Document](http://docs.meteor.com/)
 
 #### Angular
