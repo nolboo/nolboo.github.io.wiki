@@ -124,6 +124,8 @@
 
 ## Javascript
 
+[클라이언트단 자바스크립트에 대한 5가지의 놀라우리 만큼 고통스러운 것들](http://bit.ly/1jHXfwk) - 원본 : [5 surprisingly painful things about client-side JS](https://sourcegraph.com/blog/switching-from-angularjs-to-server-side-html)
+
 [JavaScript Promises](http://www.html5rocks.com/ko/tutorials/es6/promises/) - 원본 : [JavaScript Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)
 
 [자바스크립트 자습서](http://www.codingnuri.com/javascript-tutorial/index.html) - 원문 : [IT In Practice](http://www.itinpractice.com/)
