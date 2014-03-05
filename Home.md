@@ -453,6 +453,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[Paul Graham - 끊임없이 진취적인](http://bit.ly/1hJe221) - 원문 : [Relentlessly Resourceful](http://paulgraham.com/relres.html)
+
 [반응기 vs 성장기](http://bit.ly/1hFHCWp) - 원문 : [Traction vs Growth](http://www.coelevate.com/essays/traction-vs-growth)
 
 [Paul Graham - 규모가 안 나오는 일들을 해라](http://bit.ly/1c4wMcp) - 원문 : [Do Things that Don't Scale](http://paulgraham.com/ds.html)
