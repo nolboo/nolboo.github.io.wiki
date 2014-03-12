@@ -124,6 +124,8 @@
 
 ## Javascript
 
+[Private Members in JavaScript - Douglas Crockford](http://mulriver.egloos.com/4666528) - 원문 : [Private Members in JavaScript](http://javascript.crockford.com/private.html)
+
 [Javascript: 세상에서 제일 잘못 이해되고 있는 언어 by Douglas Crokford](http://vandbt.tistory.com/36) - 원문 : [JavaScript: The World's Most Misunderstood Programming Language](http://javascript.crockford.com/javascript.html)
 
 [클라이언트단 자바스크립트에 대한 5가지의 놀라우리 만큼 고통스러운 것들](http://bit.ly/1jHXfwk) - 원문 : [5 surprisingly painful things about client-side JS](https://sourcegraph.com/blog/switching-from-angularjs-to-server-side-html)
