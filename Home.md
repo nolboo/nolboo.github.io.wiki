@@ -122,6 +122,8 @@
 
 [WCAG 2.0](http://naradesign.net/wcag/) - 원문 : [http://www.w3.org/TR/WCAG20/#guidelines](http://www.w3.org/TR/WCAG20/#guidelines)
 
+[WebAIM – 스크린리더 사용자 조사 #5 리포트](http://yamoo9.net/webaim-screen-reader-survey-5/)  - 원문 : [Screen Reader User Survey #5 Results](http://webaim.org/projects/screenreadersurvey5/)
+
 ## Javascript
 
 [Private Members in JavaScript - Douglas Crockford](http://mulriver.egloos.com/4666528) - 원문 : [Private Members in JavaScript](http://javascript.crockford.com/private.html)
