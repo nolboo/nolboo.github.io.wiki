@@ -124,9 +124,11 @@
 
 ## Javascript
 
-[클라이언트단 자바스크립트에 대한 5가지의 놀라우리 만큼 고통스러운 것들](http://bit.ly/1jHXfwk) - 원본 : [5 surprisingly painful things about client-side JS](https://sourcegraph.com/blog/switching-from-angularjs-to-server-side-html)
+[Javascript: 세상에서 제일 잘못 이해되고 있는 언어 by Douglas Crokford](http://vandbt.tistory.com/36) - 원문 : [JavaScript: The World's Most Misunderstood Programming Language](http://javascript.crockford.com/javascript.html)
 
-[JavaScript Promises](http://www.html5rocks.com/ko/tutorials/es6/promises/) - 원본 : [JavaScript Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)
+[클라이언트단 자바스크립트에 대한 5가지의 놀라우리 만큼 고통스러운 것들](http://bit.ly/1jHXfwk) - 원문 : [5 surprisingly painful things about client-side JS](https://sourcegraph.com/blog/switching-from-angularjs-to-server-side-html)
+
+[JavaScript Promises](http://www.html5rocks.com/ko/tutorials/es6/promises/) - 원문 : [JavaScript Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)
 
 [자바스크립트 자습서](http://www.codingnuri.com/javascript-tutorial/index.html) - 원문 : [IT In Practice](http://www.itinpractice.com/)
 
