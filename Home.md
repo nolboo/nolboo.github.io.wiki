@@ -127,6 +127,7 @@
 ## Javascript
 
 [자바스크립트 제대로 배우기](http://nolboo.github.io/blog/2014/03/13/how-to-learn-javascript-properly/) - 원문 : [How to Learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
+
 [backbone-fundamentals] https://github.com/ssdosso/backbone - 원문 http://addyosmani.github.io/backbone-fundamentals/
 
 [Private Members in JavaScript - Douglas Crockford](http://mulriver.egloos.com/4666528) - 원문 : [Private Members in JavaScript](http://javascript.crockford.com/private.html)
