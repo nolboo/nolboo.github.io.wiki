@@ -437,6 +437,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [A successful git branching model](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html)
 
+[A Successful Git Branching Model](http://hundredin.net/2014/04/06/a-successful-git-branching-model/)
+
 [GIT 작업 흐름](http://dalinaum-kr.tumblr.com/post/15516936704/git-work-flow) - 원문 : [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 [Useful Github Patterns](http://dogfeet.github.io/articles/2013/git-useful-github-pattern.html) - 원문 : [Useful Github Patterns](http://blog.quickpeople.co.uk/2013/07/10/useful-github-patterns/)
