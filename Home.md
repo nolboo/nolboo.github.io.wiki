@@ -341,6 +341,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[C Programming FAQs](http://bit.ly/1g2VrdK) - 원문 : [comp.lang.c Frequently Asked Questions](http://c-faq.com/)
+
 [Emacs is sexy](http://bit.ly/1fLMbhN) 원문 : [Emacs is sexy](http://emacs.sexy)
 
 [레딧, 매 달 페이지뷰를 48억까지 올리면서 배운 레슨](http://besuccess.com/2014/01/reddit/) - 원문 : [High Scalability - High Scalability - Reddit: Lessons Learned from Mistakes Made Scaling to 1 Billion Pageviews a Month](http://highscalability.com/blog/2013/8/26/reddit-lessons-learned-from-mistakes-made-scaling-to-1-billi.html)
