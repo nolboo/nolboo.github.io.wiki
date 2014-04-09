@@ -471,6 +471,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[앱 내 구매로 돈 버는 40가지 비밀](http://bit.ly/ODDzPi) - 원문 : [40 Secrets to Making Money with In-App Purchases | Ray Wenderlich](http://www.raywenderlich.com/39647/40-secrets-to-making-money-with-in-app-purchases)
+
 [Paul Graham - 끊임없이 진취적인](http://bit.ly/1hJe221) - 원문 : [Relentlessly Resourceful](http://paulgraham.com/relres.html)
 
 [반응기 vs 성장기](http://bit.ly/1hFHCWp) - 원문 : [Traction vs Growth](http://www.coelevate.com/essays/traction-vs-growth)
