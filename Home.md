@@ -126,6 +126,8 @@
 
 ## Javascript
 
+[JavaScript Promises](http://www.mimul.com/pebble/default/2014/04/10/1397096687204.html) - 원문 : [JavaScript Promises ... In Wicked Detail - Matt Greer](http://mattgreer.org/articles/promises-in-wicked-detail/)
+
 [자바스크립트 제대로 배우기](http://nolboo.github.io/blog/2014/03/13/how-to-learn-javascript-properly/) - 원문 : [How to Learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 
 [backbone-fundamentals] https://github.com/ssdosso/backbone - 원문 http://addyosmani.github.io/backbone-fundamentals/
