@@ -414,6 +414,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
+[깃허브 치트시트](http://bit.ly/Qlmf2D) - 원문 : [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+
 [대화형 Rebase](http://bit.ly/1mzFOTv) - 원문 : [Interactive rebase](https://help.github.com/articles/interactive-rebase)
 
 [Reset 확실히 배우기](http://bit.ly/1bpCrcC) - 원문 : [Reset Demystified](http://git-scm.com/blog/2011/07/11/reset.html)
