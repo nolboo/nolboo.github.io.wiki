@@ -463,6 +463,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[UX와 디자인 실수로부터 배운 Buffer의 교훈](http://yojayyy.blogspot.kr/2013/03/ux-buffer.html) - 원문 : [Lessons We Learned from Our Biggest UX and Design Mistakes](http://sixrevisions.com/user-interface/ux-design-mistakes/)
+
 [플랫디자인의 5가지 특징](http://trendw.kr/design/201309/9012.t1m "9/17") - 원문 : [Principles of Flat Design](http://designmodo.com/flat-design-principles/)
 
 [사용자 인터페이스 디자인의 원칙](http://nastory.com/post/44099803302) - 원문 : [Principles of User Interface Design](http://bokardo.com/principles-of-user-interface-design/)
