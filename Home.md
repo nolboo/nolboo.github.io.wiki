@@ -343,6 +343,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[Dropbox 갤러리앱 성능 개선](http://yisangwook.tumblr.com/post/82871139092/dropbox-carousel-fast-sqlite-cache) - 원문 : [Building Carousel, Part I: How we made our networked mobile app feel fast and local](https://tech.dropbox.com/2014/04/building-carousel-part-i-how-we-made-our-networked-mobile-app-feel-fast-and-local/)
+
 [C Programming FAQs](http://bit.ly/1g2VrdK) - 원문 : [comp.lang.c Frequently Asked Questions](http://c-faq.com/)
 
 [Emacs is sexy](http://bit.ly/1fLMbhN) 원문 : [Emacs is sexy](http://emacs.sexy)
