@@ -126,6 +126,8 @@
 
 ## Javascript
 
+[Debugging Asynchronous JavaScript with Chrome DevTools - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/developertools/async-call-stack/) - 원문 : [Debugging Asynchronous JavaScript with Chrome DevTools - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/developertools/async-call-stack/)
+
 [JavaScript Promises](http://www.mimul.com/pebble/default/2014/04/10/1397096687204.html) - 원문 : [JavaScript Promises ... In Wicked Detail - Matt Greer](http://mattgreer.org/articles/promises-in-wicked-detail/)
 
 [자바스크립트 제대로 배우기](http://nolboo.github.io/blog/2014/03/13/how-to-learn-javascript-properly/) - 원문 : [How to Learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
