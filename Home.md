@@ -481,6 +481,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[1억달러 이상의 매출에 도달하기: 스타트업의 3 가지 단계에 대한 이해](http://undertheradar.co.kr/2014/04/23/132/) - 원문 : [Getting To $100M+ Revenue: Understanding The 3 Phases Of A Startup](http://thenextweb.com/entrepreneur/2014/04/15/getting-100m-revenue-understanding-3-phases-startup/)
+
 [앱 내 구매로 돈 버는 40가지 비밀](http://bit.ly/ODDzPi) - 원문 : [40 Secrets to Making Money with In-App Purchases | Ray Wenderlich](http://www.raywenderlich.com/39647/40-secrets-to-making-money-with-in-app-purchases)
 
 [Paul Graham - 끊임없이 진취적인](http://bit.ly/1hJe221) - 원문 : [Relentlessly Resourceful](http://paulgraham.com/relres.html)
