@@ -418,6 +418,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [더 나은 SEO를 위해 알기쉬운 사이트 구조 작성하기](http://elegantcoder.com/site-structure-seo) - 원문 : [Intelligent site structure for better SEO!](http://dev.opera.com/articles/view/intelligent-site-structure-for-better-se/)
 
+[Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask - Project management for Emacs package development](http://cask.github.io/)
+
 ## Git
 
 [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html) - 원문 : [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.html)
