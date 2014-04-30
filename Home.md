@@ -485,6 +485,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [디자이너의 다섯가지 덕목](http://blog.creation.net/471) - 원문 : [So You Want To Be A Designer: Top 5 List](http://www.azarask.in/blog/post/be-a-designer/)
 
+[조엘 마쉬의 UX 특강 31편](http://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
+
 ## 경영
 
 [1억달러 이상의 매출에 도달하기: 스타트업의 3 가지 단계에 대한 이해](http://undertheradar.co.kr/2014/04/23/132/) - 원문 : [Getting To $100M+ Revenue: Understanding The 3 Phases Of A Startup](http://thenextweb.com/entrepreneur/2014/04/15/getting-100m-revenue-understanding-3-phases-startup/)
