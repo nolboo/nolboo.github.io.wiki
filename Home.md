@@ -353,8 +353,6 @@
 
 [Emacs is sexy](http://bit.ly/1fLMbhN) - 원문 : [Emacs is sexy](http://emacs.sexy)
 
-[Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask](http://cask.github.io/)
-
 [레딧, 매 달 페이지뷰를 48억까지 올리면서 배운 레슨](http://besuccess.com/2014/01/reddit/) - 원문 : [High Scalability - High Scalability - Reddit: Lessons Learned from Mistakes Made Scaling to 1 Billion Pageviews a Month](http://highscalability.com/blog/2013/8/26/reddit-lessons-learned-from-mistakes-made-scaling-to-1-billi.html)
 
 [카드는 웹의 미래다](http://bit.ly/14EsQLS) - 원문 : [WHY CARDS ARE THE FUTURE OF THE WEB](http://insideintercom.io/why-cards-are-the-future-of-the-web/)
