@@ -309,6 +309,8 @@
 
 [Flask 0.9 documentation](http://kswa.codingstar.net:14705/html/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
 
+[뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
+
 ## R
 
 [R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
@@ -362,8 +364,6 @@
 [오픈 소스, 왜 해야 하나?](http://subokim.wordpress.com/2011/09/28/why-open-source/) - 원문 : [An exploration of open source business models, FOSS4G 2011 Keynote](http://presentations.opengeo.org/2011_FOSS4G/foss4g2011_keynote.pdf)
 
 [부지런한 개발자, 게으른 개발자](http://j.mp/1bSvHSv) - 원문 : [Are Your Programmers Working Hard, Or Are They Lazy?](http://mikehadlow.blogspot.kr/2013/12/are-your-programmers-working-hard-or.html)
-
-[뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
 
 [프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](http://j.mp/19Bt5ap "11/6") - 원문 : [How to be a Programmer: A Short, Comprehensive, and
 Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
