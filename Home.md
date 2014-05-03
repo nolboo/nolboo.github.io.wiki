@@ -347,6 +347,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[시맨틱 버저닝](https://github.com/hatemogi/semver#readme) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
+
 [Snapchat을 지지하는 기술](http://jacking.tistory.com/1212) - 원문 : [googlecomputeengine - Snapchatを支える技術：768台のRedisをGoogleクラウドで構築 #gcpja - Qiita](http://qiita.com/kazunori279/items/e86636bb5908295c8c0f)
 
 [Dropbox 갤러리앱 성능 개선](http://yisangwook.tumblr.com/post/82871139092/dropbox-carousel-fast-sqlite-cache) - 원문 : [Building Carousel, Part I: How we made our networked mobile app feel fast and local](https://tech.dropbox.com/2014/04/building-carousel-part-i-how-we-made-our-networked-mobile-app-feel-fast-and-local/)
