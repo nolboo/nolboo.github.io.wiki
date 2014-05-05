@@ -114,7 +114,7 @@
 
 [두개의 viewport 에 관하여 (part 2)](http://codeflow.co.kr/question/760/%EB%91%90%EA%B0%9C%EC%9D%98-viewport-%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC-part-2/) 원문 : [A tale of two viewports — part two](http://www.quirksmode.org/mobile/viewports2.html)
 
-### Prepocessor
+## Preprocessor
 
 [Jade 매뉴얼](http://blog.doortts.com/223) - 원문 : []()
 
@@ -184,16 +184,7 @@
 
 [[번역] ECMA-262-3 in detail. Chapter 6. Closures.](http://huns.me/%EB%B2%88%EC%97%AD-ecma-262-3-in-detail-chapter-6-closures/)  
 
-
-
-
 [JavaScript Scoping and Hoisting](http://nodejs-kr.org/insidejs/archives/161) - 원문 : [JavaScript Scoping and Hoisting](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html)
-
-[Backbone.js 0.9.2 문서 한글 번역](http://iwidgets.kr/document/backbonejs.html)  
-[주석 번역 Groc 적용 버전](http://zziuni.github.io/backbone.js-kr/backbone.html) - 원문 : [Backbone.js](http://backbonejs.org/)
-
-
-[Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
 
 [Parse: 로그인과 가입 뷰](http://www.appilogue.kr/2844416) - 원문 : [Login and Signup Views](https://www.parse.com/tutorials/login-and-signup-views)
 
@@ -209,7 +200,7 @@
 
 [자바스크립트 클로저 쉽게 이해하기](http://chanlee.github.io/post/understand-javascript-closure/) - 원문 : [Understand JavaScript Closures With Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/) 
 
-### 자바스크립트 프레임워크
+### Framework
 
 #### Nodejs
 
@@ -245,13 +236,13 @@
 
 [expressjs Framework](http://firejune.io/express/) - 원문 : [express 3.0.0 web application framework for node](http://expressjs.com/)
 
-#### Meteor
+#### Meteor.js
 
 [Discover Meteor](http://kr.discovermeteor.com/) - 원문 : [Discover Meteor](https://www.discovermeteor.com/)
 
 [Meteor 0.5.0 문서](http://docs-ko.meteor.com/) - 원문 : [Meteor Document](http://docs.meteor.com/)
 
-#### Angular
+#### Angular.js
 
 [하루만에 끝내는 AngularJS](http://bit.ly/1dZsbpw) - 원문 : [Ultimate guide to learning AngularJS in one day](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 
@@ -259,9 +250,17 @@
 
 [AngularJS의 MVC 패턴 개요](http://j.mp/19GRNaY) - 원문 : [About MVC in Angular](http://docs.angularjs.org/guide/dev_guide.mvc)
 
-#### Ember
+#### Ember.js
 
 [Ember.js Docs 한국어 번역](http://j.mp/1cpc43g "10/15") - 원문 : 제보 주세요! by [@haruair](https://twitter.com/haruair)
+
+#### Backbone.js
+
+[Backbone.js 0.9.2 문서 한글 번역](http://iwidgets.kr/document/backbonejs.html)  
+[주석 번역 Groc 적용 버전](http://zziuni.github.io/backbone.js-kr/backbone.html) - 원문 : [Backbone.js](http://backbonejs.org/)
+
+[Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
+
 
 ## Go
 
