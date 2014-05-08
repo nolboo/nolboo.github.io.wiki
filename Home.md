@@ -389,7 +389,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [영국 정부의 디지털 서비스 설계 10대 원칙](http://j.mp/1elwSKT "9/6") - 원문 : [Government Digital Service Design Principles](https://www.gov.uk/designprinciples)
 
-[Google C++ Style Guide](http://j.mp/19hwitB) - 원문 : [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+[구글 C++ 스타일 가이드](http://jongwook.github.io/google-styleguide/trunk/cppguide.xml) - 원문 : [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
 
 [전환율 최적화와 A/B테스팅에 관한 25가지](http://j.mp/17XvDfQ) - 원문 : [25 Stats about Conversion Rate Optimization and A/B Testing](http://www.adpushup.com/blog/stats-conversion-rate-optimization-ab-testing/)
 
