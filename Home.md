@@ -346,6 +346,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
+
 [大 스마트폰 전쟁](bit.ly/1j6rRnP) - 원문 : [The Great Smartphone War: Apple vs. Samsung](http://www.vanityfair.com/business/2014/06/apple-samsung-smartphone-patent-war)
 
 [시맨틱 버저닝](https://github.com/hatemogi/semver#readme) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
