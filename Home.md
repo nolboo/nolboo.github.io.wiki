@@ -316,6 +316,8 @@
 
 ## iOS, OS X
 
+[뉴욕타임즈 Objective-C 스타일 가이드](http://bit.ly/1maiI3q) - 원문 : [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide)
+
 [Xcode 와 함께하는 Git 소스관리 - iOS7 용](http://j.mp/192q3ML "12/5") - 원문 : [How To Use Git Source Control with Xcode in iOS 7](http://www.raywenderlich.com/51351/how-to-use-git-source-control-with-xcode-in-ios-7)
 
 [iOS 프로젝트에서 리소스 번들만들어 여러개 사용하기](http://www.iosappdev.co.kr/?p=1854) - 원문 : [How to build and use multiple resource bundles in an iOS project](http://www.weston-fl.com/blog/?=1927)
