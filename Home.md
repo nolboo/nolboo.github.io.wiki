@@ -348,6 +348,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[The Twelve-Factor App](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
+
 [스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
 
 [大 스마트폰 전쟁](bit.ly/1j6rRnP) - 원문 : [The Great Smartphone War: Apple vs. Samsung](http://www.vanityfair.com/business/2014/06/apple-samsung-smartphone-patent-war)
