@@ -496,6 +496,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[Paul Graham - 자생적인 창업 아이디어 (Organic Startup Ideas)](bit.ly/1oI4JEk) - 원문 : [Organic Startup Ideas](http://paulgraham.com/organic.html)
+
 [스타트업을 고려하고 있는 젊은 프로그래머에게 보내는 편지](http://bit.ly/1g28AEn) - 원문 : [Alex Payne — Letter To A Young Programmer Considering A Startup](https://al3x.net/2013/05/23/letter-to-a-young-programmer.html)
 
 [1억달러 이상의 매출에 도달하기: 스타트업의 3 가지 단계에 대한 이해](http://undertheradar.co.kr/2014/04/23/132/) - 원문 : [Getting To $100M+ Revenue: Understanding The 3 Phases Of A Startup](http://thenextweb.com/entrepreneur/2014/04/15/getting-100m-revenue-understanding-3-phases-startup/)
