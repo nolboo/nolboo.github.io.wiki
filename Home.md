@@ -348,7 +348,7 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
-[RFC2616](https://drive.google.com/file/d/0B1S1kwnuRJ6jb1VPenNDQjJIMUE/edit)
+[RFC2616](https://drive.google.com/file/d/0B1S1kwnuRJ6jb1VPenNDQjJIMUE/edit) - 원문 : [RFC 2616 - Hypertext Transfer Protocol HTTP/1.1](http://www.rfc-base.org/rfc-2616.html)
 
 [The Twelve-Factor App](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
 
