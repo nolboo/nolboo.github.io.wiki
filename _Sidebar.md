@@ -24,4 +24,3 @@
 * [Java](https://github.com/nolboo/nolboo.github.io/wiki#java)
 * [UI & UX](https://github.com/nolboo/nolboo.github.io/wiki#ui--ux)
 * [경영](https://github.com/nolboo/nolboo.github.io/wiki#%EA%B2%BD%EC%98%81)
-* [RFC2616](https://drive.google.com/file/d/0B1S1kwnuRJ6jb1VPenNDQjJIMUE/edit)
