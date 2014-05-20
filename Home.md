@@ -348,6 +348,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[RFC2616](https://drive.google.com/file/d/0B1S1kwnuRJ6jb1VPenNDQjJIMUE/edit)
+
 [The Twelve-Factor App](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
 
 [스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
