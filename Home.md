@@ -126,6 +126,8 @@
 
 ## Javascript
 
+[보다 좋은 자바스크립트 코드를 작성하기 위한 7단계](http://bit.ly/1okqEmf) - 원문 : [7 steps to better JavaScript](http://www.creativebloq.com/netmag/7-steps-better-javascript-51411781)
+
 [함수 선언 vs 함수 표현 (Function Declarations vs. Function Expressions)](http://nodejs-kr.org/insidejs/archives/156) - 원문 : [Function Declarations vs. Function Expressions | JavaScript, JavaScript...](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/)
 
 [Debugging Asynchronous JavaScript with Chrome DevTools - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/developertools/async-call-stack/) - 원문 : [Debugging Asynchronous JavaScript with Chrome DevTools - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/developertools/async-call-stack/)
