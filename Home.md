@@ -320,6 +320,8 @@
 
 ## iOS, OS X
 
+[Swift 언어 개발문서](http://lean-tra.github.io/Swift-Korean/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
+
 [뉴욕타임즈 Objective-C 스타일 가이드](http://bit.ly/1maiI3q) - 원문 : [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide)
 
 [Xcode 와 함께하는 Git 소스관리 - iOS7 용](http://j.mp/192q3ML "12/5") - 원문 : [How To Use Git Source Control with Xcode in iOS 7](http://www.raywenderlich.com/51351/how-to-use-git-source-control-with-xcode-in-ios-7)
