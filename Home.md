@@ -506,6 +506,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[규모가 작은 팀이 큰 팀보다 훨씬 더 효율적이다.](http://jaehyun.kr/post/89820127120) - 원문 : [Small teams beat large teams in software development](http://spin.atomicobject.com/2012/01/11/small-teams-are-dramatically-more-efficient-than-large-teams/)
+
 [Paul Graham - 자생적인 창업 아이디어 (Organic Startup Ideas)](bit.ly/1oI4JEk) - 원문 : [Organic Startup Ideas](http://paulgraham.com/organic.html)
 
 [스타트업을 고려하고 있는 젊은 프로그래머에게 보내는 편지](http://bit.ly/1g28AEn) - 원문 : [Alex Payne — Letter To A Young Programmer Considering A Startup](https://al3x.net/2013/05/23/letter-to-a-young-programmer.html)
