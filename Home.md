@@ -14,6 +14,8 @@
 
 ## HTML & CSS
 
+[Sass의 @extend로 부트스트랩을 시맨틱하게 확장하기](http://www.webactually.co.kr/archives/12127) - 원문 : [Using Sass To Semantically @extend Bootstrap](http://www.sitepoint.com/sass-semantically-extend-bootstrap/)
+
 [CSS와 황금비율, CSS로 표현하는 한계는?](http://www.designlog.org/2512463) - 원문 : [CSS AND THE GOLDEN RATIO](http://dvncan.com/2013/10/28/css-and-the-golden-ratio.html)
 
 [큰 스크린 살펴보기](http://j.mp/1fd4RVu "12/9") - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
