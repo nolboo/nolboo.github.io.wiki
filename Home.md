@@ -356,6 +356,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[코딩보다는 생각하는법을 배워라](http://bit.ly/1pKH0Fe) - 원문 : [Don't learn to code. Learn to think.](http://brikis98.blogspot.kr/2014/05/dont-learn-to-code-learn-to-think.html)
+
 [소프트웨어 개발을 위한 우수 관례](http://jhrogue.blogspot.kr/2014/06/b.html) - 원문 : [Best Practices Ever for Software Development | Java Code Geeks](http://www.javacodegeeks.com/2013/03/best-practices-ever-for-software-development.html)
 
 [RFC2616](https://drive.google.com/file/d/0B1S1kwnuRJ6jb1VPenNDQjJIMUE/edit) - 원문 : [RFC 2616 - Hypertext Transfer Protocol HTTP/1.1](http://www.rfc-base.org/rfc-2616.html)
