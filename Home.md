@@ -498,6 +498,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[인포그래픽으로 보는 색채 심리학 : 디자이너들을 위한 색상 가이드](http://platum.kr/archives/23412) - 원문 : [The Psychology of Color: A Color Guide For Designers](http://www.youthedesigner.com/2013/06/13/infographic-a-color-guide-for-designers/)
+
 [UX와 디자인 실수로부터 배운 Buffer의 교훈](http://yojayyy.blogspot.kr/2013/03/ux-buffer.html) - 원문 : [Lessons We Learned from Our Biggest UX and Design Mistakes](http://sixrevisions.com/user-interface/ux-design-mistakes/)
 
 [플랫디자인의 5가지 특징](http://trendw.kr/design/201309/9012.t1m "9/17") - 원문 : [Principles of Flat Design](http://designmodo.com/flat-design-principles/)
