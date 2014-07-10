@@ -498,6 +498,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[사용자 경험 디자인(User Experience Design) 직업을 시작하고자 하는 사람들을 위한 완벽한 가이드](http://story.pxd.co.kr/933) - 원문 : [Get Started in UX: The Complete Guide to Launching a Career in User Experience Design](http://www.uxmatters.com/mt/archives/2014/04/get-started-in-ux-the-complete-guide-to-launching-a-career-in-user-experience-design.php)
+
 [인포그래픽으로 보는 색채 심리학 : 디자이너들을 위한 색상 가이드](http://platum.kr/archives/23412) - 원문 : [The Psychology of Color: A Color Guide For Designers](http://www.youthedesigner.com/2013/06/13/infographic-a-color-guide-for-designers/)
 
 [UX와 디자인 실수로부터 배운 Buffer의 교훈](http://yojayyy.blogspot.kr/2013/03/ux-buffer.html) - 원문 : [Lessons We Learned from Our Biggest UX and Design Mistakes](http://sixrevisions.com/user-interface/ux-design-mistakes/)
