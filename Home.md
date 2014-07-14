@@ -354,6 +354,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[해커가 되는 방법](http://kwonnam.pe.kr/howtobecomeahacker.html) - 원문 : 소실;;
+
 [코딩보다는 생각하는법을 배워라](http://bit.ly/1pKH0Fe) - 원문 : [Don't learn to code. Learn to think.](http://brikis98.blogspot.kr/2014/05/dont-learn-to-code-learn-to-think.html)
 
 [소프트웨어 개발을 위한 우수 관례](http://jhrogue.blogspot.kr/2014/06/b.html) - 원문 : [Best Practices Ever for Software Development | Java Code Geeks](http://www.javacodegeeks.com/2013/03/best-practices-ever-for-software-development.html)
