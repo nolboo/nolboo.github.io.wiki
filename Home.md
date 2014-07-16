@@ -322,7 +322,7 @@
 
 ## iOS, OS X
 
-[Swift 언어 개발문서](http://lean-tra.github.io/Swift-Korean/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
+[Swift 언어 개발문서](http://swift.leantra.kr/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
 
 [뉴욕타임즈 Objective-C 스타일 가이드](http://bit.ly/1maiI3q) - 원문 : [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide)
 
