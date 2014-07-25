@@ -356,6 +356,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[역대급 50가지 프로그래밍 명언](http://blog.fupfin.com/?p=11) - 원문 : [Top 50 Programming Quotes of All Time](http://www.junauza.com/2010/12/top-50-programming-quotes-of-all-time.html)
+
 [해커가 되는 방법](http://kwonnam.pe.kr/howtobecomeahacker.html) - 원문 : 소실;;
 
 [코딩보다는 생각하는법을 배워라](http://bit.ly/1pKH0Fe) - 원문 : [Don't learn to code. Learn to think.](http://brikis98.blogspot.kr/2014/05/dont-learn-to-code-learn-to-think.html)
