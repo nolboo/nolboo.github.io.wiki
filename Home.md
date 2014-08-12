@@ -356,6 +356,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[The Twelve-Factor App (한국어 번역)](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
+
 [역대급 50가지 프로그래밍 명언](http://blog.fupfin.com/?p=11) - 원문 : [Top 50 Programming Quotes of All Time](http://www.junauza.com/2010/12/top-50-programming-quotes-of-all-time.html)
 
 [해커가 되는 방법](http://kwonnam.pe.kr/howtobecomeahacker.html) - 원문 : 소실;;
