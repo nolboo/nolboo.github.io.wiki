@@ -19,7 +19,7 @@
 * [iOS, OS X](https://github.com/nolboo/nolboo.github.io/wiki#ios-os-x)
 * [MongoDB](https://github.com/nolboo/nolboo.github.io/wiki#mongodb)
 * [Game](https://github.com/nolboo/nolboo.github.io/wiki#game)
-* [기타(아직 분류하기 애매한 것들)](https://github.com/nolboo/nolboo.github.io/wiki#%EA%B8%B0%ED%83%80%EC%95%84%EC%A7%81-%EB%B6%84%EB%A5%98%ED%95%98%EA%B8%B0-%EC%95%A0%EB%A7%A4%ED%95%9C-%EA%B2%83%EB%93%A4)
+* [기타](https://github.com/nolboo/nolboo.github.io/wiki#%EA%B8%B0%ED%83%80%EC%95%84%EC%A7%81-%EB%B6%84%EB%A5%98%ED%95%98%EA%B8%B0-%EC%95%A0%EB%A7%A4%ED%95%9C-%EA%B2%83%EB%93%A4)
 * [Git](https://github.com/nolboo/nolboo.github.io/wiki#git)
 * [Java](https://github.com/nolboo/nolboo.github.io/wiki#java)
 * [UI & UX](https://github.com/nolboo/nolboo.github.io/wiki#ui--ux)
