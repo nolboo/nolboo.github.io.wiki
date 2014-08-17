@@ -316,6 +316,8 @@
 
 [뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
 
+[개발에 파이썬 2를 사용해야 할까 아니면 파이썬 3를 사용해야 할까?](http://bit.ly/1oS0ZLh) - 원문 : [Python2orPython3 - Python Wiki](https://wiki.python.org/moin/Python2orPython3)
+
 ## R
 
 [R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
