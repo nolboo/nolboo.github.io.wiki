@@ -358,6 +358,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[칸반의 작동 원리는 무엇일까?](http://selfothercontext.com/2014/08/01/how-kanban-works/) - 원문 : [How Kanban Works](http://www.infoq.com/articles/how-kanban-works)
+
 [칸반은 프레임워크인가?](http://selfothercontext.com/2014/08/18/is-kanban-a-framework/) - 원문 : [Is Kanban a Framework? | DJAA](http://djaa.com/kanban-framework)
 
 [The Twelve-Factor App (한국어 번역)](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
