@@ -14,6 +14,8 @@
 
 ## HTML & CSS
 
+[반응형 웹 디자인의 현재](http://bit.ly/1oWfZIa) - 원문 : [The State Of Responsive Web Design | Smashing Magazine](http://www.smashingmagazine.com/2013/05/29/the-state-of-responsive-web-design/)
+
 [반응형 웹사이트의 속도를 빠르게 하는 7가지 팁](http://bit.ly/1yTPvwX) - 원문 : [7 Tips to Speed Up Responsive Websites - SpyreStudios | SpyreStudios](http://spyrestudios.com/7-tips-to-speed-up-responsive-websites/)
 
 [Sass의 @extend로 부트스트랩을 시맨틱하게 확장하기](http://www.webactually.co.kr/archives/12127) - 원문 : [Using Sass To Semantically @extend Bootstrap](http://www.sitepoint.com/sass-semantically-extend-bootstrap/)
