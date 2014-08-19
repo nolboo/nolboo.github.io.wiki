@@ -14,6 +14,8 @@
 
 ## HTML & CSS
 
+[반응형 웹사이트의 속도를 빠르게 하는 7가지 팁](http://bit.ly/1yTPvwX) - 원문 : [7 Tips to Speed Up Responsive Websites - SpyreStudios | SpyreStudios](http://spyrestudios.com/7-tips-to-speed-up-responsive-websites/)
+
 [Sass의 @extend로 부트스트랩을 시맨틱하게 확장하기](http://www.webactually.co.kr/archives/12127) - 원문 : [Using Sass To Semantically @extend Bootstrap](http://www.sitepoint.com/sass-semantically-extend-bootstrap/)
 
 [CSS와 황금비율, CSS로 표현하는 한계는?](http://www.designlog.org/2512463) - 원문 : [CSS AND THE GOLDEN RATIO](http://dvncan.com/2013/10/28/css-and-the-golden-ratio.html)
