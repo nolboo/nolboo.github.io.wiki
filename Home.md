@@ -362,6 +362,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[프로그래머가 알아야할 97가지 중 최고 9개와 아키텍트가 알아야할 97가지 중 최고 7개](http://kwon37xi.egloos.com/4632235) - 원문 : [Zen in the art of IT: Top 9 of 97 Things every programmer should know](http://www.briandupreez.net/2010/10/top-9-of-97-things-every-programmer.html), [Zen in the art of IT: Top 7 of 97 Things Every Software Architect Should Know](http://www.briandupreez.net/2010/10/top-7-of-97-things-every-software.html)
+
 [칸반의 작동 원리는 무엇일까?](http://selfothercontext.com/2014/08/01/how-kanban-works/) - 원문 : [How Kanban Works](http://www.infoq.com/articles/how-kanban-works)
 
 [칸반은 프레임워크인가?](http://selfothercontext.com/2014/08/18/is-kanban-a-framework/) - 원문 : [Is Kanban a Framework? | DJAA](http://djaa.com/kanban-framework)
