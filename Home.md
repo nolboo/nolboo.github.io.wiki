@@ -467,6 +467,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask - Project management for Emacs package development](http://cask.github.io/)
 
+[모노는-어떻게-시작되었는가%3F-(Mono-early-history)](https://github.com/nolboo/nolboo.github.io/wiki/모노는-어떻게-시작되었는가%3F-(Mono-early-history)) - 원문: [Mono early history](http://lists.ximian.com/pipermail/mono-list/2003-October/016345.html)
+
 ## Git
 
 [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html) - 원문 : [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.html)
