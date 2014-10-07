@@ -648,7 +648,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Dropbox 의 초기 사업계획서 (YC funding제출)](http://v.daum.net/link/11726078) - 원문 : 드랍박스 링크 유실:;
 
-[왜 당신의 스타트업은 개발자에게 인기가 없나](http://techit.kr/12460) - 원문 : [Why Developers Aren’t Interested In Your Startup](http://numeratechoir.com/why-developers-arent-interested-in-your-startup/)
+[링크 유실 - 왜 당신의 스타트업은 개발자에게 인기가 없나](http://techit.kr/12460) - 원문 : [Why Developers Aren’t Interested In Your Startup](http://numeratechoir.com/why-developers-arent-interested-in-your-startup/)
 
 [Startup에서 채용오류를 줄이는 5가지 방법](http://subokim.wordpress.com/2012/01/30/startup-employ-error/) - 원문 : [How To Avoid Hiring The Wrong Person For Your Startup](http://mashable.com/2012/01/29/avoid-hiring-the-wrong-person/)
 
