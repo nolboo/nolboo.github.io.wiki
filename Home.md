@@ -254,6 +254,8 @@
 
 #### Meteor.js
 
+[어떻게 Meteor 를 Scale 하는가?](http://bit.ly/1vUGes6) - 원문 : [How to Scale Meteor? | Pro Meteor](https://meteorhacks.com/how-to-scale-meteor.html)
+
 [Discover Meteor](http://kr.discovermeteor.com/) - 원문 : [Discover Meteor](https://www.discovermeteor.com/)
 
 [Meteor 0.5.0 문서](http://docs-ko.meteor.com/) - 원문 : [Meteor Document](http://docs.meteor.com/)
