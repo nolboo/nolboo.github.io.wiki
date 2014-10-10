@@ -548,6 +548,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[창업 아이디어를 얻는 법](http://nextransblog.blogspot.kr/2014/06/paul-graham-how-to-get-startup-ideas.html) - 원문 : [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)
+
 [규모가 작은 팀이 큰 팀보다 훨씬 더 효율적이다.](http://jaehyun.kr/post/89820127120) - 원문 : [Small teams beat large teams in software development](http://spin.atomicobject.com/2012/01/11/small-teams-are-dramatically-more-efficient-than-large-teams/)
 
 [Paul Graham - 자생적인 창업 아이디어 (Organic Startup Ideas)](bit.ly/1oI4JEk) - 원문 : [Organic Startup Ideas](http://paulgraham.com/organic.html)
