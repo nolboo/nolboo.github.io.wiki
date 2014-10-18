@@ -548,6 +548,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[구글은 어떻게 일하는가](http://www.slideshare.net/alleciel/how-google-works-korean) - 원문 : [How Google Works](http://www.slideshare.net/ericschmidt76/how-google-works-final-1)
+
 [자신이 사랑하는 일을 하면서 사는 방법 1](http://www.letssarm.com/doingwhatyoulove/)[2](http://www.letssarm.com/doingwhatyoulove2/)[3](http://www.letssarm.com/doingwhatyoulove3/) - 원문 : [How to Do What You Love](http://paulgraham.com/love.html)
 
 [창업 아이디어를 얻는 법](http://nextransblog.blogspot.kr/2014/06/paul-graham-how-to-get-startup-ideas.html) - 원문 : [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)
