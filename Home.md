@@ -548,6 +548,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[직장은 가족이 아니라 이웃같아야 한다](http://blog.naver.com/xellosgm/220169251980) - 원문 : [Coworkers Should Be Like Neighbors, Not Like Family - Art Markman - Harvard Business Review](http://blogs.hbr.org/2014/10/coworkers-should-be-like-neighbors-not-like-family/)
+
 [구글은 어떻게 일하는가](http://www.slideshare.net/alleciel/how-google-works-korean) - 원문 : [How Google Works](http://www.slideshare.net/ericschmidt76/how-google-works-final-1)
 
 [자신이 사랑하는 일을 하면서 사는 방법 1](http://www.letssarm.com/doingwhatyoulove/)[2](http://www.letssarm.com/doingwhatyoulove2/)[3](http://www.letssarm.com/doingwhatyoulove3/) - 원문 : [How to Do What You Love](http://paulgraham.com/love.html)
