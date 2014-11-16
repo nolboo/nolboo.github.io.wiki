@@ -136,6 +136,8 @@
 
 ## Javascript
 
+[자바스크립트와 비동기 오류 처리](http://blog.coderifleman.com/post/102749244059) - 원문 : [JavaScriptと非同期のエラー処理 - Yahoo! JAPAN Tech Blog](http://techblog.yahoo.co.jp/programming/javascript_error/)
+
 [보다 좋은 자바스크립트 코드를 작성하기 위한 7단계](http://bit.ly/1okqEmf) - 원문 : [7 steps to better JavaScript](http://www.creativebloq.com/netmag/7-steps-better-javascript-51411781)
 
 [함수 선언 vs 함수 표현 (Function Declarations vs. Function Expressions)](http://nodejs-kr.org/insidejs/archives/156) - 원문 : [Function Declarations vs. Function Expressions | JavaScript, JavaScript...](http://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/)
