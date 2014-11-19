@@ -356,6 +356,10 @@
 
 ## MongoDB
 
+[Cassandra Data Modeling Best Practices, Part 1 | Data First!](http://hochul.net/blog/cassandra-data-modeling-best-practices-part-1/) - 원문 : [Cassandra Data Modeling Best Practices, Part 1 — eBay Tech Blog](http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/#.VGxYPKaeF24)
+
+[Cassandra Data Modeling Best Practices, Part 2 | Data First!](http://hochul.net/blog/cassandra-data-modeling-best-practices-part-2/) - 원문 : [Cassandra Data Modeling Best Practices, Part 2 — eBay Tech Blog](http://www.ebaytechblog.com/2012/08/14/cassandra-data-modeling-best-practices-part-2/#.VGxYE6aeF24)
+
 [MongoDB With RAID 10 on Ubuntu 11.04](http://charsyam.wordpress.com/2012/01/15/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-with-raid-10-on-ubuntu-11-04/) - 원문 : [MongoDB with RAID 10 on Ubuntu 11.04](http://blog.troygrosfield.com/2011/11/08/mongodb-with-raid-10-on-ubuntu-11-04/)
 
 [MongoDB Best Practices](http://charsyam.wordpress.com/2011/12/25/%EB%B0%9C-%EB%B2%88%EC%97%AD-mongodb-best-practices/) - 원문 : [MongoDB Best Practices](http://blog.engineyard.com/2011/mongodb-best-practices)
