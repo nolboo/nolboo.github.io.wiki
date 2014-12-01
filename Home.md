@@ -148,8 +148,6 @@
 
 [자바스크립트 제대로 배우기](http://nolboo.github.io/blog/2014/03/13/how-to-learn-javascript-properly/) - 원문 : [How to Learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 
-[backbone-fundamentals](https://github.com/ssdosso/backbone) - 원문 [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
-
 [Private Members in JavaScript - Douglas Crockford](http://mulriver.egloos.com/4666528) - 원문 : [Private Members in JavaScript](http://javascript.crockford.com/private.html)
 
 [Javascript: 세상에서 제일 잘못 이해되고 있는 언어 by Douglas Crokford](http://vandbt.tistory.com/36) - 원문 : [JavaScript: The World's Most Misunderstood Programming Language](http://javascript.crockford.com/javascript.html)
@@ -276,7 +274,10 @@
 
 #### Backbone.js
 
+[backbone-fundamentals](https://github.com/ssdosso/backbone) - 원문 [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
+
 [Backbone.js 0.9.2 문서 한글 번역](http://iwidgets.kr/document/backbonejs.html)  
+
 [주석 번역 Groc 적용 버전](http://zziuni.github.io/backbone.js-kr/backbone.html) - 원문 : [Backbone.js](http://backbonejs.org/)
 
 [Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
