@@ -327,7 +327,7 @@
 
 [Python Ecosystem - An Introduction](http://songhun.blogspot.kr/2011/12/python-ecosystem-introduction.html) - 원문 : [Python Ecosystem - An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/)
 
-[Flask 0.9 documentation](http://flask-docs-kr.readthedocs.org/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
+[Flask documentation](http://flask-docs-kr.readthedocs.org/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
 
 [뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
 
