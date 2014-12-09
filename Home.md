@@ -6,6 +6,9 @@
 * 현재 카테고리가 프로그래밍과 스타트업 경영에 치우쳐 있으나, 올리시는 분이 직접 카테고리를 만들어 올리시고 [멘션](https://twitter.com/n0lb00)을 주시거나 Sidebar에 직접 카테고리를 추가해주세요.
 
 ---
+
+[이 글 그만 읽고 아무거나 배우세요.](https://dayone.me/15GczgT) - 원문 : [Stop reading this blog and learn something | Virtuous Code](http://devblog.avdi.org/2011/12/29/stop-reading-this-blog-and-learn-something/)
+
 ## 블로그
 
 [jekyll 공식사이트 한글 번역](http://j.mp/1aAjkcX "11/22") - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
