@@ -380,6 +380,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[이미지와 텍스트를 조화롭게 배치하는 3가지 방법 | Webactually Korea](http://www.webactually.co.kr/archives/13785/) - 원문 : [3 Ways to Combine Text and Images](http://www.sitepoint.com/3-ways-combine-text-images/?utm_content=buffer30dcb&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
+
 [DevOps은 개발자를 힘들게 하지 않는다. - Jim Bird](http://www.okjsp.net/seq/260508) - 원문 : [DevOps Isn't Killing Developers – But it is Killing Development and Developer Productivity](http://java.dzone.com/articles/devops-isnt-killing-developers)
 
 [프로그래머가 알아야할 97가지 중 최고 9개와 아키텍트가 알아야할 97가지 중 최고 7개](http://kwon37xi.egloos.com/4632235) - 원문 : [Zen in the art of IT: Top 9 of 97 Things every programmer should know](http://www.briandupreez.net/2010/10/top-9-of-97-things-every-programmer.html), [Zen in the art of IT: Top 7 of 97 Things Every Software Architect Should Know](http://www.briandupreez.net/2010/10/top-7-of-97-things-every-software.html)
