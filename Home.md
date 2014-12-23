@@ -292,6 +292,8 @@
 
 ## Ruby
 
+[Ruby 스타일 가이드](https://github.com/dalzony/ruby-style-guide/blob/master/README-koKR.md) - 원문 : [A community-driven Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
+
 [알아두면 도움이 되는 55가지 루비 기법](https://gist.github.com/nacyot/7624036) - 원문 : [知って得する！５５のRubyのトリビアな記法](http://melborne.github.io/2013/03/04/ruby-trivias-you-should-know-4/)
 
 [Sinatra 문서](http://www.sinatrarb.com/intro-ko.html) - 원문 : [Sinatra Documentation](http://www.sinatrarb.com/intro.html)
