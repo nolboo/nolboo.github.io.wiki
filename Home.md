@@ -542,6 +542,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[조엘 마쉬의 UX 특강 31편](http://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals | The Hipper Element](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
+
 [사용자 경험 디자인(User Experience Design) 직업을 시작하고자 하는 사람들을 위한 완벽한 가이드](http://story.pxd.co.kr/933) - 원문 : [Get Started in UX: The Complete Guide to Launching a Career in User Experience Design](http://www.uxmatters.com/mt/archives/2014/04/get-started-in-ux-the-complete-guide-to-launching-a-career-in-user-experience-design.php)
 
 [인포그래픽으로 보는 색채 심리학 : 디자이너들을 위한 색상 가이드](http://platum.kr/archives/23412) - 원문 : [The Psychology of Color: A Color Guide For Designers](http://www.youthedesigner.com/2013/06/13/infographic-a-color-guide-for-designers/)
