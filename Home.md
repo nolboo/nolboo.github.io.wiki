@@ -420,6 +420,8 @@
 
 [C Programming FAQs](http://bit.ly/1g2VrdK) - 원문 : [comp.lang.c Frequently Asked Questions](http://c-faq.com/)
 
+[Emacs는 죽었다](http://bit.ly/1wQWxoY) - 원문 : [Emacsは死んだ](http://cx4a.org/pub/emacs-is-dead.ja.html)
+
 [Emacs is sexy](http://bit.ly/1fLMbhN) - 원문 : [Emacs is sexy](http://emacs.sexy)
 
 [레딧, 매 달 페이지뷰를 48억까지 올리면서 배운 레슨](http://besuccess.com/2014/01/reddit/) - 원문 : [High Scalability - High Scalability - Reddit: Lessons Learned from Mistakes Made Scaling to 1 Billion Pageviews a Month](http://highscalability.com/blog/2013/8/26/reddit-lessons-learned-from-mistakes-made-scaling-to-1-billi.html)
