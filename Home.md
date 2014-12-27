@@ -292,6 +292,8 @@
 
 ## Ruby
 
+[루비 프로그래밍 언어 한글 문서](http://ruby-korea.github.io/) : 루비에 관한 한글 (번역 포함) 문서 모음
+
 [Ruby 스타일 가이드](https://github.com/dalzony/ruby-style-guide/blob/master/README-koKR.md) - 원문 : [A community-driven Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
 
 [알아두면 도움이 되는 55가지 루비 기법](https://gist.github.com/nacyot/7624036) - 원문 : [知って得する！５５のRubyのトリビアな記法](http://melborne.github.io/2013/03/04/ruby-trivias-you-should-know-4/)
