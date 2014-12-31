@@ -430,6 +430,8 @@
 
 [카드는 웹의 미래다](http://bit.ly/14EsQLS) - 원문 : [WHY CARDS ARE THE FUTURE OF THE WEB](http://insideintercom.io/why-cards-are-the-future-of-the-web/)
 
+[“본격적으로” 쓰는 Docker](https://dayone.me/1agvzvw) - 원문 : [本気で使う Docker - Qiita](http://qiita.com/rosylilly/items/08f4c0771e2ca92a72aa)
+
 [Docker 치트 시트](https://gist.github.com/nacyot/8366310) - 원문 : [Docker Cheat Sheet](https://gist.github.com/wsargent/7049221)
 
 [오픈 소스, 왜 해야 하나?](http://subokim.wordpress.com/2011/09/28/why-open-source/) - 원문 : [An exploration of open source business models, FOSS4G 2011 Keynote](http://presentations.opengeo.org/2011_FOSS4G/foss4g2011_keynote.pdf)
