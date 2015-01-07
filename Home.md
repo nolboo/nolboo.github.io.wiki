@@ -328,6 +328,8 @@
 
 ## Python
 
+[A Byte of Python](http://byteofpython-korean.sourceforge.net/byte_of_python.html) - 원문 : [A Byte of Python](http://www.swaroopch.com/notes/python/)
+
 [파이썬은 왜 느릴까요? 내부 원리를 살펴 봅시다](http://bit.ly/1pVIyXh) - 원문 : [Why Python is Slow: Looking Under the Hood](http://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)
 
 [파이썬 10 분만에 배우기](http://j.mp/15LFDNo "9/9") - 원문 : [Tutorial - Learn Python in 10 minutes](http://www.stavros.io/tutorials/python/)
