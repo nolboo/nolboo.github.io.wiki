@@ -574,6 +574,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[바이럴 마케팅 대박의 레시피](http://bit.ly/1wePTqy) - 원문 : [Brand Challenge: Is There a ‘Recipe’ for Going Viral? -- K@W](http://knowledge.wharton.upenn.edu/article/is-there-a-recipe-for-going-viral/)
+
 [직장은 가족이 아니라 이웃같아야 한다](http://blog.naver.com/xellosgm/220169251980) - 원문 : [Coworkers Should Be Like Neighbors, Not Like Family - Art Markman - Harvard Business Review](http://blogs.hbr.org/2014/10/coworkers-should-be-like-neighbors-not-like-family/)
 
 [구글은 어떻게 일하는가](http://www.slideshare.net/alleciel/how-google-works-korean) - 원문 : [How Google Works](http://www.slideshare.net/ericschmidt76/how-google-works-final-1)
