@@ -300,6 +300,8 @@
 
 [Sinatra 문서](http://www.sinatrarb.com/intro-ko.html) - 원문 : [Sinatra Documentation](http://www.sinatrarb.com/intro.html)
 
+[루비에 블럭이 있는 이유](https://dayone.me/1g50zn8) - 원문 : [Why does Ruby have blocks?](http://devblog.avdi.org/2015/01/16/why-does-ruby-have-blocks/)
+
 ## PHP
 
 [PHP: The Right Way](http://wafe.github.io/php-the-right-way/) - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
