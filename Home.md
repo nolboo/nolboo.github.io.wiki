@@ -117,6 +117,8 @@
 
 [당신의 HTML5 사이트를 “모바일화”하기](http://gc8134.tistory.com/40) - 원문 : [“Mobifying” Your HTML5 Site](http://www.html5rocks.com/en/mobile/mobifying/)
 
+[안드로이드 개발자를 위한 코드 스타일 가이드라인](https://github.com/leehankyeol/android-code-style-guidelines-in-Korean) - 원문 : [Code Style Guidelines for Contributors | Android Developers](https://source.android.com/source/code-style.html)
+
 [안드로이드 디자인](http://klutzy.github.io/android-design-ko/) - 원문 : [Android Design](http://developer.android.com/design/index.html)
 
 [HELLO SENCHA TOUCH 2.2](http://w3labs.kr/?p=6288) - 원문 : [Hello Sencha Touch 2.2](http://www.sencha.com/blog/hello-sencha-touch-2-2/)
