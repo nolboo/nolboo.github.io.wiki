@@ -139,6 +139,8 @@
 
 ## Javascript
 
+[[번역] 7 Patterns to Refactor JavaScript Applications | WIT - We are UIT](http://wit.nts-corp.com/2015/02/10/3118#form) - 원문 : [Crush & Lovely - An Independent Creative Studio](http://journal.crushlovely.com/post/88286828068/7-patterns-to-refactor-javascript-applications)
+
 [자바스크립트와 비동기 오류 처리](http://blog.coderifleman.com/post/102749244059) - 원문 : [JavaScriptと非同期のエラー処理 - Yahoo! JAPAN Tech Blog](http://techblog.yahoo.co.jp/programming/javascript_error/)
 
 [보다 좋은 자바스크립트 코드를 작성하기 위한 7단계](http://bit.ly/1okqEmf) - 원문 : [7 steps to better JavaScript](http://www.creativebloq.com/netmag/7-steps-better-javascript-51411781)
