@@ -17,6 +17,8 @@
 
 ## HTML & CSS
 
+[Code Guide by @mdo / 한국어 번역](http://code-guide.aliencube.org/) - 원문 : [Code Guide by @mdo](http://codeguide.co/)
+
 [최고의 CSS 중앙정렬 기법](https://webdesign.tutsplus.com/ko/tutorials/the-holy-grail-of-css-centering--cms-22114) - 원문 : [The Holy Grail of CSS Centering](https://webdesign.tutsplus.com/tutorials/the-holy-grail-of-css-centering--cms-22114)
 
 [반응형 웹 디자인의 현재](http://bit.ly/1oWfZIa) - 원문 : [The State Of Responsive Web Design | Smashing Magazine](http://www.smashingmagazine.com/2013/05/29/the-state-of-responsive-web-design/)
