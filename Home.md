@@ -296,6 +296,8 @@
 
 [Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
 
+[Go 프로그래밍 언어 투어](http://bit.ly/1FWJkv6) - 원문 [A Tour of Go](https://tour.golang.org/)
+
 ## Ruby
 
 [루비 프로그래밍 언어 한글 문서](http://ruby-korea.github.io/) : 루비에 관한 한글 (번역 포함) 문서 모음
