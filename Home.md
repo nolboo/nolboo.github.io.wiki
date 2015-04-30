@@ -300,6 +300,8 @@
 
 ## Ruby
 
+[Bundler](http://ruby-korea.github.io/bundler-site/) - 원문 : [Bundler: The best way to manage a Ruby application's gems](http://bundler.io/)
+
 [루비 프로그래밍 언어 한글 문서](http://ruby-korea.github.io/) : 루비에 관한 한글 (번역 포함) 문서 모음
 
 [Ruby 스타일 가이드](https://github.com/dalzony/ruby-style-guide/blob/master/README-koKR.md) - 원문 : [A community-driven Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
