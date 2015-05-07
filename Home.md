@@ -322,7 +322,7 @@
 
 [Laravel 한글 매뉴얼](http://laravel-korea.org/docs/introduction) - 원문 : [Laravel Documentation](http://laravel.com/docs)
 
-
+[라라벨 한국어 매뉴얼](http://xpressengine.github.io/laravel-korean-docs/) - 원문 : [Laravel - The PHP Framework For Web Artisans](http://laravel.com/docs/5.0)
 
 ## Perl
 
