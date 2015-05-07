@@ -314,7 +314,7 @@
 
 ## PHP
 
-[PHP: The Right Way](http://wafe.github.io/php-the-right-way/) - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
+[PHP: The Right Way](http://modernpug.github.io/php-the-right-way/) - 원문 : [PHP: The Right Way](http://www.phptherightway.com/)
 
 [PHP 코드를 최적화하는 40가지 팁](http://j.mp/12Dr8tw) - 원문 : [40 Tips for optimizing your php Code](http://reinholdweber.com/?p=3)
 
