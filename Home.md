@@ -362,6 +362,10 @@
 
 [R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
 
+## C++
+
+[소프트웨어 설계란 무엇인가?](http://www.mimul.com/pebble/default/2015/05/08/1431074818182.html) - 원문 : [What is software engineering](http://www.bleading-edge.com/Publications/C++Journal/Cpjour2.htm)
+
 ## iOS, OS X
 
 [Swift 언어 개발문서](http://swift.leantra.kr/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
