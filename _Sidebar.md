@@ -16,7 +16,7 @@
 * [Perl](https://github.com/nolboo/nolboo.github.io/wiki#perl)
 * [Python](https://github.com/nolboo/nolboo.github.io/wiki#python)
 * [R](https://github.com/nolboo/nolboo.github.io/wiki#r)
-* [C++](https://github.com/nolboo/nolboo.github.io/wiki#c++)
+* [C++](https://github.com/nolboo/nolboo.github.io/wiki#c)
 * [iOS, OS X](https://github.com/nolboo/nolboo.github.io/wiki#ios-os-x)
 * [MongoDB](https://github.com/nolboo/nolboo.github.io/wiki#mongodb)
 * [Game](https://github.com/nolboo/nolboo.github.io/wiki#game)
