@@ -179,7 +179,7 @@
 
 [Grunt:Getting Started](http://j.mp/19VYhmm) - 원문 : [Getting started](http://gruntjs.com/getting-started)
 
-[자바스크립트 다시 배우기](http://j.mp/1eZkf8k) - 원문 : [A re-introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+[JavaScript 재입문 | MDN](https://developer.mozilla.org/ko/docs/A_re-introduction_to_JavaScript) - 원문 : [A re-introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 
 [javascript 의 this 란 무엇인가](http://j.mp/1erdOgN) - 원문 : [What is “this”?](http://howtonode.org/what-is-this)
 
