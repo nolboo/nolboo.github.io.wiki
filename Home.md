@@ -143,6 +143,8 @@
 
 ## Javascript
 
+[시작해보기 | React](http://reactkr.github.io/react/docs/getting-started-ko-KR.html) - 원문 : [React Native | A framework for building native apps using React](https://facebook.github.io/react-native/docs/getting-started.html)
+
 [[번역] 7 Patterns to Refactor JavaScript Applications | WIT - We are UIT](http://wit.nts-corp.com/2015/02/10/3118#form) - 원문 : [Crush & Lovely - An Independent Creative Studio](http://journal.crushlovely.com/post/88286828068/7-patterns-to-refactor-javascript-applications)
 
 [자바스크립트와 비동기 오류 처리](http://blog.coderifleman.com/post/102749244059) - 원문 : [JavaScriptと非同期のエラー処理 - Yahoo! JAPAN Tech Blog](http://techblog.yahoo.co.jp/programming/javascript_error/)
