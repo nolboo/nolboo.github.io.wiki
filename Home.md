@@ -568,6 +568,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Java
 
+[Android 개발 모범 사례](https://github.com/minsoopark/android-best-practices-kor) - 원문 : [Best practices in Android development](https://github.com/futurice/android-best-practices)
+
 [Ext JS 5 가이드](https://wikidocs.net/book/280) - 원문 : [Sencha Guides | Home](http://docs.sencha.com/)
 
 [Java™ Platform, Standard Edition 7 API 사양](http://www.changki.com/APIs/J2SE_1.7_API_Korean/index.html) - 원문 : 
