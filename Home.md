@@ -602,6 +602,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[일처럼 느껴지지 않는 것들](http://bit.ly/1HxY58s) - 원문 : [What Doesn't Seem Like Work?](http://paulgraham.com/work.html)
+
 [바이럴 마케팅 대박의 레시피](http://bit.ly/1wePTqy) - 원문 : [Brand Challenge: Is There a ‘Recipe’ for Going Viral? -- K@W](http://knowledge.wharton.upenn.edu/article/is-there-a-recipe-for-going-viral/)
 
 [직장은 가족이 아니라 이웃같아야 한다](http://blog.naver.com/xellosgm/220169251980) - 원문 : [Coworkers Should Be Like Neighbors, Not Like Family - Art Markman - Harvard Business Review](http://blogs.hbr.org/2014/10/coworkers-should-be-like-neighbors-not-like-family/)
