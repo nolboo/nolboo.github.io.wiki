@@ -17,6 +17,8 @@
 
 ## HTML & CSS
 
+[반응형 웹사이트를 위한 검색엔진 최적화](http://bit.ly/1Io8Tf3) - 원문 : [SEO For Responsive Websites – Smashing Magazine](http://www.smashingmagazine.com/2013/11/15/seo-for-responsive-websites/)
+
 [Code Guide by @mdo / 한국어 번역](http://code-guide.aliencube.org/) - 원문 : [Code Guide by @mdo](http://codeguide.co/)
 
 [최고의 CSS 중앙정렬 기법](https://webdesign.tutsplus.com/ko/tutorials/the-holy-grail-of-css-centering--cms-22114) - 원문 : [The Holy Grail of CSS Centering](https://webdesign.tutsplus.com/tutorials/the-holy-grail-of-css-centering--cms-22114)
