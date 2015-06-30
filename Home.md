@@ -604,6 +604,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[재난을 멈추기위해 주 40시간 근무를 준수해야 하는 이유](http://masterfarseer.blogspot.kr/2015/06/40.html) - 원문 : [Why We Have to Go Back to a 40-Hour Work Week to Keep Our Sanity | Alternet](http://www.alternet.org/story/154518/why_we_have_to_go_back_to_a_40-hour_work_week_to_keep_our_sanity)
+
 [일처럼 느껴지지 않는 것들](http://bit.ly/1HxY58s) - 원문 : [What Doesn't Seem Like Work?](http://paulgraham.com/work.html)
 
 [바이럴 마케팅 대박의 레시피](http://bit.ly/1wePTqy) - 원문 : [Brand Challenge: Is There a ‘Recipe’ for Going Viral? -- K@W](http://knowledge.wharton.upenn.edu/article/is-there-a-recipe-for-going-viral/)
