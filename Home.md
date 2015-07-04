@@ -232,6 +232,7 @@
 ### Framework
 
 #### Node.js
+[[번역] node.js를 활용한 실시간 채팅 프로그램](http://bit.ly/1RY68B1) - 원문 : [node.js and socket.io chat tutorial - ps: it's mike](http://psitsmike.com/2011/09/node-js-and-socket-io-chat-tutorial/), [node.js and socket.io multiroom chat tutorial - ps: it's mike](http://psitsmike.com/2011/10/node-js-and-socket-io-multiroom-chat-tutorial/)
 
 [Express - node.js 웹 애플리케이션 프레임워크](http://expressjs.kr/) - 원문 : [Express - node.js web application framework](http://expressjs.com/)
 
