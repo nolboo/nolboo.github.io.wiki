@@ -417,6 +417,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[The Art of Command Line](bit.ly/1Gc5au4) - 원문 : [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
+
 [철자 교정기 작성하기](http://theyearlyprophet.com/spell-correct.html) - 원문 : [How to Write a Spelling Corrector](http://norvig.com/spell-correct.html)
 
 [이미지와 텍스트를 조화롭게 배치하는 3가지 방법 | Webactually Korea](http://www.webactually.co.kr/archives/13785/) - 원문 : [3 Ways to Combine Text and Images](http://www.sitepoint.com/3-ways-combine-text-images/?utm_content=buffer30dcb&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
