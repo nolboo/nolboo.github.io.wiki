@@ -551,7 +551,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Git 은 어떻게 동작하는가? - Git from the bottom up](http://j.mp/18xm9qy) - 원문 : [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
 
-[Pro Git book](http://git-scm.com/book/ko) - 원문 : [Pro Git book](http://git-scm.com/book)
+[Pro Git book v2](http://git-scm.com/book/ko/v2) - 원문 : [Pro Git book v2](http://git-scm.com/book/en/v2)
 
 [git - 간편 안내서](http://rogerdudler.github.io/git-guide/index.ko.html) - 원문 : [git - the simple guide](http://rogerdudler.github.io/git-guide/)
 
