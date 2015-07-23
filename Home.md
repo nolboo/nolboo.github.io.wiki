@@ -298,6 +298,9 @@
 
 [Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
 
+#### Flux
+
+[Flux | 사용자 인터페이스를 만들기 위한 어플리케이션 아키텍쳐](http://haruair.github.io/flux/) - 원문 : [Flux | Application Architecture for Building User Interfaces](https://facebook.github.io/flux/)
 
 ## Go
 
