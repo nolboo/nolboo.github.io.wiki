@@ -145,6 +145,8 @@
 
 ## Javascript
 
+[자바스크립트 상속에 관한 일반적인 오해들](http://bit.ly/1KdLatN) - 원문 : [Common Misconceptions About Inheritance in JavaScript](https://medium.com/javascript-scene/common-misconceptions-about-inheritance-in-javascript-d5d9bab29b0a)
+
 [Webpack 공식문서](http://wiki.devcken.com/display/WP/Webpack) - 원문 : [webpack](http://webpack.github.io/docs/)
 
 [시작해보기 | React](http://reactkr.github.io/react/docs/getting-started-ko-KR.html) - 원문 : [React Native | A framework for building native apps using React](https://facebook.github.io/react-native/docs/getting-started.html)
