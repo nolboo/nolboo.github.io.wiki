@@ -145,6 +145,8 @@
 
 ## Javascript
 
+[ECMA-262-3 in detail. Chapter 6. Closures.](http://wit.nts-corp.com/2014/02/19/1014) - 원문 : [ECMA-262 » ECMA-262-3 in detail. Chapter 6. Closures.](http://dmitrysoshnikov.com/ecmascript/chapter-6-closures/)
+
 [The State of JavaScript in 2015 | WIT - We are UIT](http://wit.nts-corp.com/2014/12/15/2822) - 원문 : [The State of JavaScript in 2015](http://www.breck-mckye.com/blog/2014/12/the-state-of-javascript-in-2015/)
 
 [자바스크립트 상속에 관한 일반적인 오해들](http://bit.ly/1KdLatN) - 원문 : [Common Misconceptions About Inheritance in JavaScript](https://medium.com/javascript-scene/common-misconceptions-about-inheritance-in-javascript-d5d9bab29b0a)
