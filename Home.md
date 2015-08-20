@@ -145,6 +145,8 @@
 
 ## Javascript
 
+[Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/speed/static-mem-pools/) - 원문 : [Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/static-mem-pools/)
+
 [ECMA-262-3 in detail. Chapter 6. Closures.](http://wit.nts-corp.com/2014/02/19/1014) - 원문 : [ECMA-262 » ECMA-262-3 in detail. Chapter 6. Closures.](http://dmitrysoshnikov.com/ecmascript/chapter-6-closures/)
 
 [The State of JavaScript in 2015 | WIT - We are UIT](http://wit.nts-corp.com/2014/12/15/2822) - 원문 : [The State of JavaScript in 2015](http://www.breck-mckye.com/blog/2014/12/the-state-of-javascript-in-2015/)
