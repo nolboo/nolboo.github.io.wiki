@@ -431,6 +431,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[Vim의 탭은 그렇게 쓰는 게 아니다. 버퍼와 탭의 사용법](http://bakyeono.net/post/2015-08-13-vim-tab-madness-translate.html) - 원문 : [Vim Tab Madness. Buffers vs Tabs](http://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
+
 [The Art of Command Line](bit.ly/1Gc5au4) - 원문 : [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
 
 [철자 교정기 작성하기](http://theyearlyprophet.com/spell-correct.html) - 원문 : [How to Write a Spelling Corrector](http://norvig.com/spell-correct.html)
