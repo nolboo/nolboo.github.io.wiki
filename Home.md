@@ -554,6 +554,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
+[커밋 메시지에 대해](http://haruair.com/blog/2683) - 원문 : [Who-T: On commit messages](http://who-t.blogspot.com.au/2009/12/on-commit-messages.html)
+
 [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html) - 원문 : [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.html)
 
 [깃허브 치트시트](http://bit.ly/Qlmf2D) - 원문 : [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
