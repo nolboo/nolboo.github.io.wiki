@@ -147,6 +147,8 @@
 
 ## Javascript
 
+[Redux](http://dobbit.github.io/redux/) - 원문 : [Redux](http://rackt.github.io/redux/)
+
 [Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/speed/static-mem-pools/) - 원문 : [Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/static-mem-pools/)
 
 [ECMA-262-3 in detail. Chapter 6. Closures.](http://wit.nts-corp.com/2014/02/19/1014) - 원문 : [ECMA-262 » ECMA-262-3 in detail. Chapter 6. Closures.](http://dmitrysoshnikov.com/ecmascript/chapter-6-closures/)
