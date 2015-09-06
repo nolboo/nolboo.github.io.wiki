@@ -439,6 +439,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[프로그래밍은 왜 어려울까요?](https://medium.com/@cookatrice/why-programming-is-difficult-7a98524fa5c2) - 원문 : [Why Programming is Difficult](http://joearms.github.io/2014/02/07/why-programming-is-difficult.html)
+
 [Vim에 대해 점진적으로 학습하기](http://www.mimul.com/pebble/default/2014/07/15/1405420918073.html) - 원문 : [YBlog - Learn Vim Progressively](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)
 
 [Vim의 탭은 그렇게 쓰는 게 아니다. 버퍼와 탭의 사용법](http://bakyeono.net/post/2015-08-13-vim-tab-madness-translate.html) - 원문 : [Vim Tab Madness. Buffers vs Tabs](http://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
