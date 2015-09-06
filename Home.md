@@ -477,7 +477,7 @@
 
 [大 스마트폰 전쟁](bit.ly/1j6rRnP) - 원문 : [The Great Smartphone War: Apple vs. Samsung](http://www.vanityfair.com/business/2014/06/apple-samsung-smartphone-patent-war)
 
-[시맨틱 버저닝](https://github.com/hatemogi/semver#readme) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
+[유의적 버전 2.0.0](http://semver.org/lang/ko/) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
 
 [Snapchat을 지지하는 기술](http://jacking.tistory.com/1212) - 원문 : [googlecomputeengine - Snapchatを支える技術：768台のRedisをGoogleクラウドで構築 #gcpja - Qiita](http://qiita.com/kazunori279/items/e86636bb5908295c8c0f)
 
