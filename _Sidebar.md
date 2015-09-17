@@ -15,6 +15,8 @@
 * [PHP](https://github.com/nolboo/nolboo.github.io/wiki#php)
 * [Perl](https://github.com/nolboo/nolboo.github.io/wiki#perl)
 * [Python](https://github.com/nolboo/nolboo.github.io/wiki#python)
+      * [Django](https://github.com/nolboo/nolboo.github.io/wiki#django)
+      * [Flask](https://github.com/nolboo/nolboo.github.io/wiki#flask)
 * [R](https://github.com/nolboo/nolboo.github.io/wiki#r)
 * [C++](https://github.com/nolboo/nolboo.github.io/wiki#c)
 * [iOS, OS X](https://github.com/nolboo/nolboo.github.io/wiki#ios-os-x)
