@@ -373,6 +373,10 @@
 
 ## Python
 
+[파이썬을 배우는 최고의 방법](http://nolboo.github.io/blog/2014/08/10/the-best-way-to-learn-python/) - 원문 : [The Best Way to Learn Python - Tuts+ Code Article](http://code.tutsplus.com/articles/the-best-way-to-learn-python--net-26288)
+
+[Full Stack Python의 'Best Python Resources'를 공부하면서 나름대로 정리한 자료](http://www.sangkon.com/2015/09/16/best_python_resources_kor/) - 원문 : [Best Python Resources - Full Stack Python](https://www.fullstackpython.com/best-python-resources.html)
+
 [A Byte of Python](http://byteofpython-korean.sourceforge.net/byte_of_python.html) - 원문 : [A Byte of Python](http://www.swaroopch.com/notes/python/)
 
 [파이썬은 왜 느릴까요? 내부 원리를 살펴 봅시다](http://bit.ly/1pVIyXh) - 원문 : [Why Python is Slow: Looking Under the Hood](http://jakevdp.github.io/blog/2014/05/09/why-python-is-slow/)
