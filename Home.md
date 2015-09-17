@@ -381,15 +381,21 @@
 
 [Python Ecosystem - An Introduction](http://songhun.blogspot.kr/2011/12/python-ecosystem-introduction.html) - 원문 : [Python Ecosystem - An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/)
 
+[뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
+
+[개발에 파이썬 2를 사용해야 할까 아니면 파이썬 3를 사용해야 할까?](http://bit.ly/1oS0ZLh) - 원문 : [Python2orPython3 - Python Wiki](https://wiki.python.org/moin/Python2orPython3)
+
+### Django
+
+[들어가며 | Django Girls Tutorial](http://tutorial.djangogirls.org/ko/index.html) - 원문 : [Introduction | Django Girls Tutorial](http://tutorial.djangogirls.org/en/index.html)
+
 [Django Rest Framework 3 훑어보기](http://raccoonyy.github.io/django-rest-framework-3-quickstart/) - 원문 : [Quickstart - Django REST framework](http://www.django-rest-framework.org/tutorial/quickstart/)
 
 [2014년에 Django로 개발하면서 실수한 부분](http://www.looah.com/article/view/2025) - 원문 : [2014 — Django Development Mistakes in 2014 — Computer Science, Math, and Statistics — Medium](https://medium.com/cs-math/2014-django-development-mistakes-in-2014-f48623f58b21)
 
+### Flask
+
 [Flask documentation](http://flask-docs-kr.readthedocs.org/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
-
-[뷰티플수프 4.0.0 문서](http://coreapython.hosting.paran.com/etc/beautifulsoup4.html "11/29") - 원문 : [Beautiful Soup 4.2.0 documentation](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.html)
-
-[개발에 파이썬 2를 사용해야 할까 아니면 파이썬 3를 사용해야 할까?](http://bit.ly/1oS0ZLh) - 원문 : [Python2orPython3 - Python Wiki](https://wiki.python.org/moin/Python2orPython3)
 
 ## R
 
