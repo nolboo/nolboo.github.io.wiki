@@ -17,6 +17,8 @@
 
 ## HTML & CSS
 
+[웹 개발자의 10가지 흔한 실수](http://code.tutsplus.com/ko/articles/10-common-web-developer-mistakes--cms-24791) - 원문 : [10 Common Web Developer Mistakes - Tuts+ Code Article](http://code.tutsplus.com/articles/10-common-web-developer-mistakes--cms-24791)
+
 [기본 이전의 기초지식 - Back to Basics CSS 2015-08-30](http://techhtml.github.io/TR/#/) - 원문 : [基本の前の基礎知識 - Back to Basics CSS 2015-08-30](http://unformedbuilding.com/slide/back-to-basics-2015-08-30/#/)
 
 [반응형 웹사이트를 위한 검색엔진 최적화](http://bit.ly/1Io8Tf3) - 원문 : [SEO For Responsive Websites – Smashing Magazine](http://www.smashingmagazine.com/2013/11/15/seo-for-responsive-websites/)
