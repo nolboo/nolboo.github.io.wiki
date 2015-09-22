@@ -127,7 +127,7 @@
 
 [구글 웹폰트를 빠르게 로드하는 팁 7가지](http://j.mp/18FVmMD) - 원문 : [7 Tips to Load Google Web Fonts Faster](http://www.quickonlinetips.com/archives/2013/10/load-google-web-fonts-faster/)
 
-## Mobile
+### Mobile
 
 [당신의 HTML5 사이트를 “모바일화”하기](http://gc8134.tistory.com/40) - 원문 : [“Mobifying” Your HTML5 Site](http://www.html5rocks.com/en/mobile/mobifying/)
 
@@ -143,11 +143,11 @@
 
 [두개의 viewport 에 관하여 (part 2)](http://codeflow.co.kr/question/760/%EB%91%90%EA%B0%9C%EC%9D%98-viewport-%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC-part-2/) 원문 : [A tale of two viewports — part two](http://www.quirksmode.org/mobile/viewports2.html)
 
-## Preprocessor
+### Preprocessor
 
 [Jade 매뉴얼](http://blog.doortts.com/223) - 원문 : []()
 
-## Accessibility
+### Accessibility
 
 [WCAG 2.0](http://naradesign.net/wcag/) - 원문 : [http://www.w3.org/TR/WCAG20/#guidelines](http://www.w3.org/TR/WCAG20/#guidelines)
 
