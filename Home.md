@@ -47,8 +47,6 @@
 
 [불필요한 페인트 회피하기: Animated GIF 에디션](http://www.html5rocks.com/ko/tutorials/speed/animated-gifs/) - 원문 : [Avoiding Unnecessary Paints: Animated GIF Edition](http://www.html5rocks.com/en/tutorials/speed/animated-gifs/)
 
-[구글 웹폰트를 빠르게 로드하는 팁 7가지](http://j.mp/18FVmMD) - 원문 : [7 Tips to Load Google Web Fonts Faster](http://www.quickonlinetips.com/archives/2013/10/load-google-web-fonts-faster/)
-
 [HTML, CSS, JavaScript 의 의존성 줄이기](http://j.mp/16FrHhA) - 원문 : [Decoupling Your HTML, CSS, and JavaScript](http://philipwalton.com/articles/decoupling-html-css-and-javascript/)
 
 [MDN CSS 기술문서 모음](http://j.mp/1aupjhz) - 원문 : [MDN - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -81,8 +79,6 @@
 
 [HTML & CSS 초보자 가이드 - 3강 : Box Model & Positioning](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-3-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 3 : Box Model & Positioning](http://learn.shayhowe.com/html-css/box-model)
 
-[HTML & CSS 초보자 가이드 - 4강 : Typography](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-4-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 4 : Typography](http://learn.shayhowe.com/html-css/typography)
-
 [HTML & CSS 초보자 가이드 - 5강 : 백그라운드와 그라디언트](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-5-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 5 : Backgrounds & Gradients](http://learn.shayhowe.com/html-css/backgrounds-gradients)
 
 [정말 읽기 쉬운 코드를 작성하는 최우선 15가지+ 최고의 방법](http://mytory.net/archives/1098) - 원문 : [Top 15+ Best Practices for Writing Super Readable Code](http://net.tutsplus.com/tutorials/html-css-techniques/top-15-best-practices-for-writing-super-readable-code/)
@@ -111,8 +107,6 @@
 
 [CSS 수직 가운데 정렬 (테이블 없이!)](http://mytory.net/archives/9727) - 원문 : [Vertical Centering with CSS](http://blog.themef는orest.net/tutorials/vertical-centering-with-css/)
 
-[타이포그래피의 주요 규칙에 대한 정리](http://www.looah.com/article/view/1947) - 원문 : [Summary of key rules](http://practicaltypography.com/summary-of-key-rules.html)
-
 [최고의 워드프레스 개발자가 되는 방법](http://www.webactually.co.kr/archives/10805) - 원문 : [How To Become A Top WordPress Developer](http://wp.smashingmagazine.com/2012/08/23/how-to-become-a-top-wordpress-developer/)
 
 [브라우저는 어떻게 동작하는가?](http://helloworld.naver.com/helloworld/59361) - 원문 : [How Browsers Work: Behind the scenes of modern web browsers](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
@@ -122,6 +116,16 @@
 [실용적인 REST 이야기 1/2](http://m.blog.naver.com/PostView.nhn?blogId=huewu&logNo=110102472786&categoryNo=0&currentPage=2&sortType=recent) [실용적인 REST 이야기 2/2](http://m.blog.naver.com/PostView.nhn?blogId=huewu&logNo=110102524575&categoryNo=0&currentPage=2&sortType=recent) - 원문 : [A Brief Introduction to REST](http://www.infoq.com/articles/rest-introduction)
 
 [CSSLint 규칙](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99) - 원문 : [CSSLint Rules](https://github.com/stubbornella/csslint/wiki/Rules)
+
+### Typography
+
+[애플의 신 글꼴, 샌프란시스코의 비밀](http://www.albireo.net/threads/45301/) - 원문 : [The Secret of the Apple’s New San Francisco Fonts — Medium](https://medium.com/@mach/the-secret-of-san-francisco-fonts-4b5295d9a745)
+
+[HTML & CSS 초보자 가이드 - 4강 : Typography](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-4-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 4 : Typography](http://learn.shayhowe.com/html-css/typography)
+
+[타이포그래피의 주요 규칙에 대한 정리](http://www.looah.com/article/view/1947) - 원문 : [Summary of key rules](http://practicaltypography.com/summary-of-key-rules.html)
+
+[구글 웹폰트를 빠르게 로드하는 팁 7가지](http://j.mp/18FVmMD) - 원문 : [7 Tips to Load Google Web Fonts Faster](http://www.quickonlinetips.com/archives/2013/10/load-google-web-fonts-faster/)
 
 ## Mobile
 
