@@ -667,6 +667,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[Paul Graham - 불황일때 창업해야 되는 이유 (Why to Start a Startup in a Bad Economy)](http://nextransblog.blogspot.kr/2014/06/paul-graham-why-to-start-startup-in-bad.html) - 원문 : [Why to Start a Startup in a Bad Economy](http://paulgraham.com/badeconomy.html)
+
 [Trello로 효율적으로 협업하기](http://bit.ly/1KJqOv0) - 원문 : [How We Use Trello & Google Docs to Make UserVoice Better Every Day | UserVoice Blog](http://community.uservoice.com/blog/trello-google-docs-product-management/)
 
 [재난을 멈추기위해 주 40시간 근무를 준수해야 하는 이유](http://masterfarseer.blogspot.kr/2015/06/40.html) - 원문 : [Why We Have to Go Back to a 40-Hour Work Week to Keep Our Sanity | Alternet](http://www.alternet.org/story/154518/why_we_have_to_go_back_to_a_40-hour_work_week_to_keep_our_sanity)
