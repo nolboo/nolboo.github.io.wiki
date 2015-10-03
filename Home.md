@@ -673,6 +673,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[마이크로소프트는 죽었다](https://appledelhi.wordpress.com/2008/10/05/%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8%eb%8a%94-%ec%a3%bd%ec%97%88%eb%8b%a4/) - 원문 : [Microsoft is Dead: The Cliffs Notes](http://www.paulgraham.com/cliffsnotes.html)
+
 [Paul Graham - 불황일때 창업해야 되는 이유 (Why to Start a Startup in a Bad Economy)](http://nextransblog.blogspot.kr/2014/06/paul-graham-why-to-start-startup-in-bad.html) - 원문 : [Why to Start a Startup in a Bad Economy](http://paulgraham.com/badeconomy.html)
 
 [Trello로 효율적으로 협업하기](http://bit.ly/1KJqOv0) - 원문 : [How We Use Trello & Google Docs to Make UserVoice Better Every Day | UserVoice Blog](http://community.uservoice.com/blog/trello-google-docs-product-management/)
