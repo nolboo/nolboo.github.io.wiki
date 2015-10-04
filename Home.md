@@ -17,6 +17,8 @@
 
 ## HTML & CSS
 
+[HTTPS 보안 — Web Fundamentals](https://developers.google.com/web/fundamentals/discovery-and-distribution/security-with-https/?hl=ko) - 원문 : [Security with HTTPS — Web Fundamentals](https://developers.google.com/web/fundamentals/discovery-and-distribution/security-with-https/?hl=en)
+
 [미디어 쿼리](http://techhtml.github.io/css3-mediaqueries/) - 원문 : [CSS Style Attributes](http://www.w3.org/TR/css-style-attr/)
 
 [CSS 스타일 속성](http://techhtml.github.io/css-style-attr/) - 원문 : [CSS Style Attributes](http://www.w3.org/TR/css-style-attr/)
