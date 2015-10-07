@@ -355,6 +355,8 @@
 
 ## Ruby
 
+[Guides - 레일스 걸스](http://wagurano.github.io/railsgirls/) - 원문 : [Guides - Rails Girls](http://guides.railsgirls.com/)
+
 [루비로 시작하는 프로그래밍](https://opentutorials.org/module/11) - 원문 : [Learn to Program, by Chris Pine](https://pine.fm/LearnToProgram/)
 
 [Bundler](http://ruby-korea.github.io/bundler-site/) - 원문 : [Bundler: The best way to manage a Ruby application's gems](http://bundler.io/)
