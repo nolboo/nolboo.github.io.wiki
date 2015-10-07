@@ -271,6 +271,8 @@
 
 #### Node.js
 
+[electron 공식 문서](https://github.com/atom/electron/tree/master/docs-translations/ko-KR) - 원문 : [electron docs](https://github.com/atom/electron/tree/master/docs)
+
 [스프링 데이터 엘라스틱서치](http://arahansa.github.io/docs_spring/elastic.html#1) - 원문 : [Spring Data Elasticsearch](http://docs.spring.io/spring-data/elasticsearch/docs/current/reference/html/)
 
 [[번역] node.js를 활용한 실시간 채팅 프로그램](http://bit.ly/1RY68B1) - 원문 : [node.js and socket.io chat tutorial - ps: it's mike](http://psitsmike.com/2011/09/node-js-and-socket-io-chat-tutorial/), [node.js and socket.io multiroom chat tutorial - ps: it's mike](http://psitsmike.com/2011/10/node-js-and-socket-io-multiroom-chat-tutorial/)
