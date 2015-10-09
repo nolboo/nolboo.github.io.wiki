@@ -171,8 +171,6 @@
 
 [훌륭한 자바스크립트 개발자 되는 법](http://nolboo.github.io/blog/2015/06/18/great-js-developer/) - 원문 : [How to Become a Great JavaScript Developer](http://blog.ustunozgur.com/javascript/programming/books/videos/2015/06/17/how_to_be_a_great_javascript_software_developer.html)
 
-[Flux으로의 카툰 안내서](http://bestalign.github.io/2015/10/06/cartoon-guide-to-flux/) - 원문 : [A cartoon guide to Flux — Code Cartoons — Medium](https://medium.com/code-cartoons/a-cartoon-guide-to-flux-6157355ab207)
-
 [Redux](http://dobbit.github.io/redux/) - 원문 : [Redux](http://rackt.github.io/redux/)
 
 [Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/speed/static-mem-pools/) - 원문 : [Static Memory Javascript with Object Pools - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/static-mem-pools/)
@@ -269,6 +267,8 @@
 
 #### React.js
 
+[Flux 패턴을 이용한 간단한 React 어플리케이션 만들어보기](https://jiyeonseo.github.io/dev/Building-A-Simple-React-Application-Using-The-Flux-Pattern/) - 원문 : [Building A Simple React Application Using The Flux Pattern: A Step-By-Step Guide | Tony Spiro](http://tonyspiro.com/building-a-simple-react-application-using-the-flux-pattern/)
+
 [React.js를 이해하다](http://bit.ly/1JwB2ju) - 원문 : [一人React.js Advent Calendar 2014 - Qiita](http://qiita.com/advent-calendar/2014/reactjs)
 
 [시작해보기 | React](http://reactkr.github.io/react/docs/getting-started-ko-KR.html) - 원문 : [React Native | A framework for building native apps using React](https://facebook.github.io/react-native/docs/getting-started.html)
@@ -346,6 +346,8 @@
 [Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
 
 #### Flux
+
+[Flux으로의 카툰 안내서](http://bestalign.github.io/2015/10/06/cartoon-guide-to-flux/) - 원문 : [A cartoon guide to Flux — Code Cartoons — Medium](https://medium.com/code-cartoons/a-cartoon-guide-to-flux-6157355ab207)
 
 [Flux | 사용자 인터페이스를 만들기 위한 어플리케이션 아키텍쳐](http://haruair.github.io/flux/) - 원문 : [Flux | Application Architecture for Building User Interfaces](https://facebook.github.io/flux/)
 
