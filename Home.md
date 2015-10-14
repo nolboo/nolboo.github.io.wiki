@@ -171,6 +171,8 @@
 
 ## Javascript
 
+[JS: The Right Way](http://www.jstherightway.org/ko-kr/) - 원문 : [JS: The Right Way](http://www.jstherightway.org/)
+
 [훌륭한 자바스크립트 개발자 되는 법](http://nolboo.github.io/blog/2015/06/18/great-js-developer/) - 원문 : [How to Become a Great JavaScript Developer](http://blog.ustunozgur.com/javascript/programming/books/videos/2015/06/17/how_to_be_a_great_javascript_software_developer.html)
 
 [Redux](http://dobbit.github.io/redux/) - 원문 : [Redux](http://rackt.github.io/redux/)
