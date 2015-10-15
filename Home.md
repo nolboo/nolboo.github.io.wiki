@@ -17,6 +17,8 @@
 
 ## HTML & CSS
 
+[Apache Cordova - 가이드](http://cordova.apache.org/docs/ko/edge/) - 원문 : [Apache Cordova - Guides](http://cordova.apache.org/docs/en/edge/index.html)
+
 [Image Compression for Web Developers - HTML5 Rocks](http://www.html5rocks.com/ko/tutorials/speed/img-compression/) - 원문 : [Image Compression for Web Developers - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/img-compression/)
 
 [HTTPS 보안 — Web Fundamentals](https://developers.google.com/web/fundamentals/discovery-and-distribution/security-with-https/?hl=ko) - 원문 : [Security with HTTPS — Web Fundamentals](https://developers.google.com/web/fundamentals/discovery-and-distribution/security-with-https/?hl=en)
