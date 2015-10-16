@@ -695,6 +695,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[계획은 의미없다. 기획만 필요할뿐.](https://brunch.co.kr/@yongjinjinipln/7) - 원문 : [Plans are nothing, but planning is indispensable | cdixon blog](http://cdixon.org/2012/12/18/plans-are-nothing-but-planning-is-indispensable/)
+
 [16가지 스타트업 지표](https://brunch.co.kr/@wjchee/6) - 원문 : [16 Startup Metrics | Andreessen Horowitz](http://a16z.com/2015/08/21/16-metrics/)
 
 [마이크로소프트는 죽었다](https://appledelhi.wordpress.com/2008/10/05/%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8%eb%8a%94-%ec%a3%bd%ec%97%88%eb%8b%a4/) - 원문 : [Microsoft is Dead: The Cliffs Notes](http://www.paulgraham.com/cliffsnotes.html)
