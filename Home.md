@@ -487,6 +487,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[Android 개발을 수주해서 Kotlin을 제대로 써봤더니 최고였다.](http://realignist.me/kotlin-realuse/) - 원문 : [Android開発を受注したからKotlinをガッツリ使ってみたら最高だった - Qiita](http://qiita.com/omochimetaru/items/98e015b0b694dd97f323)
+
 [객체지향 사고를 가르치는 실험실](http://xenbio.net/mdwiki/#!lab_for_oo.md) - 원문 : [A Laboratory For Teaching Object-Oriented Thinking](http://c2.com/doc/oopsla89/paper.html)
 
 [마이크로서비스 트레이드오프](http://haruair.com/blog/3066) - 원문 : [Microservice Trade-Offs](http://martinfowler.com/articles/microservice-trade-offs.html)
