@@ -47,6 +47,8 @@
 
 [최고의 CSS 중앙정렬 기법](https://webdesign.tutsplus.com/ko/tutorials/the-holy-grail-of-css-centering--cms-22114) - 원문 : [The Holy Grail of CSS Centering](https://webdesign.tutsplus.com/tutorials/the-holy-grail-of-css-centering--cms-22114)
 
+[반응형 웹 디자인에서 글줄의 길이와 글자 크기 균형 잡기](http://bit.ly/1GSM7qC) - 원문 : [Size Matters: Balancing Line Length And Font Size In Responsive Web Design – Smashing Magazine](http://www.smashingmagazine.com/2014/09/balancing-line-length-font-size-responsive-web-design/)
+
 [반응형 웹 디자인의 현재](http://bit.ly/1oWfZIa) - 원문 : [The State Of Responsive Web Design | Smashing Magazine](http://www.smashingmagazine.com/2013/05/29/the-state-of-responsive-web-design/)
 
 [반응형 웹사이트의 속도를 빠르게 하는 7가지 팁](http://bit.ly/1yTPvwX) - 원문 : [7 Tips to Speed Up Responsive Websites - SpyreStudios | SpyreStudios](http://spyrestudios.com/7-tips-to-speed-up-responsive-websites/)
