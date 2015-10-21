@@ -487,6 +487,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[좀더 나은 질문을 하기 위한 방법](https://wiki.kldp.org/wiki.php/DocbookSgml/Ask-TRANS) - 원문 : [How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)
+
 [코드 리뷰 가이드](http://haruair.com/blog/3116) - 원문 : [Code Review](https://github.com/thoughtbot/guides/blob/master/code-review/README.md)
 
 [Android 개발을 수주해서 Kotlin을 제대로 써봤더니 최고였다.](http://realignist.me/kotlin-realuse/) - 원문 : [Android開発を受注したからKotlinをガッツリ使ってみたら最高だった - Qiita](http://qiita.com/omochimetaru/items/98e015b0b694dd97f323)
