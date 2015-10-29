@@ -491,6 +491,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[어떻게 학술 논문을 읽어야 하는가](http://haruair.com/blog/3138) - 원문 : [How to Read an Academic Article | Organizations and Markets](http://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article/)
+
 [좀더 나은 질문을 하기 위한 방법](https://wiki.kldp.org/wiki.php/DocbookSgml/Ask-TRANS) - 원문 : [How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)
 
 [코드 리뷰 가이드](http://haruair.com/blog/3116) - 원문 : [Code Review](https://github.com/thoughtbot/guides/blob/master/code-review/README.md)
