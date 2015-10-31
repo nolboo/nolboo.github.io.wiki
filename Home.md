@@ -447,6 +447,10 @@
 
 [R 매뉴얼](http://ihelp.r-forge.r-project.org/lang_doc.html "11/8") - 원문 : [R Manuals](http://cran.r-project.org/manuals.html)
 
+## Rust
+
+[Rust Doc Korean · Penflip](https://www.penflip.com/sarojaba/rust-doc-korean) - 원문 : [The Rust Programming Language](https://doc.rust-lang.org/stable/book/)
+
 ## C++
 
 [소프트웨어 설계란 무엇인가?](http://www.mimul.com/pebble/default/2015/05/08/1431074818182.html) - 원문 : [What is software engineering](http://www.bleading-edge.com/Publications/C++Journal/Cpjour2.htm)
