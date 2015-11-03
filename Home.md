@@ -180,6 +180,8 @@
 
 ## Javascript
 
+[ES6 In Depth: Using ES6 today with Babel and Broccoli (번역) — Medium](https://medium.com/@dduskim/es6-in-depth-using-es6-today-with-babel-and-broccoli-%EB%B2%88%EC%97%AD-57b97dbf2e19#.g2sm9qibu) - 원문 : [ES6 In Depth: Using ES6 today with Babel and Broccoli ★ Mozilla Hacks – the Web developer blog](https://hacks.mozilla.org/2015/06/es6-in-depth-babel-and-broccoli/)
+
 [JS: The Right Way](http://www.jstherightway.org/ko-kr/) - 원문 : [JS: The Right Way](http://www.jstherightway.org/)
 
 [훌륭한 자바스크립트 개발자 되는 법](http://nolboo.github.io/blog/2015/06/18/great-js-developer/) - 원문 : [How to Become a Great JavaScript Developer](http://blog.ustunozgur.com/javascript/programming/books/videos/2015/06/17/how_to_be_a_great_javascript_software_developer.html)
