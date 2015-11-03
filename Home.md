@@ -18,6 +18,8 @@
 
 ## HTML & CSS
 
+[[번역] BEM으로 사고하기 - BEM 문법 익히기 | 웹으로 말하기](http://mytory.net/html-css-js/2015/05/07/mindbemding-getting-your-head-round-bem-syntax.html) - 원문 : [MindBEMding – getting your head ’round BEM syntax – CSS Wizardry – CSS, OOCSS, front-end architecture, performance and more, by Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
+
 [Sketch 3 사용자 매뉴얼 (비공식) 한국어 번역문](https://sketch3doko.wordpress.com/) - 원문 : [Bohemian Coding - Documentation](http://www.sketchapp.com/support/documentation/)
 
 [Apache Cordova - 가이드](http://cordova.apache.org/docs/ko/edge/) - 원문 : [Apache Cordova - Guides](http://cordova.apache.org/docs/en/edge/index.html)
