@@ -448,6 +448,8 @@
 
 ### Flask
 
+[파이썬 플라스크 프레임워크 소개 - Tuts+ Code Tutorial](http://code.tutsplus.com/ko/tutorials/an-introduction-to-pythons-flask-framework--net-28822) - 원문 : [An Introduction to Python’s Flask Framework - Tuts+ Code Tutorial](http://code.tutsplus.com/tutorials/an-introduction-to-pythons-flask-framework--net-28822?ec_unit=translation-info-language)
+
 [Flask documentation](http://flask-docs-kr.readthedocs.org/) - 원문 : [Flask documentation](http://flask.pocoo.org/docs/)
 
 ## R
