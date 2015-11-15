@@ -370,6 +370,8 @@
 
 ## Go
 
+[EffectiveGo - golang-korea - Go언어 잘 사용하는 방법](https://code.google.com/p/golang-korea/wiki/EffectiveGo) - 원문 : [Effective Go - The Go Programming Language](https://golang.org/doc/effective_go.html)
+
 [Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
 
 [Go 프로그래밍 언어 투어](http://bit.ly/1FWJkv6) - 원문 [A Tour of Go](https://tour.golang.org/)
