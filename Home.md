@@ -468,6 +468,8 @@
 
 ## iOS, OS X
 
+[Swift 프로토콜지향 프로그래밍](http://minsone.github.io/programming/protocol-oriented-programming/) - 원문 : [Protocol-Oriented Programming in Swift - WWDC 2015 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2015-408/)
+
 [Swift 언어 개발문서](http://swift.leantra.kr/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
 
 [뉴욕타임즈 Objective-C 스타일 가이드](http://bit.ly/1maiI3q) - 원문 : [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide)
