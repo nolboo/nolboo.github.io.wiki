@@ -508,6 +508,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[아마존 리눅스 AMI에 FTP 서버 설정하기](http://nolboo.github.io/blog/2015/11/23/ftp-server-on-amazon-linux-ami/) - 원문 : [Setting up an FTP server on your Amazon Linux AMI](http://cafeandrew.com/archives/2339)
+
 [어떻게 학술 논문을 읽어야 하는가](http://haruair.com/blog/3138) - 원문 : [How to Read an Academic Article | Organizations and Markets](http://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article/)
 
 [좀더 나은 질문을 하기 위한 방법](https://wiki.kldp.org/wiki.php/DocbookSgml/Ask-TRANS) - 원문 : [How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)
