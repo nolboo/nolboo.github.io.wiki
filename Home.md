@@ -702,6 +702,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[디자이너는 직감과 데이터 중 무엇을 믿어야 할까](https://brunch.co.kr/@five0203/7) - 원문 : [Should designers trust their instincts — or the data? | Google Ventures](http://www.gv.com/lib/design-instinct-vs-data)
+
 [UX 연출의 원칙](http://story.pxd.co.kr/1097) - 원문 : [The Principles of UX Choreography — Experiência do Usuário — Medium](https://medium.com/@becca_u/the-principles-of-ux-choreography-69c91c2cbc2a)
 
 [조엘 마쉬의 UX 특강 31편](http://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals | The Hipper Element](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
