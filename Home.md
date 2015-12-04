@@ -702,6 +702,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[UI 디자인에서 타이포그래피를 위한 4가지 팁](http://bit.ly/1N85kY4) - 원문 : [4 tips on typography in UI design](https://medium.com/understanding-ui-ux/4-tips-on-typography-in-ui-design-64cc9e61d60#.iya7ubvp4)
+
 [디자이너는 직감과 데이터 중 무엇을 믿어야 할까](https://brunch.co.kr/@five0203/7) - 원문 : [Should designers trust their instincts — or the data? | Google Ventures](http://www.gv.com/lib/design-instinct-vs-data)
 
 [UX 연출의 원칙](http://story.pxd.co.kr/1097) - 원문 : [The Principles of UX Choreography — Experiência do Usuário — Medium](https://medium.com/@becca_u/the-principles-of-ux-choreography-69c91c2cbc2a)
