@@ -508,6 +508,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[수학을 포기한 직업 프로그래머가 머신러닝 학습을 시작하기위한 학습법 소개](http://www.moreagile.net/2015/05/how-to-start-machine-learning-study.html) - 원문 : [数学を避けてきた社会人プログラマが機械学習の勉強を始める際の最短経路 - Qiita](http://qiita.com/daxanya1/items/218f2e3b922142550ef9)
+
 [아마존 리눅스 AMI에 FTP 서버 설정하기](http://nolboo.github.io/blog/2015/11/23/ftp-server-on-amazon-linux-ami/) - 원문 : [Setting up an FTP server on your Amazon Linux AMI](http://cafeandrew.com/archives/2339)
 
 [어떻게 학술 논문을 읽어야 하는가](http://haruair.com/blog/3138) - 원문 : [How to Read an Academic Article | Organizations and Markets](http://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article/)
