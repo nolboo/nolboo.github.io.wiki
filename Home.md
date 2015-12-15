@@ -9,7 +9,7 @@
 ---
 
 [이 글 그만 읽고 아무거나 배우세요.](https://dayone.me/15GczgT) - 원문 : [Stop reading this blog and learn something | Virtuous Code](http://devblog.avdi.org/2011/12/29/stop-reading-this-blog-and-learn-something/)
-
+[데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10)ui
 ## 블로그
 
 [jekyll 공식사이트 한글 번역](http://j.mp/1aAjkcX "11/22") - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
@@ -703,6 +703,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [The Grails Framework - Reference Documentation 1.0](http://dogfeet.github.io/grails-doc/guide/) - 원문 : [The Grails Framework - Reference Documentation](http://grails.org/doc/latest/)
 
 ## UI &amp; UX
+
+[데이터 시각화에 맞는 색상 팔레트 찾기](https://brunch.co.kr/@suyoung/10) - 원문 : [Finding the Right Color Palettes for Data Visualizations — Graphiq Engineering — Medium](https://medium.com/graphiq-engineering/finding-the-right-color-palettes-for-data-visualizations-fcd4e707a283#.cuscwcj7g)
 
 [UI 디자인에서 타이포그래피를 위한 4가지 팁](http://bit.ly/1N85kY4) - 원문 : [4 tips on typography in UI design](https://medium.com/understanding-ui-ux/4-tips-on-typography-in-ui-design-64cc9e61d60#.iya7ubvp4)
 
