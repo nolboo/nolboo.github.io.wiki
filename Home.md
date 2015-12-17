@@ -706,6 +706,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[조엘 마쉬의 UX 특강 31편 (번역) | OO 디자인 공부합니다](https://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals | The Hipper Element](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
+
 [데이터 시각화에 맞는 색상 팔레트 찾기](https://brunch.co.kr/@suyoung/10) - 원문 : [Finding the Right Color Palettes for Data Visualizations — Graphiq Engineering — Medium](https://medium.com/graphiq-engineering/finding-the-right-color-palettes-for-data-visualizations-fcd4e707a283#.cuscwcj7g)
 
 [UI 디자인에서 타이포그래피를 위한 4가지 팁](http://bit.ly/1N85kY4) - 원문 : [4 tips on typography in UI design](https://medium.com/understanding-ui-ux/4-tips-on-typography-in-ui-design-64cc9e61d60#.iya7ubvp4)
