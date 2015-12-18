@@ -738,6 +738,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[어떻게 QuizUp은 역사상 가장 빠르게 성장한 모바일 게임인 동시에 성공적인 소셜 플랫폼으로 거듭날 수 있었는가?](http://bit.ly/1Zfl1o9) - 원문 : [Mixpanel Blog | Why QuizUp turned the fastest-growing game in history into a social platform](https://mixpanel.com/blog/2015/12/15/why-quizup-turned-the-fastest-growing-game-in-history-into-a-social-platform)
+
 [계획은 의미없다. 기획만 필요할뿐.](https://brunch.co.kr/@yongjinjinipln/7) - 원문 : [Plans are nothing, but planning is indispensable | cdixon blog](http://cdixon.org/2012/12/18/plans-are-nothing-but-planning-is-indispensable/)
 
 [16가지 스타트업 지표](https://brunch.co.kr/@wjchee/6) - 원문 : [16 Startup Metrics | Andreessen Horowitz](http://a16z.com/2015/08/21/16-metrics/)
