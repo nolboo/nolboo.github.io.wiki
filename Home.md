@@ -510,6 +510,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[짝 프로그래밍(Pair Programming)에 관한 효과적인 지침서](https://dobest.io/effective-navigation-in-pair-programming/) - 원본 : [Effective Navigation in Pair Programming | ThoughtWorks](https://www.thoughtworks.com/insights/blog/effective-navigation-in-pair-programming)
+
 [수학을 포기한 직업 프로그래머가 머신러닝 학습을 시작하기위한 학습법 소개](http://www.moreagile.net/2015/05/how-to-start-machine-learning-study.html) - 원문 : [数学を避けてきた社会人プログラマが機械学習の勉強を始める際の最短経路 - Qiita](http://qiita.com/daxanya1/items/218f2e3b922142550ef9)
 
 [아마존 리눅스 AMI에 FTP 서버 설정하기](http://nolboo.github.io/blog/2015/11/23/ftp-server-on-amazon-linux-ami/) - 원문 : [Setting up an FTP server on your Amazon Linux AMI](http://cafeandrew.com/archives/2339)
