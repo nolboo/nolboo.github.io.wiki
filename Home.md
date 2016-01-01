@@ -510,6 +510,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[잘 가요 스크럼, 반가워요 칸반](http://pitzcarraldo.github.io/articles/2014/05/08/goodbye-scrum-hello-kanban/) -  원문 : [So Long Scrum, Hello Kanban - Stormpath User Identity API](https://stormpath.com/blog/so-long-scrum-hello-kanban/)
+
 [왜 "애자일", 특히 스크럼이 끔찍한가.](http://bit.ly/1UjTkqE) - 원문 : [Why “Agile” and especially Scrum are terrible | Michael O. Church](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
 
 [짝 프로그래밍(Pair Programming)에 관한 효과적인 지침서](https://dobest.io/effective-navigation-in-pair-programming/) - 원본 : [Effective Navigation in Pair Programming | ThoughtWorks](https://www.thoughtworks.com/insights/blog/effective-navigation-in-pair-programming)
