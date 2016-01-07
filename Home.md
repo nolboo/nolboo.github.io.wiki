@@ -651,6 +651,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [모노는 어떻게 시작되었는가(Mono-early-history)](https://github.com/nolboo/nolboo.github.io/wiki/모노는-어떻게-시작되었는가%3F-(Mono-early-history)) - 원문: [Mono early history](http://lists.ximian.com/pipermail/mono-list/2003-October/016345.html)
 
+[왜 좋은 Front-End 개발자를 찾는게 힘든가?](http://dstyleitsme.tistory.com/entry/%EB%B0%9C%EB%B2%88%EC%97%AD-%EC%99%9C-%EC%A2%8B%EC%9D%80-FrontEnd-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%B0%BE%EB%8A%94%EA%B2%8C-%ED%9E%98%EB%93%A0%EA%B0%80) -  원문 : [Ilias Ismanalijev - Why is it so hard to find a good front end developer?](https://medium.com/creative-business/why-is-it-so-hard-to-find-a-front-end-developer-cb92848a7c6f)
+
 ## Git
 
 [커밋 메시지에 대해](http://haruair.com/blog/2683) - 원문 : [Who-T: On commit messages](http://who-t.blogspot.com.au/2009/12/on-commit-messages.html)
