@@ -510,6 +510,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](https://wiki.kldp.org/wiki.php/HowToBeAProgrammer) - 원문 : [How to be a Programmer: A Short, Comprehensive, and Personal Summary](https://github.com/braydie/HowToBeAProgrammer)
+
 [잘 가요 스크럼, 반가워요 칸반](http://pitzcarraldo.github.io/articles/2014/05/08/goodbye-scrum-hello-kanban/) -  원문 : [So Long Scrum, Hello Kanban - Stormpath User Identity API](https://stormpath.com/blog/so-long-scrum-hello-kanban/)
 
 [왜 "애자일", 특히 스크럼이 끔찍한가.](http://bit.ly/1UjTkqE) - 원문 : [Why “Agile” and especially Scrum are terrible | Michael O. Church](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
