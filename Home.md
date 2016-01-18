@@ -510,6 +510,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[elixir-lang.github.com/getting_started at translate-into-korean](https://github.com/changminjeon/elixir-lang.github.com/tree/translate-into-korean/getting_started) - 원문 : [Introduction - Elixir](http://elixir-lang.org/getting-started/introduction.html)
+
 [프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](https://wiki.kldp.org/wiki.php/HowToBeAProgrammer) - 원문 : [How to be a Programmer: A Short, Comprehensive, and Personal Summary](https://github.com/braydie/HowToBeAProgrammer)
 
 [잘 가요 스크럼, 반가워요 칸반](http://pitzcarraldo.github.io/articles/2014/05/08/goodbye-scrum-hello-kanban/) -  원문 : [So Long Scrum, Hello Kanban - Stormpath User Identity API](https://stormpath.com/blog/so-long-scrum-hello-kanban/)
