@@ -404,6 +404,8 @@
 
 [PHP: 잘못된 디자인의 프랙탈](http://ko.blog.influx.kr/2012/04/php.html) - 원문 : [PHP: a fractal of bad design](http://me.veekun.com/blog/2012/04/09/php-a-fractal-of-bad-design/)
 
+[컴포저 한국어 매뉴얼](https://xpressengine.github.io/Composer-korean-docs/) - 원문 : [Composer](https://getcomposer.org/)
+
 [Laravel 한글 매뉴얼](http://laravel-korea.org/docs/introduction) - 원문 : [Laravel Documentation](http://laravel.com/docs)
 
 [라라벨 한국어 매뉴얼](http://xpressengine.github.io/laravel-korean-docs/) - 원문 : [Laravel - The PHP Framework For Web Artisans](http://laravel.com/docs/5.0)
