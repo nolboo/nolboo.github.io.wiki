@@ -514,6 +514,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[클로저 디자인 패턴](http://clojure.or.kr/docs/clojure-and-gof-design-patterns.html) - 원문 : [Clojure Design Patterns](http://mishadoff.com/blog/clojure-design-patterns/)
+
 [elixir-lang.github.com/getting_started at translate-into-korean](https://github.com/changminjeon/elixir-lang.github.com/tree/translate-into-korean/getting_started) - 원문 : [Introduction - Elixir](http://elixir-lang.org/getting-started/introduction.html)
 
 [프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](https://wiki.kldp.org/wiki.php/HowToBeAProgrammer) - 원문 : [How to be a Programmer: A Short, Comprehensive, and Personal Summary](https://github.com/braydie/HowToBeAProgrammer)
@@ -711,8 +713,6 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [리눅스와 Git을 싫어하게 된 리누스 토발즈 - 가짜 인터뷰](http://www.looah.com/article/view/1692) - 원문 : [Linus Torvalds goes off on Linux and Git](http://typicalprogrammer.com/?p=143)
 
 ## Java
-
-[클로저 디자인 패턴](http://clojure.or.kr/docs/clojure-and-gof-design-patterns.html) - 원문 : [Clojure Design Patterns](http://mishadoff.com/blog/clojure-design-patterns/)
 
 [Android 개발 모범 사례](https://github.com/minsoopark/android-best-practices-kor) - 원문 : [Best practices in Android development](https://github.com/futurice/android-best-practices)
 
