@@ -712,6 +712,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Java
 
+[클로저 디자인 패턴](http://clojure.or.kr/docs/clojure-and-gof-design-patterns.html) - 원문 : [Clojure Design Patterns](http://mishadoff.com/blog/clojure-design-patterns/)
+
 [Android 개발 모범 사례](https://github.com/minsoopark/android-best-practices-kor) - 원문 : [Best practices in Android development](https://github.com/futurice/android-best-practices)
 
 [Ext JS 5 가이드](https://wikidocs.net/book/280) - 원문 : [Sencha Guides | Home](http://docs.sencha.com/)
