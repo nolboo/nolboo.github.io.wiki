@@ -154,6 +154,8 @@
 
 ### Mobile
 
+[Android Application Architecture](https://medium.com/@jason_kim/android-application-architecture-%EB%B2%88%EC%97%AD-4134d20b2781) - 원문 : [Android Application Architecture — ribot labs — Medium](https://medium.com/ribot-labs/android-application-architecture-8b6e34acda65)
+
 [당신의 HTML5 사이트를 “모바일화”하기](http://gc8134.tistory.com/40) - 원문 : [“Mobifying” Your HTML5 Site](http://www.html5rocks.com/en/mobile/mobifying/)
 
 [안드로이드 개발자를 위한 코드 스타일 가이드라인](https://github.com/leehankyeol/android-code-style-guidelines-in-Korean) - 원문 : [Code Style Guidelines for Contributors | Android Developers](https://source.android.com/source/code-style.html)
