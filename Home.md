@@ -474,6 +474,8 @@
 
 ## iOS, OS X
 
+[iOS 9 Day By Day 번역](https://github.com/krazyeom/iOS_9_Day_By_Day) - 원문 : [iOS 9 Day by Day eBook | shinobicontrols](https://www.shinobicontrols.com/ios9)
+
 [Swift 프로토콜지향 프로그래밍](http://minsone.github.io/programming/protocol-oriented-programming/) - 원문 : [Protocol-Oriented Programming in Swift - WWDC 2015 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2015-408/)
 
 [Swift 언어 개발문서](http://swift.leantra.kr/) - 원문 : [Swift Programming Language - Apple Developer](https://developer.apple.com/swift/)
