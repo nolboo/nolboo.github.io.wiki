@@ -12,7 +12,7 @@
 [데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10)ui
 ## 블로그
 
-[jekyll 공식사이트 한글 번역](http://j.mp/1aAjkcX "11/22") - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
+[Jekyll • 심플하고 블로그 지향적인 정적 사이트](http://jekyllrb-ko.github.io/) - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
 
 [Harp로 블로그 만들기](http://j.mp/174gpKP) - 원문 : [Start a blog with Harp](http://kennethormandy.com/journal/start-a-blog-with-harp)
 
