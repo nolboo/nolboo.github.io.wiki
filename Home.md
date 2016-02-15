@@ -182,6 +182,8 @@
 
 ## Javascript
 
+[[번역] jQuery 3.0: The Next Generations](http://mytory.net/html-css-js/2016/02/14/jquery-3-0.html) - 원문 : [jQuery 3.0: The Next Generations | Official jQuery Blog](https://blog.jquery.com/2014/10/29/jquery-3-0-the-next-generations/)
+
 [[번역] 자바스크립트 클래스를 정의하는 3가지 방법 (3 ways to define a JavaScript class) | steadypost.net](http://steadypost.net/post/lecture/id/13/) - 원문 : [3 ways to define a JavaScript class / Stoyan's phpied.com](http://www.phpied.com/3-ways-to-define-a-javascript-class/)
 
 [ES6 In Depth: Using ES6 today with Babel and Broccoli (번역) — Medium](https://medium.com/@dduskim/es6-in-depth-using-es6-today-with-babel-and-broccoli-%EB%B2%88%EC%97%AD-57b97dbf2e19#.g2sm9qibu) - 원문 : [ES6 In Depth: Using ES6 today with Babel and Broccoli ★ Mozilla Hacks – the Web developer blog](https://hacks.mozilla.org/2015/06/es6-in-depth-babel-and-broccoli/)
