@@ -476,6 +476,8 @@
 
 ## iOS, OS X
 
+[iOS 아키텍쳐 패턴들](http://canapio.tistory.com/43) - 원문 : [iOS Architecture Patterns — iOS App Development — Medium](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52#.dz7h4xrgw)
+
 [iOS 9 Day By Day 번역](https://github.com/krazyeom/iOS_9_Day_By_Day) - 원문 : [iOS 9 Day by Day eBook | shinobicontrols](https://www.shinobicontrols.com/ios9)
 
 [Swift 프로토콜지향 프로그래밍](http://minsone.github.io/programming/protocol-oriented-programming/) - 원문 : [Protocol-Oriented Programming in Swift - WWDC 2015 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2015-408/)
