@@ -7,7 +7,7 @@
 * [어서 와! 번역은 처음이지?](http://www.slideshare.net/wegra/ss-52826286)
 
 ---
-
+rud
 [이 글 그만 읽고 아무거나 배우세요.](https://dayone.me/15GczgT) - 원문 : [Stop reading this blog and learn something | Virtuous Code](http://devblog.avdi.org/2011/12/29/stop-reading-this-blog-and-learn-something/)
 [데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10)ui
 ## 블로그
@@ -763,6 +763,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [조엘 마쉬의 UX 특강 31편](http://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
 
 ## 경영
+
+[[Forbes 번역]스타트업이 실수를 피하는 12가지 방법](http://bit.ly/1Wy3qp1) - 원문 : [12 Ways To Avoid Startup Mistakes - Forbes](http://www.forbes.com/sites/neilpatel/2016/02/11/12-ways-to-avoid-stupid-startup-mistakes/)
 
 [어떻게 QuizUp은 역사상 가장 빠르게 성장한 모바일 게임인 동시에 성공적인 소셜 플랫폼으로 거듭날 수 있었는가?](http://bit.ly/1Zfl1o9) - 원문 : [Mixpanel Blog | Why QuizUp turned the fastest-growing game in history into a social platform](https://mixpanel.com/blog/2015/12/15/why-quizup-turned-the-fastest-growing-game-in-history-into-a-social-platform)
 
