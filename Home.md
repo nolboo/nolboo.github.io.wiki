@@ -7,9 +7,9 @@
 * [어서 와! 번역은 처음이지?](http://www.slideshare.net/wegra/ss-52826286)
 
 ---
-rud
+
 [이 글 그만 읽고 아무거나 배우세요.](https://dayone.me/15GczgT) - 원문 : [Stop reading this blog and learn something | Virtuous Code](http://devblog.avdi.org/2011/12/29/stop-reading-this-blog-and-learn-something/)
-[데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10)ui
+
 ## 블로그
 
 [Jekyll • 심플하고 블로그 지향적인 정적 사이트](http://jekyllrb-ko.github.io/) - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
@@ -519,6 +519,8 @@ rud
 [Cliff Bleszinski 가 쓴 게임개발자의 플래시카드](http://breadceo.wordpress.com/2012/08/10/cliff-bleszinskis-game-developer-flashcards/) - 원문 : [Cliff Bleszinski’s Game Developer Flashcards](http://www.gamasutra.com/view/feature/175586/cliff_bleszinskis_game_developer_.php)
 
 ## 기타(아직 분류하기 애매한 것들)
+
+[데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10) - 원문 : [Finding the Right Color Palettes for Data Visualizations — Graphiq Engineering — Medium](https://medium.com/graphiq-engineering/finding-the-right-color-palettes-for-data-visualizations-fcd4e707a283#.vy2p9nhzq)
 
 [클로저 디자인 패턴](http://clojure.or.kr/docs/clojure-and-gof-design-patterns.html) - 원문 : [Clojure Design Patterns](http://mishadoff.com/blog/clojure-design-patterns/)
 
