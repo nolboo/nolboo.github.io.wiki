@@ -518,6 +518,8 @@
 
 [Cliff Bleszinski 가 쓴 게임개발자의 플래시카드](http://breadceo.wordpress.com/2012/08/10/cliff-bleszinskis-game-developer-flashcards/) - 원문 : [Cliff Bleszinski’s Game Developer Flashcards](http://www.gamasutra.com/view/feature/175586/cliff_bleszinskis_game_developer_.php)
 
+[게임 개발 성과 측정 프로젝트 파트1~5](http://masterfarseer.blogspot.kr/2015/01/1.html) - 원문 : [The Game Outcomes Project](http://gamasutra.com/blogs/PaulTozour/20141216/232023/The_Game_Outcomes_Project_Part_1_The_Best_and_the_Rest.php)
+
 ## 기타(아직 분류하기 애매한 것들)
 
 [왜 함수형 프로그래밍이 중요한가 — John Hughes 1989](http://bit.ly/1VFZi6n) - 원문 : [Why Functional Programming Matters](http://worrydream.com/refs/Hughes-WhyFunctionalProgrammingMatters.pdf)
