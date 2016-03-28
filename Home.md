@@ -526,6 +526,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[introduction of shell script](http://coffeenix.net/doc/shell/introbashscript.htm) - 원문 : 유실;;
+
 [왜 함수형 프로그래밍이 중요한가 — John Hughes 1989](http://bit.ly/1VFZi6n) - 원문 : [Why Functional Programming Matters](http://worrydream.com/refs/Hughes-WhyFunctionalProgrammingMatters.pdf)
 
 [데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10) - 원문 : [Finding the Right Color Palettes for Data Visualizations — Graphiq Engineering — Medium](https://medium.com/graphiq-engineering/finding-the-right-color-palettes-for-data-visualizations-fcd4e707a283#.vy2p9nhzq)
