@@ -528,6 +528,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[[번역] 탁월한 프론트엔드 엔지니어가 되는 법](http://hyunseob.github.io/2016/02/21/how-to-become-a-great-frontend-engineer/) - 원문 : [How to Become a Great Front-End Engineer — Philip Walton](http://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/)
+
 [introduction of shell script](http://coffeenix.net/doc/shell/introbashscript.htm) - 원문 : 유실;;
 
 [고급 Bash 스크립팅 가이드](https://wiki.kldp.org/HOWTO/html/Adv-Bash-Scr-HOWTO/) - 원문 : [Advanced Bash-Scripting Guide](http://www.tldp.org/LDP/abs/html/) 번역본이 조금 오래됨.
