@@ -290,6 +290,8 @@
 
 #### React.js
 
+[Redux](http://dobbit.github.io/redux/index.html) - 원문 : [Redux](http://redux.js.org/)
+
 [Flux 패턴을 이용한 간단한 React 어플리케이션 만들어보기](https://jiyeonseo.github.io/dev/Building-A-Simple-React-Application-Using-The-Flux-Pattern/) - 원문 : [Building A Simple React Application Using The Flux Pattern: A Step-By-Step Guide | Tony Spiro](http://tonyspiro.com/building-a-simple-react-application-using-the-flux-pattern/)
 
 [React.js를 이해하다](http://bit.ly/1JwB2ju) - 원문 : [一人React.js Advent Calendar 2014 - Qiita](http://qiita.com/advent-calendar/2014/reactjs)
