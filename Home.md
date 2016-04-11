@@ -354,6 +354,8 @@
 
 #### Angular.js
 
+[AngularJS 스타일 가이드 소개](http://hyunseob.github.io/2016/04/10/introduction-to-angularjs-style-guide/index.html) - 원문 : [An Introduction to AngularJS Style Guides](http://www.sitepoint.com/introduction-angularjs-style-guides/)
+
 [하루만에 끝내는 AngularJS](http://bit.ly/1dZsbpw) - 원문 : [Ultimate guide to learning AngularJS in one day](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 
 [Angular.js는 왜 좋은가?](http://blog.outsider.ne.kr/975) - 원문 : [Why Does Angular.js Rock?](http://angular-tips.com/blog/2013/08/why-does-angular-dot-js-rock/)
