@@ -693,6 +693,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
+[Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ko/book.html) - 원문 : [Git Magic - Preface](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
+
 [Tig Manual](http://ujuc.github.io/2016/02/10/tig-manual/) - 원문 : [The Tig Manual](http://jonas.nitro.dk/tig/manual.html)
 
 [커밋 메시지에 대해](http://haruair.com/blog/2683) - 원문 : [Who-T: On commit messages](http://who-t.blogspot.com.au/2009/12/on-commit-messages.html)
