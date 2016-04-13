@@ -608,6 +608,8 @@
 
 [스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
 
+[스칼라로 전환](http://blog.seoh.xyz/2015/01/18/transitioning-to-scala/) - 원문 : [Transitioning to Scala — Medium](https://medium.com/@kvnwbbr/transitioning-to-scala-d1818f25b2b7#.hoxduze0h)
+
 [大 스마트폰 전쟁](bit.ly/1j6rRnP) - 원문 : [The Great Smartphone War: Apple vs. Samsung](http://www.vanityfair.com/business/2014/06/apple-samsung-smartphone-patent-war)
 
 [유의적 버전 2.0.0](http://semver.org/lang/ko/) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
