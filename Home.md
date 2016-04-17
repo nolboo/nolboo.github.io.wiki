@@ -68,7 +68,7 @@
 
 [큰 스크린 살펴보기](http://j.mp/1fd4RVu "12/9") - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
 
-[부트스트랩 3 한글 번역](http://j.mp/1cWUjMB) - 원문 : [Bootstrap](http://getbootstrap.com/)
+[부트스트랩 3 한글 번역](http://bootstrapk.com/) - 원문 : [Bootstrap](http://getbootstrap.com/)
 
 [불필요한 페인트 회피하기](http://html5rocksko.blogspot.kr/2013/10/avoiding-unnecessary-paints.html) - 원문 : [Avoiding Unnecessary Paints](http://www.html5rocks.com/en/tutorials/speed/unnecessary-paints/)
 
