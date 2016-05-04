@@ -384,6 +384,10 @@
 
 #### Gulp.js
 
+[Gulp.js로 빌드 작업 관리하기](https://code.tutsplus.com/ko/tutorials/managing-your-build-tasks-with-gulpjs--net-36910) - 원문 : [Managing Your Build Tasks With Gulp.js](https://code.tutsplus.com/tutorials/managing-your-build-tasks-with-gulpjs--net-36910?ec_unit=translation-info-language)
+
+[Gulp 입문 ① - Gulp에 대한 소개](http://programmingsummaries.tistory.com/356) - 원문 : [Introduction to Gulp](http://jilles.me/introduction-to-gulp/)
+
 [Gulp.js 한국어 참조 문서](https://github.com/preco21/gulp-docs-ko) - 원문 : [Gulp Documentation](https://github.com/gulpjs/gulp/tree/master/docs) 
 
 ## Go
