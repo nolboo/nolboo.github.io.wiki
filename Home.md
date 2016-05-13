@@ -206,6 +206,8 @@
 
 [Webpack 공식문서](http://wiki.devcken.com/display/WP/Webpack) - 원문 : [webpack](http://webpack.github.io/docs/)
 
+[초보자용 Webpack 튜토리얼 파트1 - Webpack 입문](http://firejune.com/#article-1798) - 원문 : [Beginner Webpack Tutorial Part 1 - Introduction To Webpack](https://github.com/AriaFallah/WebpackTutorial/tree/master/part1)
+
 [[번역] 7 Patterns to Refactor JavaScript Applications | WIT - We are UIT](http://wit.nts-corp.com/2015/02/10/3118#form) - 원문 : [Crush & Lovely - An Independent Creative Studio](http://journal.crushlovely.com/post/88286828068/7-patterns-to-refactor-javascript-applications)
 
 [자바스크립트와 비동기 오류 처리](http://blog.coderifleman.com/post/102749244059) - 원문 : [JavaScriptと非同期のエラー処理 - Yahoo! JAPAN Tech Blog](http://techblog.yahoo.co.jp/programming/javascript_error/)
