@@ -616,10 +616,6 @@
 
 [The Twelve-Factor App](http://the-twelve-factor-app.herokuapp.com/) - 원문 : [The Twelve-Factor App](http://12factor.net/)
 
-[스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
-
-[스칼라로 전환](http://blog.seoh.xyz/2015/01/18/transitioning-to-scala/) - 원문 : [Transitioning to Scala — Medium](https://medium.com/@kvnwbbr/transitioning-to-scala-d1818f25b2b7#.hoxduze0h)
-
 [大 스마트폰 전쟁](bit.ly/1j6rRnP) - 원문 : [The Great Smartphone War: Apple vs. Samsung](http://www.vanityfair.com/business/2014/06/apple-samsung-smartphone-patent-war)
 
 [유의적 버전 2.0.0](http://semver.org/lang/ko/) - 원문 : [Semantic Versioning 2.0.0](http://semver.org/)
@@ -767,6 +763,14 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [Java™ Platform, Standard Edition 7 API 사양](http://www.changki.com/APIs/J2SE_1.7_API_Korean/index.html) - 원문 : 
 
 [The Grails Framework - Reference Documentation 1.0](http://dogfeet.github.io/grails-doc/guide/) - 원문 : [The Grails Framework - Reference Documentation](http://grails.org/doc/latest/)
+
+## Scala
+
+[Databricks Scala Guide](https://github.com/databricks/scala-style-guide/blob/master/README-KO.md) - 원문 : [Databricks Scala Guide](https://github.com/databricks/scala-style-guide)
+
+[스칼라 학교](http://bit.ly/Rx0BsT) - 원문 : [Scala School](http://twitter.github.io/scala_school/index.html)
+
+[스칼라로 전환](http://blog.seoh.xyz/2015/01/18/transitioning-to-scala/) - 원문 : [Transitioning to Scala — Medium](https://medium.com/@kvnwbbr/transitioning-to-scala-d1818f25b2b7#.hoxduze0h)
 
 ## UI &amp; UX
 
