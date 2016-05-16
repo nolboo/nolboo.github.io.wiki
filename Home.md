@@ -776,6 +776,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[메터리얼 디자인 팁](https://code.tutsplus.com/ko/tutorials/design-tips-for-material-design--cms-22515) - 원문 : [Design Tips for Material Design](https://code.tutsplus.com/tutorials/design-tips-for-material-design--cms-22515?ec_unit=translation-info-language)
+
 [절대 지켜져야만 하는 UI 디자인의 7가지 법칙](https://brunch.co.kr/@five0203/2) - 원문 : [7 unbreakable laws of user interface design](https://99designs.com/designer-blog/2014/01/15/7-unbreakable-laws-of-user-interface-design/)
 
 [조엘 마쉬의 UX 특강 31편 (번역) | OO 디자인 공부합니다](https://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals | The Hipper Element](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
