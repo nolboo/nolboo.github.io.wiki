@@ -815,6 +815,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[스타트업이 마케팅이 아닌 세일즈에 집중해야 하는 이유](http://bit.ly/1XEdO1x) - 원문 : [Jessica Livingston: Why Startups Need to Focus on Sales, Not Marketing - The Accelerators - WSJ](http://blogs.wsj.com/accelerators/2014/06/03/jessica-livingston-why-startups-need-to-focus-on-sales-not-marketing/)
+
 [[Forbes 번역]스타트업이 실수를 피하는 12가지 방법](http://bit.ly/1Wy3qp1) - 원문 : [12 Ways To Avoid Startup Mistakes - Forbes](http://www.forbes.com/sites/neilpatel/2016/02/11/12-ways-to-avoid-stupid-startup-mistakes/)
 
 [어떻게 QuizUp은 역사상 가장 빠르게 성장한 모바일 게임인 동시에 성공적인 소셜 플랫폼으로 거듭날 수 있었는가?](http://bit.ly/1Zfl1o9) - 원문 : [Mixpanel Blog | Why QuizUp turned the fastest-growing game in history into a social platform](https://mixpanel.com/blog/2015/12/15/why-quizup-turned-the-fastest-growing-game-in-history-into-a-social-platform)
