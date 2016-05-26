@@ -771,6 +771,10 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [The Grails Framework - Reference Documentation 1.0](http://dogfeet.github.io/grails-doc/guide/) - 원문 : [The Grails Framework - Reference Documentation](http://grails.org/doc/latest/)
 
+## Kotlin
+
+[Android 개발을 수주해서 Kotlin을 제대로 써봤더니 최고였다.](http://realignist.me/code/2015/10/17/translated-kotlin-was-awesome.html) - 원문 : [Android開発を受注したからKotlinをガッツリ使ってみたら最高だった - Qiita](http://qiita.com/omochimetaru/items/98e015b0b694dd97f323)
+
 ## Scala
 
 [Databricks Scala Guide](https://github.com/databricks/scala-style-guide/blob/master/README-KO.md) - 원문 : [Databricks Scala Guide](https://github.com/databricks/scala-style-guide)
