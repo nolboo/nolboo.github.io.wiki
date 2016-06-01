@@ -14,6 +14,7 @@
 * [Go](https://github.com/nolboo/nolboo.github.io/wiki#go)
 * [Ruby](https://github.com/nolboo/nolboo.github.io/wiki#ruby)
 * [PHP](https://github.com/nolboo/nolboo.github.io/wiki#php)
+    - [Wordpress](https://github.com/nolboo/nolboo.github.io/wiki#wordpress)
 * [Perl](https://github.com/nolboo/nolboo.github.io/wiki#perl)
 * [Python](https://github.com/nolboo/nolboo.github.io/wiki#python)
       * [Django](https://github.com/nolboo/nolboo.github.io/wiki#django)
