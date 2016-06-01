@@ -441,6 +441,10 @@
 
 [Phalcon Korea | 세상에서 가장 빠른 PHP 프레임워크](http://phalconphp.kr/) - 원사이트 : [Phalcon - High Performance PHP Framework](http://phalconphp.com/ko/)
 
+### Wordpress
+
+[모던 워드프레스 서버 스택](http://nolboo.kim/blog/2016/05/31/modern-wordpress-server-stack/) - 원문 : [A Look At The Modern WordPress Server Stack – Smashing Magazine](https://www.smashingmagazine.com/2016/05/modern-wordpress-server-stack/)
+
 ## Perl
 
 [Perl 튜토리얼](http://ko.perlmaven.com/perl-tutorial "9/19") - 원문 [Perl tutorial](http://perlmaven.com/perl-tutorial)
