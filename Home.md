@@ -765,6 +765,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Java
 
+[안드로이드 앱이 메모리 누수(Leak)를 만드는 8가지 방법](http://sjava.net/?p=1865) - 원문 : [Eight Ways Your Android App Can Leak Memory](http://blog.nimbledroid.com/2016/05/23/memory-leaks.html)
+
 [중급 이상의 Android 개발자가 Android다운 개발을 하려면 봐야할 URL 목록들](http://realignist.me/code/2016/05/25/better-android-developer-guide) - 원문 : [中級以上のAndroid開発者がAndroidらしい開発のために見たほうが良いURL一覧 - Qiita](http://qiita.com/yuya_presto/items/ab2162078e5d5076c718)
 
 [Android 개발 모범 사례](https://github.com/minsoopark/android-best-practices-kor) - 원문 : [Best practices in Android development](https://github.com/futurice/android-best-practices)
