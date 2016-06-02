@@ -186,6 +186,8 @@
 
 ## Javascript
 
+[프론트엔드에 테스트를 도입](http://techhtml.github.io/blog/2016/05/) - 원문 : [フロントエンドにテストを導入 - Qiita](http://qiita.com/howdy39/items/cdd5b252096f5a2fa438)
+
 [[번역] jQuery 3.0: The Next Generations](http://mytory.net/html-css-js/2016/02/14/jquery-3-0.html) - 원문 : [jQuery 3.0: The Next Generations | Official jQuery Blog](https://blog.jquery.com/2014/10/29/jquery-3-0-the-next-generations/)
 
 [[번역] 자바스크립트 클래스를 정의하는 3가지 방법 (3 ways to define a JavaScript class) | steadypost.net](http://steadypost.net/post/lecture/id/13/) - 원문 : [3 ways to define a JavaScript class / Stoyan's phpied.com](http://www.phpied.com/3-ways-to-define-a-javascript-class/)
