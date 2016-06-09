@@ -447,6 +447,8 @@
 
 [모던 워드프레스 서버 스택](http://nolboo.kim/blog/2016/05/31/modern-wordpress-server-stack/) - 원문 : [A Look At The Modern WordPress Server Stack – Smashing Magazine](https://www.smashingmagazine.com/2016/05/modern-wordpress-server-stack/)
 
+[HHVM과 PHP-FPM을 함께 사용하여 안정성 높이기 – Design Arete 디자인아레테](http://daworks.org/1116/) - 원문 : [Running HHVM with fallback to PHP-FPM](https://bjornjohansen.no/hhvm-with-fallback-to-php)
+
 ## Perl
 
 [Perl 튜토리얼](http://ko.perlmaven.com/perl-tutorial "9/19") - 원문 [Perl tutorial](http://perlmaven.com/perl-tutorial)
