@@ -62,6 +62,8 @@
 
 [반응형 웹사이트의 속도를 빠르게 하는 7가지 팁](http://bit.ly/1yTPvwX) - 원문 : [7 Tips to Speed Up Responsive Websites - SpyreStudios | SpyreStudios](http://spyrestudios.com/7-tips-to-speed-up-responsive-websites/)
 
+[Sass Guidelines — Korean translation](https://sass-guidelin.es/ko/) - 원문 : [Sass Guidelines](https://sass-guidelin.es/)
+
 [Sass 프로젝트를 위한 아키텍처](http://www.webactually.co.kr/archives/13106/) - 원문 : [Architecture for a Sass Project](http://www.sitepoint.com/architecture-sass-project/)
 
 [Sass의 @extend로 부트스트랩을 시맨틱하게 확장하기](http://www.webactually.co.kr/archives/12127) - 원문 : [Using Sass To Semantically @extend Bootstrap](http://www.sitepoint.com/sass-semantically-extend-bootstrap/)
