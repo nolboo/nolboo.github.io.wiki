@@ -13,6 +13,7 @@
       * [Backbone.js](https://github.com/nolboo/nolboo.github.io/wiki#backbonejs)
 * [Go](https://github.com/nolboo/nolboo.github.io/wiki#go)
 * [Ruby](https://github.com/nolboo/nolboo.github.io/wiki#ruby)
+    - [Rails](https://github.com/nolboo/nolboo.github.io/wiki#rails)
 * [PHP](https://github.com/nolboo/nolboo.github.io/wiki#php)
     - [Wordpress](https://github.com/nolboo/nolboo.github.io/wiki#wordpress)
 * [Perl](https://github.com/nolboo/nolboo.github.io/wiki#perl)
