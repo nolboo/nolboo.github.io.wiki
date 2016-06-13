@@ -411,10 +411,6 @@
 
 ## Ruby
 
-[레일스 엔진 만들기](http://rorlab.org/rblogs/243) - 원문 : [How to Build a Ruby on Rails Engine](http://jakeyesbeck.com/2016/03/20/how-to-build-a-ruby-on-rails-engine/)
-
-[Guides - 레일스 걸스](http://wagurano.github.io/railsgirls/) - 원문 : [Guides - Rails Girls](http://guides.railsgirls.com/)
-
 [루비로 시작하는 프로그래밍](https://opentutorials.org/module/11) - 원문 : [Learn to Program, by Chris Pine](https://pine.fm/LearnToProgram/)
 
 [Bundler](http://ruby-korea.github.io/bundler-site/) - 원문 : [Bundler: The best way to manage a Ruby application's gems](http://bundler.io/)
@@ -428,6 +424,14 @@
 [Sinatra 문서](http://www.sinatrarb.com/intro-ko.html) - 원문 : [Sinatra Documentation](http://www.sinatrarb.com/intro.html)
 
 [루비에 블럭이 있는 이유](https://dayone.me/1g50zn8) - 원문 : [Why does Ruby have blocks?](http://devblog.avdi.org/2015/01/16/why-does-ruby-have-blocks/)
+
+### Rails
+
+[레일즈 스타일 가이드](https://github.com/pureugong/rails-style-guide/blob/master/README-koKR.md) - 원문 : [pureugong/rails-style-guide: A community-driven Ruby on Rails 4 style guide](https://github.com/pureugong/rails-style-guide)
+
+[레일스 엔진 만들기](http://rorlab.org/rblogs/243) - 원문 : [How to Build a Ruby on Rails Engine](http://jakeyesbeck.com/2016/03/20/how-to-build-a-ruby-on-rails-engine/)
+
+[Guides - 레일스 걸스](http://wagurano.github.io/railsgirls/) - 원문 : [Guides - Rails Girls](http://guides.railsgirls.com/)
 
 ## PHP
 
