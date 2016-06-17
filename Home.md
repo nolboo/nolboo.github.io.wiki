@@ -188,6 +188,8 @@
 
 ## Javascript
 
+[TypeScript를 무서워하지 않아도 되는 이유](http://han41858.tistory.com/14) - 원문 : [Why You Shouldn’t Be Scared of TypeScript | Scotch](https://scotch.io/tutorials/why-you-shouldnt-be-scared-of-typescript)
+
 [프론트엔드에 테스트를 도입](http://techhtml.github.io/blog/2016/05/) - 원문 : [フロントエンドにテストを導入 - Qiita](http://qiita.com/howdy39/items/cdd5b252096f5a2fa438)
 
 [[번역] jQuery 3.0: The Next Generations](http://mytory.net/html-css-js/2016/02/14/jquery-3-0.html) - 원문 : [jQuery 3.0: The Next Generations | Official jQuery Blog](https://blog.jquery.com/2014/10/29/jquery-3-0-the-next-generations/)
