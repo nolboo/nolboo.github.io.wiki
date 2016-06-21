@@ -809,6 +809,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[체계적으로 UI 디자인 하기](https://brunch.co.kr/@clairehaena/3) - 원문 : [How To Be More Organized While Designing UI — Design + Sketch App — Medium](https://medium.com/sketch-app-sources/how-to-be-more-organized-while-designing-ui-90d2d69cfb4f#.5iq796lfs)
+
 [어떻게 데이터를 이용해 디자인할 수 있을까?](https://brunch.co.kr/@userhabit/4) - 원문 : [How Data and Design Can Work Together.](https://www.hugeinc.com/ideas/perspective/how-data-and-design-can-work-together)
 
 [메터리얼 디자인 팁](https://code.tutsplus.com/ko/tutorials/design-tips-for-material-design--cms-22515) - 원문 : [Design Tips for Material Design](https://code.tutsplus.com/tutorials/design-tips-for-material-design--cms-22515?ec_unit=translation-info-language)
