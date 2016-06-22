@@ -188,6 +188,8 @@
 
 ## Javascript
 
+[Understanding JavaScript Closures](http://happycodebox.blogspot.kr/search/label/Javascript) - 원문 : [Understanding JavaScript Closures – JavaScript, JavaScript…](https://javascriptweblog.wordpress.com/2010/10/25/understanding-javascript-closures/)
+
 [TypeScript를 무서워하지 않아도 되는 이유](http://han41858.tistory.com/14) - 원문 : [Why You Shouldn’t Be Scared of TypeScript | Scotch](https://scotch.io/tutorials/why-you-shouldnt-be-scared-of-typescript)
 
 [프론트엔드에 테스트를 도입](http://techhtml.github.io/blog/2016/05/) - 원문 : [フロントエンドにテストを導入 - Qiita](http://qiita.com/howdy39/items/cdd5b252096f5a2fa438)
