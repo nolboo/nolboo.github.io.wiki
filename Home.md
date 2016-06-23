@@ -565,6 +565,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[(번역) 서버리스 아키텍처 | Aliencube Community](http://blog.aliencube.org/ko/2016/06/23/serverless-architectures/) - 원문 : [Serverless Architectures](http://martinfowler.com/articles/serverless.html)
+
 [[번역] 더 나은 개발자가 되는 8 가지 방법](https://medium.com/@mnpk/%EB%B2%88%EC%97%AD-%EB%8D%94-%EB%82%98%EC%9D%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80-%EB%90%98%EB%8A%94-8-%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95-45ea6cd70114#.1z15r7whu) - 원문 : [8 Ways to Become a Better Coder](https://blog.newrelic.com/2016/02/22/8-ways-become-a-better-coder/)
 
 [[번역] 탁월한 프론트엔드 엔지니어가 되는 법](http://hyunseob.github.io/2016/02/21/how-to-become-a-great-frontend-engineer/) - 원문 : [How to Become a Great Front-End Engineer — Philip Walton](http://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/)
