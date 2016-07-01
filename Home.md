@@ -50,7 +50,11 @@
 
 [기본 이전의 기초지식 - Back to Basics CSS 2015-08-30](http://techhtml.github.io/TR/#/) - 원문 : [基本の前の基礎知識 - Back to Basics CSS 2015-08-30](http://unformedbuilding.com/slide/back-to-basics-2015-08-30/#/)
 
+[구글 상위노출을 위한 200가지 요소 : 완벽 정리](http://www.marketology.co.kr/?p=422) - 원문 : [Google Ranking Factors: The Complete List](http://backlinko.com/google-ranking-factors)
+
 [반응형 웹사이트를 위한 검색엔진 최적화](http://bit.ly/1Io8Tf3) - 원문 : [SEO For Responsive Websites – Smashing Magazine](http://www.smashingmagazine.com/2013/11/15/seo-for-responsive-websites/)
+
+[더 나은 SEO를 위해 알기쉬운 사이트 구조 작성하기](http://elegantcoder.com/site-structure-seo) - 원문 : [Intelligent site structure for better SEO!](http://dev.opera.com/articles/view/intelligent-site-structure-for-better-se/)
 
 [Code Guide by @mdo / 한국어 번역](http://code-guide.aliencube.org/) - 원문 : [Code Guide by @mdo](http://codeguide.co/)
 
@@ -719,8 +723,6 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [Gimp 2.8 사용자 설명서 - 진행중](http://docs.gimp.org/2.8/ko/) - 원문 : [Gimp 2.8 User Manual](http://docs.gimp.org/2.8/en/)
 
 [Professional Frontend Engineering](http://elegantcoder.com/pro-ft-engineer) - 원문 : [Professional Frontend Engineering - Youtube](https://www.youtube.com/watch?v=B9n3Fy7rJmA)
-
-[더 나은 SEO를 위해 알기쉬운 사이트 구조 작성하기](http://elegantcoder.com/site-structure-seo) - 원문 : [Intelligent site structure for better SEO!](http://dev.opera.com/articles/view/intelligent-site-structure-for-better-se/)
 
 [Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask - Project management for Emacs package development](http://cask.github.io/)
 
