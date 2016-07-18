@@ -817,6 +817,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[The Principles of UX Choreography - UX 연출의 원칙](http://story.pxd.co.kr/1097) - 원문 : [The Principles of UX Choreography](https://medium.freecodecamp.com/the-principles-of-ux-choreography-69c91c2cbc2a#.mq2k767xx)
+
 [체계적으로 UI 디자인 하기](https://brunch.co.kr/@clairehaena/3) - 원문 : [How To Be More Organized While Designing UI — Design + Sketch App — Medium](https://medium.com/sketch-app-sources/how-to-be-more-organized-while-designing-ui-90d2d69cfb4f#.5iq796lfs)
 
 [어떻게 데이터를 이용해 디자인할 수 있을까?](https://brunch.co.kr/@userhabit/4) - 원문 : [How Data and Design Can Work Together.](https://www.hugeinc.com/ideas/perspective/how-data-and-design-can-work-together)
