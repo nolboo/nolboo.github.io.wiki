@@ -655,10 +655,6 @@
 
 [C Programming FAQs](http://bit.ly/1g2VrdK) - 원문 : [comp.lang.c Frequently Asked Questions](http://c-faq.com/)
 
-[Emacs는 죽었다](http://bit.ly/1wQWxoY) - 원문 : [Emacsは死んだ](http://cx4a.org/pub/emacs-is-dead.ja.html)
-
-[Emacs is sexy](http://bit.ly/1fLMbhN) - 원문 : [Emacs is sexy](http://emacs.sexy)
-
 [레딧, 매 달 페이지뷰를 48억까지 올리면서 배운 레슨](http://besuccess.com/2014/01/reddit/) - 원문 : [High Scalability - High Scalability - Reddit: Lessons Learned from Mistakes Made Scaling to 1 Billion Pageviews a Month](http://highscalability.com/blog/2013/8/26/reddit-lessons-learned-from-mistakes-made-scaling-to-1-billi.html)
 
 [카드는 웹의 미래다](http://bit.ly/14EsQLS) - 원문 : [WHY CARDS ARE THE FUTURE OF THE WEB](http://insideintercom.io/why-cards-are-the-future-of-the-web/)
@@ -724,11 +720,19 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [Professional Frontend Engineering](http://elegantcoder.com/pro-ft-engineer) - 원문 : [Professional Frontend Engineering - Youtube](https://www.youtube.com/watch?v=B9n3Fy7rJmA)
 
-[Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask - Project management for Emacs package development](http://cask.github.io/)
-
 [모노는 어떻게 시작되었는가(Mono-early-history)](https://github.com/nolboo/nolboo.github.io/wiki/모노는-어떻게-시작되었는가%3F-(Mono-early-history)) - 원문: [Mono early history](http://lists.ximian.com/pipermail/mono-list/2003-October/016345.html)
 
 [왜 좋은 Front-End 개발자를 찾는게 힘든가?](http://dstyleitsme.tistory.com/entry/%EB%B0%9C%EB%B2%88%EC%97%AD-%EC%99%9C-%EC%A2%8B%EC%9D%80-FrontEnd-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%B0%BE%EB%8A%94%EA%B2%8C-%ED%9E%98%EB%93%A0%EA%B0%80) -  원문 : [Ilias Ismanalijev - Why is it so hard to find a good front end developer?](https://medium.com/creative-business/why-is-it-so-hard-to-find-a-front-end-developer-cb92848a7c6f)
+
+## emacs
+
+[GNUEMACS Manual](http://trans.onionmixer.net/mediawiki/index.php?title=GNUEMACS_Manual) - 원문 : [GNU Emacs Manual](https://www.gnu.org/software/emacs/manual/pdf/emacs.pdf)
+
+[Cask - 이맥스(Emacs) 패키지 개발을 위한 의존성 관리 도구](http://cask.emacs.kr/) - 원문 : [Cask - Project management for Emacs package development](http://cask.github.io/)
+
+[Emacs는 죽었다](http://bit.ly/1wQWxoY) - 원문 : [Emacsは死んだ](http://cx4a.org/pub/emacs-is-dead.ja.html)
+
+[Emacs is sexy](http://bit.ly/1fLMbhN) - 원문 : [Emacs is sexy](http://emacs.sexy)
 
 ## Git
 
