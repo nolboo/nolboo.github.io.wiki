@@ -821,6 +821,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[디자인 쉽게 정리하기](https://brunch.co.kr/@ultra0034/33) - 원문 : [How to Declutter your Design — WDstack — Medium](https://medium.com/wdstack/how-to-declutter-your-design-88cbd9e45015?ref=webdesignernews.com#.t26tzrs5p)
+
 [The Principles of UX Choreography - UX 연출의 원칙](http://story.pxd.co.kr/1097) - 원문 : [The Principles of UX Choreography](https://medium.freecodecamp.com/the-principles-of-ux-choreography-69c91c2cbc2a#.mq2k767xx)
 
 [체계적으로 UI 디자인 하기](https://brunch.co.kr/@clairehaena/3) - 원문 : [How To Be More Organized While Designing UI — Design + Sketch App — Medium](https://medium.com/sketch-app-sources/how-to-be-more-organized-while-designing-ui-90d2d69cfb4f#.5iq796lfs)
