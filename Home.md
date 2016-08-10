@@ -742,8 +742,6 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [가장 많이 사용되는 깃 팁과 트릭](https://github.com/ikaruce/tips/blob/translate2korean/README-korean.md) - 원문 : [git-tips/tips: Most commonly used git tips and tricks.](https://github.com/git-tips/tips)
 
-[Tig Manual](http://ujuc.github.io/2016/02/10/tig-manual/) - 원문 : [The Tig Manual](http://jonas.nitro.dk/tig/manual.html)
-
 [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ko/) - 원문 : [Git Magic - Preface](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
 
 [Tig Manual](http://ujuc.github.io/2016/02/10/tig-manual/) - 원문 : [The Tig Manual](http://jonas.nitro.dk/tig/manual.html)
