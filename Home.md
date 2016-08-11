@@ -771,7 +771,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [git - 간편 안내서](http://rogerdudler.github.io/git-guide/index.ko.html) - 원문 : [git - the simple guide](http://rogerdudler.github.io/git-guide/)
 
-[Why Git is Better than X](http://pismute.github.io/whygitisbetter/) - 원문 : [Why Git is Better than X](http://thkoch2001.github.io/whygitisbetter/)
+[Why Git is Better than X](http://pismute.github.io/whygitisbetter/) - 원문 : [Why Git is Better than X](http://thkoch2001.github.io/whygitisbetter/) 블로그 없어짐.
 
 [A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-ko.html) - 원문 : [A Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-en.html)
 
