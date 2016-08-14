@@ -318,6 +318,8 @@
 
 #### Node.js
 
+[[번역] Node Hero — Node.js Security Tutorial — Medium](https://medium.com/@jinro4/%EB%B2%88%EC%97%AD-node-hero-node-js-security-tutorial-29ab149093e1#.c9frufqt1) - 원문 : [Node Hero - Node.js Security Tutorial | @RisingStack](https://blog.risingstack.com/node-hero-node-js-security-tutorial/)
+
 [NodeSchool](http://nodeschool.io/ko/) - 원문 : [NodeSchool](http://nodeschool.io/)
 
 [[NodeJS] 모두 알지만 모두 모르는 package.json](http://programmingsummaries.tistory.com/385) - 원문 : [package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
