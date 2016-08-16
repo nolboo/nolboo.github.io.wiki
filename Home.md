@@ -823,6 +823,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[회원 가입을 유도하는 UX 전략](https://brunch.co.kr/@ebprux/26) - 원문 : [How to Craft Effective Registration — UX Planet](https://uxplanet.org/how-to-craft-effective-registration-f27caf633936#.l8zlxmfn9)
+
 [디자인 쉽게 정리하기](https://brunch.co.kr/@ultra0034/33) - 원문 : [How to Declutter your Design — WDstack — Medium](https://medium.com/wdstack/how-to-declutter-your-design-88cbd9e45015?ref=webdesignernews.com#.t26tzrs5p)
 
 [The Principles of UX Choreography - UX 연출의 원칙](http://story.pxd.co.kr/1097) - 원문 : [The Principles of UX Choreography](https://medium.freecodecamp.com/the-principles-of-ux-choreography-69c91c2cbc2a#.mq2k767xx)
@@ -862,8 +864,6 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [User Experience design에 관한 가장 흔한 10가지 오해](http://yoda.co.kr/wordpress/?p=1928) - 원문 : [10 Most Common Misconceptions About User Experience Design](http://mashable.com/2009/01/09/user-experience-design/)
 
 [디자이너의 다섯가지 덕목](http://blog.creation.net/471) - 원문 : [So You Want To Be A Designer: Top 5 List](http://www.azarask.in/blog/post/be-a-designer/)
-
-[조엘 마쉬의 UX 특강 31편](http://imseongkang.wordpress.com/2014/04/28/uxcrash31korean/) - 원문 : [UX Crash Course: 31 Fundamentals](http://thehipperelement.com/post/75476711614/ux-crash-course-31-fundamentals)
 
 ## 경영
 
