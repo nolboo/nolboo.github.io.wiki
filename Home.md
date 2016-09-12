@@ -567,6 +567,14 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[함수형 프로그래밍이란 무엇인가? – Medium](https://medium.com/@jooyunghan/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-fab4e960d263#.oebcbj4rn) - 원문 : [What Is Functional Programming?](http://blog.jenkster.com/2015/12/what-is-functional-programming.html)
+
+[어떤 프로그래밍 언어들이 함수형인가? – Medium](https://medium.com/@jooyunghan/%EC%96%B4%EB%96%A4-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%96%B8%EC%96%B4%EB%93%A4%EC%9D%B4-%ED%95%A8%EC%88%98%ED%98%95%EC%9D%B8%EA%B0%80-fec1e941c47f#.9gvv272hb) - 원문 : [Which Programming Languages Are Functional?](http://blog.jenkster.com/2015/12/which-programming-languages-are-functional.html)
+
+[함수형 프로그래밍 기초](http://kwangshin.pe.kr/blog/2013/01/21/%EB%B2%88%EC%97%AD-%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8Dfunctional-programming-%EA%B8%B0%EC%B4%88/) - 원문 : [Functional Programming Basics](http://pragprog.com/magazines/2013-01/functional-programming-basics)
+
+[왜 함수형 프로그래밍이 중요한가 — John Hughes 1989](http://bit.ly/1VFZi6n) - 원문 : [Why Functional Programming Matters](http://worrydream.com/refs/Hughes-WhyFunctionalProgrammingMatters.pdf)
+
 [(번역) 서버리스 아키텍처 | Aliencube Community](http://blog.aliencube.org/ko/2016/06/23/serverless-architectures/) - 원문 : [Serverless Architectures](http://martinfowler.com/articles/serverless.html)
 
 [[번역] 더 나은 개발자가 되는 8 가지 방법](https://medium.com/@mnpk/%EB%B2%88%EC%97%AD-%EB%8D%94-%EB%82%98%EC%9D%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80-%EB%90%98%EB%8A%94-8-%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95-45ea6cd70114#.1z15r7whu) - 원문 : [8 Ways to Become a Better Coder](https://blog.newrelic.com/2016/02/22/8-ways-become-a-better-coder/)
@@ -576,8 +584,6 @@
 [introduction of shell script](http://coffeenix.net/doc/shell/introbashscript.htm) - 원문 : 유실;;
 
 [고급 Bash 스크립팅 가이드](https://wiki.kldp.org/HOWTO/html/Adv-Bash-Scr-HOWTO/) - 원문 : [Advanced Bash-Scripting Guide](http://www.tldp.org/LDP/abs/html/) 번역본이 조금 오래됨.
-
-[왜 함수형 프로그래밍이 중요한가 — John Hughes 1989](http://bit.ly/1VFZi6n) - 원문 : [Why Functional Programming Matters](http://worrydream.com/refs/Hughes-WhyFunctionalProgrammingMatters.pdf)
 
 [데이터 시각화에 맞는 색상 팔레트 찾기 (번역)](https://brunch.co.kr/@suyoung/10) - 원문 : [Finding the Right Color Palettes for Data Visualizations — Graphiq Engineering — Medium](https://medium.com/graphiq-engineering/finding-the-right-color-palettes-for-data-visualizations-fcd4e707a283#.vy2p9nhzq)
 
@@ -703,8 +709,6 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [추천 시스템 분석 – 어떻게 아마존과 넷플릭스가 당신의 취향을 예상하는가?](http://dev.kthcorp.com/2013/01/23/deconstructing-recommender-systems/) - 원문 : [Deconstructing Recommender Systems](http://spectrum.ieee.org/computing/software/deconstructing-recommender-systems)
 
 [페이스북이 쿨하게 1조에 산 Instagram의 아키텍처](http://charsyam.wordpress.com/2012/04/20/%EB%B0%9C-%EB%B2%88%EC%97%AD-%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B6%81%EC%9D%B4-%EC%BF%A8%ED%95%98%EA%B2%8C-1%EC%A1%B0%EC%97%90-%EC%82%B0-instagram%EC%9D%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/) - 원문 : [The Instagram Architecture Facebook Bought For A Cool Billion Dollars](http://highscalability.com/blog/2012/4/9/the-instagram-architecture-facebook-bought-for-a-cool-billio.html)
-
-[함수형 프로그래밍 기초](http://kwangshin.pe.kr/blog/2013/01/21/%EB%B2%88%EC%97%AD-%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8Dfunctional-programming-%EA%B8%B0%EC%B4%88/) - 원문 : [Functional Programming Basics](http://pragprog.com/magazines/2013-01/functional-programming-basics)
 
 [Twitter API V1.1에서 다가올 변화들](http://www.mimul.com/pebble/default/2012/08/29/1346213290672.html) - 원문 : [Changes coming in Version 1.1 of the Twitter API](https://dev.twitter.com/blog/changes-coming-to-twitter-api)
 
