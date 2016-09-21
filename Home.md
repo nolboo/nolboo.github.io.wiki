@@ -567,6 +567,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[WikibooksHaskell - WikiDocs](https://wikidocs.net/book/204) - 원문 : [Haskell - Wikibooks, open books for an open world](https://en.wikibooks.org/wiki/Haskell)
+
 [함수형 프로그래밍이란 무엇인가? – Medium](https://medium.com/@jooyunghan/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-fab4e960d263#.oebcbj4rn) - 원문 : [What Is Functional Programming?](http://blog.jenkster.com/2015/12/what-is-functional-programming.html)
 
 [어떤 프로그래밍 언어들이 함수형인가? – Medium](https://medium.com/@jooyunghan/%EC%96%B4%EB%96%A4-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%96%B8%EC%96%B4%EB%93%A4%EC%9D%B4-%ED%95%A8%EC%88%98%ED%98%95%EC%9D%B8%EA%B0%80-fec1e941c47f#.9gvv272hb) - 원문 : [Which Programming Languages Are Functional?](http://blog.jenkster.com/2015/12/which-programming-languages-are-functional.html)
