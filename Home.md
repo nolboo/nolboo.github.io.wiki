@@ -1,6 +1,6 @@
 # 한국어 번역글 위키
 
-* _공유할만한 번역 글과 사이트를 크라우드 소싱 방식으로 이 위키에 모으려고 합니다. 널리 알리고 싶은 번역 글과 사이트를 마음대로 추가해주십시요._
+* _공유할만한 번역 글과 사이트를 크라우드 소싱 방식으로 이 위키에 모으려고 합니다. 널리 알리고 싶은 번역 글과 사이트를 마음대로 추가해주십시요._ƒ
 
 ---
 
@@ -498,8 +498,6 @@
 [Django Rest Framework 3 훑어보기](http://raccoonyy.github.io/django-rest-framework-3-quickstart/) 7개의 시리즈글로 번역 - 원문 : [Quickstart - Django REST framework](http://www.django-rest-framework.org/tutorial/quickstart/) 
 
 [장고걸스튜토­리얼 - GitBook](https://www.gitbook.com/book/djangogirlsseoul/tutorial/details) - 원문 : [Introduction | Django Girls Tutorial](http://tutorial.djangogirls.org/en/index.html)
-
-[Django Rest Framework 3 훑어보기](http://raccoonyy.github.io/django-rest-framework-3-quickstart/) - 원문 : [Quickstart - Django REST framework](http://www.django-rest-framework.org/tutorial/quickstart/)
 
 [2014년에 Django로 개발하면서 실수한 부분](http://www.looah.com/article/view/2025) - 원문 : [2014 — Django Development Mistakes in 2014 — Computer Science, Math, and Statistics — Medium](https://medium.com/cs-math/2014-django-development-mistakes-in-2014-f48623f58b21)
 
