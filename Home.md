@@ -495,6 +495,8 @@
 
 ### Django
 
+[Django Rest Framework 3 훑어보기](http://raccoonyy.github.io/django-rest-framework-3-quickstart/) 7개의 시리즈글로 번역 - 원문 : [Quickstart - Django REST framework](http://www.django-rest-framework.org/tutorial/quickstart/) 
+
 [장고걸스튜토­리얼 - GitBook](https://www.gitbook.com/book/djangogirlsseoul/tutorial/details) - 원문 : [Introduction | Django Girls Tutorial](http://tutorial.djangogirls.org/en/index.html)
 
 [Django Rest Framework 3 훑어보기](http://raccoonyy.github.io/django-rest-framework-3-quickstart/) - 원문 : [Quickstart - Django REST framework](http://www.django-rest-framework.org/tutorial/quickstart/)
