@@ -188,6 +188,8 @@
 
 ## Javascript
 
+[ES6 비동기 프로그래밍](https://github.com/FEDevelopers/tech.description/wiki/%5BES6%5D-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D) - 원문 : [24. Asynchronous programming (background)](http://exploringjs.com/es6/ch_async.html)
+
 [Understanding JavaScript Closures](http://happycodebox.blogspot.kr/search/label/Javascript) - 원문 : [Understanding JavaScript Closures – JavaScript, JavaScript…](https://javascriptweblog.wordpress.com/2010/10/25/understanding-javascript-closures/)
 
 [TypeScript를 무서워하지 않아도 되는 이유](http://han41858.tistory.com/14) - 원문 : [Why You Shouldn’t Be Scared of TypeScript | Scotch](https://scotch.io/tutorials/why-you-shouldnt-be-scared-of-typescript)
