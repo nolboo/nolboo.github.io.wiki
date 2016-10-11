@@ -411,6 +411,8 @@
 
 ## Go
 
+[GO에서 애플리케이션 설계하기](https://mingrammer.com/translation-structuring-applications-in-go) - 원문 : [Structuring Applications in Go – Medium](https://medium.com/@benbjohnson/structuring-applications-in-go-3b04be4ff091#.y3o9ktt4g)
+
 [EffectiveGo - golang-korea - Go언어 잘 사용하는 방법](https://code.google.com/p/golang-korea/wiki/EffectiveGo) - 원문 : [Effective Go - The Go Programming Language](https://golang.org/doc/effective_go.html)
 
 [Go 프로그래밍 입문](http://j.mp/IXP5TB "12/7") - 원문 [An Introduction to Programming in Go](http://www.golang-book.com/)
