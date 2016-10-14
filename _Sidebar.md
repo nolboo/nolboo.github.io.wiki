@@ -1,4 +1,4 @@
-* [블로그](https://github.com/nolboo/nolboo.github.io/wiki#%EB%B8%94%EB%A1%9C%EA%B7%B8)
+* [블로그](https://github.com/nolboo/nolboo.github.io/wiki#static--write)
 * [HTML & CSS](https://github.com/nolboo/nolboo.github.io/wiki#html--css)
     - [Typography](https://github.com/nolboo/nolboo.github.io/wiki#typography)
     - [Mobile](https://github.com/nolboo/nolboo.github.io/wiki#mobile)
