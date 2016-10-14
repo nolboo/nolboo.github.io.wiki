@@ -8,7 +8,9 @@
 
 [어려운 것을 쉽게 배우는 방법 : 슈퍼 파워를 장착하기 위한 3단계 학습법](http://www.moreagile.net/2016/02/learning-new-stuff.html) - 원문 : [The Easy Way To Learn Hard Stuff — Learning New Stuff — Medium](https://medium.com/learning-new-stuff/a-simple-technique-to-learn-hard-stuff-ffaa7879bf7c#.5xa46rdoe)
 
-## 블로그
+## Static & Write
+
+[Vim 텍스트 개체: 궁극의 가이드](https://nolboo.kim/blog/2016/10/13/vim-text-objects-definitive-guide/) - 원문 : [Vim Text Objects: The Definitive Guide](http://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/)
 
 [Jekyll • 심플하고 블로그 지향적인 정적 사이트](http://jekyllrb-ko.github.io/) - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
 
