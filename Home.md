@@ -833,6 +833,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[The 4 H’s of Writing Error Messages - 에러메시지 작성의 원칙, 4H](http://story.pxd.co.kr/1128) - 원문 : [The 4 H's of Writing Error Messages - UXmas - Wishing you a great experience through the festive season!](http://uxmas.com/2012/the-4-hs-of-writing-error-messages)
+
 [회원 가입을 유도하는 UX 전략](https://brunch.co.kr/@ebprux/26) - 원문 : [How to Craft Effective Registration — UX Planet](https://uxplanet.org/how-to-craft-effective-registration-f27caf633936#.l8zlxmfn9)
 
 [디자인 쉽게 정리하기](https://brunch.co.kr/@ultra0034/33) - 원문 : [How to Declutter your Design — WDstack — Medium](https://medium.com/wdstack/how-to-declutter-your-design-88cbd9e45015?ref=webdesignernews.com#.t26tzrs5p)
