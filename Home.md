@@ -835,6 +835,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[스케치 활용 등 UX 디자인의 26 Steps 노하우 공개](https://brunch.co.kr/@ebprux/159) - 원문 : [26 Steps of Product & Dashboard Design – Design + Sketch App – Medium](https://medium.com/sketch-app-sources/26-steps-of-product-dashboard-design-c97af84c4146#.mku1dchtb)
+
 [The 4 H’s of Writing Error Messages - 에러메시지 작성의 원칙, 4H](http://story.pxd.co.kr/1128) - 원문 : [The 4 H's of Writing Error Messages - UXmas - Wishing you a great experience through the festive season!](http://uxmas.com/2012/the-4-hs-of-writing-error-messages)
 
 [회원 가입을 유도하는 UX 전략](https://brunch.co.kr/@ebprux/26) - 원문 : [How to Craft Effective Registration — UX Planet](https://uxplanet.org/how-to-craft-effective-registration-f27caf633936#.l8zlxmfn9)
