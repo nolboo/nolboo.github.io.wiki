@@ -18,6 +18,8 @@
 
 ## HTML & CSS
 
+[Accelerated Mobile Pages Project](https://www.ampproject.org/ko/docs/guides/responsive_amp) - 원문 : [Accelerated Mobile Pages Project](https://www.ampproject.org/docs/guides/responsive_amp)
+
 [당신은 모를 수도 있는 CSS의 7가지 단위](https://webdesign.tutsplus.com/ko/articles/7-css-units-you-might-not-know-about--cms-22573) - 원문 : [7 CSS Units You Might Not Know About](https://webdesign.tutsplus.com/articles/7-css-units-you-might-not-know-about--cms-22573?ec_unit=translation-info-language)
 
 [[번역] BEM으로 사고하기 - BEM 문법 익히기 | 웹으로 말하기](http://mytory.net/html-css-js/2015/05/07/mindbemding-getting-your-head-round-bem-syntax.html) - 원문 : [MindBEMding – getting your head ’round BEM syntax – CSS Wizardry – CSS, OOCSS, front-end architecture, performance and more, by Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
