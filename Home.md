@@ -44,8 +44,6 @@
 
 [종합 안내: Rem 그리고 Em, 언제 써야 할까](http://webdesign.tutsplus.com/ko/tutorials/comprehensive-guide-when-to-use-em-vs-rem--cms-23984) - 원문 : [Comprehensive Guide: When to Use Em vs. Rem - Tuts+ Web Design Tutorial](http://webdesign.tutsplus.com/tutorials/comprehensive-guide-when-to-use-em-vs-rem--cms-23984)
 
-[당신은 모를 수도 있는 CSS의 7가지 단위](http://webdesign.tutsplus.com/ko/articles/7-css-units-you-might-not-know-about--cms-22573) - 원문 : [7 CSS Units You Might Not Know About - Tuts+ Web Design Article](http://webdesign.tutsplus.com/articles/7-css-units-you-might-not-know-about--cms-22573)
-
 [웹 개발자의 10가지 흔한 실수](http://code.tutsplus.com/ko/articles/10-common-web-developer-mistakes--cms-24791) - 원문 : [10 Common Web Developer Mistakes - Tuts+ Code Article](http://code.tutsplus.com/articles/10-common-web-developer-mistakes--cms-24791)
 
 [기본 이전의 기초지식 - Back to Basics CSS 2015-08-30](http://techhtml.github.io/TR/#/) - 원문 : [基本の前の基礎知識 - Back to Basics CSS 2015-08-30](http://unformedbuilding.com/slide/back-to-basics-2015-08-30/#/)
@@ -840,6 +838,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 [스칼라로 전환](http://blog.seoh.xyz/2015/01/18/transitioning-to-scala/) - 원문 : [Transitioning to Scala — Medium](https://medium.com/@kvnwbbr/transitioning-to-scala-d1818f25b2b7#.hoxduze0h)
 
 ## UI &amp; UX
+
+[신은 디테일 안에 있다](https://medium.com/@steadyslow/god-is-in-the-details-korean-554111031388#.u96jvz3a3) - 원문 : [“God is in the details.”](https://medium.com/prevue-app/god-is-in-the-details-bc3a9a9a5d88#.oxkgnfpc9)
 
 [스케치 활용 등 UX 디자인의 26 Steps 노하우 공개](https://brunch.co.kr/@ebprux/159) - 원문 : [26 Steps of Product & Dashboard Design – Design + Sketch App – Medium](https://medium.com/sketch-app-sources/26-steps-of-product-dashboard-design-c97af84c4146#.mku1dchtb)
 
