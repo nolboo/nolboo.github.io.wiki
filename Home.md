@@ -889,6 +889,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## 경영
 
+[스타트업 아이디어](https://sangminpark.wordpress.com/2016/11/10/%ec%8a%a4%ed%83%80%ed%8a%b8%ec%97%85-%ec%95%84%ec%9d%b4%eb%94%94%ec%96%b4-%ec%a2%8b%ec%9d%80-%ea%b8%80/) - 원문 : [How to pick startup ideas](http://www.defmacro.org/2015/02/25/startup-ideas.html)
+
 [“자신의 정체성 최소화하기” by 폴 그레이엄](https://docs.google.com/document/d/1xbb5UAOR52sBGGVewLibYFcWw3jZZUdort_SMGYcTF0/mobilebasic) - 원문 : [Keep Your Identity Small](http://paulgraham.com/identity.html)
 
 [스타트업이 마케팅이 아닌 세일즈에 집중해야 하는 이유](http://bit.ly/1XEdO1x) - 원문 : [Jessica Livingston: Why Startups Need to Focus on Sales, Not Marketing - The Accelerators - WSJ](http://blogs.wsj.com/accelerators/2014/06/03/jessica-livingston-why-startups-need-to-focus-on-sales-not-marketing/)
