@@ -310,6 +310,12 @@
 
 [vue.js](http://kr.vuejs.org/) - 원문 : [vue.js](https://vuejs.org/)
 
+[Vuex · GitBook](https://vuex.vuejs.org/kr/) - 원문 : [Introduction · GitBook](https://vuex.vuejs.org/en/)
+
+[vue-router 2 · GitBook](https://router.vuejs.org/kr/) - 원문 : [Introduction · GitBook](https://router.vuejs.org/en/)
+
+[vue-loader · GitBook](https://vue-loader.vuejs.org/kr/) - 원문 : [Introduction · GitBook](https://vue-loader.vuejs.org/en/)
+
 #### React.js
 
 [Redux](http://dobbit.github.io/redux/index.html) - 원문 : [Redux](http://redux.js.org/)
