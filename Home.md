@@ -335,7 +335,7 @@
 [[NodeJS] 모두 알지만 모두 모르는 package.json](http://programmingsummaries.tistory.com/385) - 원문 : [package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
 
 [electron 공식 문서](https://github.com/atom/electron/tree/master/docs-translations/ko-KR)  
-[Electron 한국어 참조 문서](http://electron.prevl.org/) - 원문 : [electron docs](https://github.com/atom/electron/tree/master/docs)
+[Electron 한국어 참조 문서](https://www.gitbook.com/book/preco21/electron-docs/details) - 원문 : [electron docs](https://github.com/atom/electron/tree/master/docs)
 
 [스프링 데이터 엘라스틱서치](http://arahansa.github.io/docs_spring/elastic.html#1) - 원문 : [Spring Data Elasticsearch](http://docs.spring.io/spring-data/elasticsearch/docs/current/reference/html/)
 
