@@ -778,7 +778,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html) - 원문 : [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.html)
 
-[깃허브 치트시트](http://bit.ly/Qlmf2D) - 원문 : [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+[깃허브 치트시트](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ko.md) - 원문 : [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
 
 [대화형 Rebase](http://bit.ly/1mzFOTv) - 원문 : [Interactive rebase](https://help.github.com/articles/interactive-rebase)
 
