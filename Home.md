@@ -190,6 +190,8 @@
 
 ## Javascript
 
+[Clean Code concepts adapted for JavaScript - 한글 번역판](https://github.com/qkraudghgh/clean-code-javascript-ko) - 원문 : [ryanmcdermott/clean-code-javascript: Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+
 [ES6 비동기 프로그래밍](https://github.com/FEDevelopers/tech.description/wiki/%5BES6%5D-%EB%B9%84%EB%8F%99%EA%B8%B0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D) - 원문 : [24. Asynchronous programming (background)](http://exploringjs.com/es6/ch_async.html)
 
 [Understanding JavaScript Closures](http://happycodebox.blogspot.kr/search/label/Javascript) - 원문 : [Understanding JavaScript Closures – JavaScript, JavaScript…](https://javascriptweblog.wordpress.com/2010/10/25/understanding-javascript-closures/)
