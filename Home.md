@@ -18,6 +18,8 @@
 
 ## HTML & CSS
 
+[웹에서 SVG 사용하기](https://svgontheweb.com/ko/) - 원문 : [A Practical Guide to SVGs on the web](https://svgontheweb.com/)
+
 [Accelerated Mobile Pages Project](https://www.ampproject.org/ko/docs/guides/responsive_amp) - 원문 : [Accelerated Mobile Pages Project](https://www.ampproject.org/docs/guides/responsive_amp)
 
 [당신은 모를 수도 있는 CSS의 7가지 단위](https://webdesign.tutsplus.com/ko/articles/7-css-units-you-might-not-know-about--cms-22573) - 원문 : [7 CSS Units You Might Not Know About](https://webdesign.tutsplus.com/articles/7-css-units-you-might-not-know-about--cms-22573?ec_unit=translation-info-language)
