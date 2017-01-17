@@ -322,6 +322,8 @@
 
 [vue-loader · GitBook](https://vue-loader.vuejs.org/kr/) - 원문 : [Introduction · GitBook](https://vue-loader.vuejs.org/en/)
 
+[Vue.js를 쓸 때의 모범 사례에 대해서 생각해보다.](http://realignist.me/code/2017/01/17/vue-js-best-practice.html) - 원문 : [Vue.jsを使う際のベストプラクティスについて考える - Qiita](http://qiita.com/edwardkenfox/items/6f4aa591485d2a270841)
+
 #### React.js
 
 [Redux](http://dobbit.github.io/redux/index.html) - 원문 : [Redux](http://redux.js.org/)
