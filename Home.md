@@ -18,6 +18,8 @@
 
 ## HTML & CSS
 
+[html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.ko.md) - 원문 : [html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.md)
+
 [웹에서 SVG 사용하기](https://svgontheweb.com/ko/) - 원문 : [A Practical Guide to SVGs on the web](https://svgontheweb.com/)
 
 [Accelerated Mobile Pages Project](https://www.ampproject.org/ko/docs/guides/responsive_amp) - 원문 : [Accelerated Mobile Pages Project](https://www.ampproject.org/docs/guides/responsive_amp)
