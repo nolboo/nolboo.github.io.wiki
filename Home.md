@@ -328,6 +328,10 @@
 
 #### React.js
 
+[TDD기반 React,Redux,Immutable 시작하기 (1)](https://github.com/FEDevelopers/tech.description/wiki/TDD%EA%B8%B0%EB%B0%98-React,Redux,Immutable-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-(1)) - 원문 : [Getting Started with React, Redux and Immutable: a Test-Driven Tutorial (Part 1) | Theodo](http://www.theodo.fr/blog/2016/03/getting-started-with-react-redux-and-immutable-a-test-driven-tutorial-part-1/)
+
+[TDD기반 React,Redux,Immutable 시작하기 (2)](https://github.com/FEDevelopers/tech.description/wiki/TDD%EA%B8%B0%EB%B0%98-React,Redux,Immutable-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-(2)) - 원문 : [Getting Started with React, Redux and Immutable: a Test-Driven Tutorial (Part 2) | Theodo](http://www.theodo.fr/blog/2016/03/getting-started-with-react-redux-and-immutable-a-test-driven-tutorial-part-2/)
+
 [Redux](http://dobbit.github.io/redux/index.html) - 원문 : [Redux](http://redux.js.org/)
 
 [Flux 패턴을 이용한 간단한 React 어플리케이션 만들어보기](https://jiyeonseo.github.io/dev/Building-A-Simple-React-Application-Using-The-Flux-Pattern/) - 원문 : [Building A Simple React Application Using The Flux Pattern: A Step-By-Step Guide | Tony Spiro](http://tonyspiro.com/building-a-simple-react-application-using-the-flux-pattern/)
