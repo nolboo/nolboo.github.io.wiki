@@ -16,6 +16,8 @@
 
 [Harp로 블로그 만들기](http://j.mp/174gpKP) - 원문 : [Start a blog with Harp](http://kennethormandy.com/journal/start-a-blog-with-harp)
 
+[좋은 글쓰기를 위한 수칙 10가지](http://1boon.kakao.com/bookclub/write1) - 원문 : [Ten Rules of Writing | Literary Hub](http://lithub.com/ten-rules-of-writing/)
+
 ## HTML & CSS
 
 [html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.ko.md) - 원문 : [html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.md)
