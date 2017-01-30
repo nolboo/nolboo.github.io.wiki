@@ -58,7 +58,7 @@
 
 [반응형 웹사이트를 위한 검색엔진 최적화](http://bit.ly/1Io8Tf3) - 원문 : [SEO For Responsive Websites – Smashing Magazine](http://www.smashingmagazine.com/2013/11/15/seo-for-responsive-websites/)
 
-[더 나은 SEO를 위해 알기쉬운 사이트 구조 작성하기](http://elegantcoder.com/site-structure-seo) - 원문 : [Intelligent site structure for better SEO!](http://dev.opera.com/articles/view/intelligent-site-structure-for-better-se/)
+[더 나은 SEO를 위해 알기쉬운 사이트 구조 작성하기](http://elegantcoder.com/site-structure-seo) - 원문 : [Site Structure used intelligently for Better SEO - Yoast](https://yoast.com/site-structure-seo/)
 
 [Code Guide by @mdo / 한국어 번역](http://code-guide.aliencube.org/) - 원문 : [Code Guide by @mdo](http://codeguide.co/)
 
@@ -76,9 +76,9 @@
 
 [Sass의 @extend로 부트스트랩을 시맨틱하게 확장하기](http://www.webactually.co.kr/archives/12127) - 원문 : [Using Sass To Semantically @extend Bootstrap](http://www.sitepoint.com/sass-semantically-extend-bootstrap/)
 
-[CSS와 황금비율, CSS로 표현하는 한계는?](http://www.designlog.org/2512463) - 원문 : [CSS AND THE GOLDEN RATIO](http://dvncan.com/2013/10/28/css-and-the-golden-ratio.html)
+[CSS와 황금비율, CSS로 표현하는 한계는?](http://www.designlog.org/2512463) - 원문 : [CSS AND THE GOLDEN RATIO](http://dvncan.com/2013/10/28/css-and-the-golden-ratio.html) 링크 소실.
 
-[큰 스크린 살펴보기](http://j.mp/1fd4RVu "12/9") - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
+[큰 스크린 살펴보기](http://j.mp/1fd4RVu) - 원문 : [Surveying the Big Screen](http://alistapart.com/article/surveying-the-big-screen)
 
 [부트스트랩 3 한글 번역](http://bootstrapk.com/) - 원문 : [Bootstrap](http://getbootstrap.com/)
 
@@ -86,7 +86,7 @@
 
 [불필요한 페인트 회피하기: Animated GIF 에디션](http://www.html5rocks.com/ko/tutorials/speed/animated-gifs/) - 원문 : [Avoiding Unnecessary Paints: Animated GIF Edition](http://www.html5rocks.com/en/tutorials/speed/animated-gifs/)
 
-[HTML, CSS, JavaScript 의 의존성 줄이기](http://j.mp/16FrHhA) - 원문 : [Decoupling Your HTML, CSS, and JavaScript](http://philipwalton.com/articles/decoupling-html-css-and-javascript/)
+[HTML, CSS, JavaScript 의 의존성 줄이기](https://www.evernote.com/l/ABAwHOGt_KpJFreUejxQ63yUgYUsqn-508Y) - 원문 : [Decoupling Your HTML, CSS, and JavaScript](http://philipwalton.com/articles/decoupling-html-css-and-javascript/)
 
 [MDN CSS 기술문서 모음](http://j.mp/1aupjhz) - 원문 : [MDN - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
@@ -110,7 +110,7 @@
 
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/) - 원문 : [Learn CSS Layout](http://learnlayout.com/)
 
-[CSS 에서 마이너스 마진 사용하기](http://j.mp/17JoZdh) - 원문 : [The Definitive Guide to Using Negative Margins](http://coding.smashingmagazine.com/2009/07/27/the-definitive-guide-to-using-negative-margins/)
+[CSS 에서 마이너스 마진 사용하기](https://www.evernote.com/l/ABDMgyIHJHlE54BTCPVTSTkqhpLax665rEw) - 원문 : [The Definitive Guide to Using Negative Margins](http://coding.smashingmagazine.com/2009/07/27/the-definitive-guide-to-using-negative-margins/)
 
 [HTML & CSS 초보자 가이드 - 1강 : 용어, 문법, 소개](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-1-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 1 : Terminology, Syntax, & Introduction](http://learn.shayhowe.com/html-css/terminology-syntax-intro)
 
@@ -118,11 +118,11 @@
 
 [HTML & CSS 초보자 가이드 - 3강 : Box Model & Positioning](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-3-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 3 : Box Model & Positioning](http://learn.shayhowe.com/html-css/box-model)
 
-[HTML & CSS 초보자 가이드 - 5강 : 백그라운드와 그라디언트](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-5-slash-10/) - 원문 : [A Beginner’s Guide to HTML & CSS – LESSON 5 : Backgrounds & Gradients](http://learn.shayhowe.com/html-css/backgrounds-gradients)
+[HTML & CSS 초보자 가이드 - 5강 : 백그라운드와 그라디언트](http://nolboo.github.io/blog/2013/07/22/beginners-guide-to-html-and-css-5-slash-10/) - 원문 : [Setting Backgrounds & Gradients - Learn to Code HTML & CSS](http://learn.shayhowe.com/html-css/setting-backgrounds-and-gradients/)
 
 [정말 읽기 쉬운 코드를 작성하는 최우선 15가지+ 최고의 방법](http://mytory.net/archives/1098) - 원문 : [Top 15+ Best Practices for Writing Super Readable Code](http://net.tutsplus.com/tutorials/html-css-techniques/top-15-best-practices-for-writing-super-readable-code/)
 
-[웹사이트 속도 개선을 위한 팁들](http://j.mp/GQJixY) - 원문 : [Web Assets - Tips for Better Organization and Performance](http://hub.tutsplus.com/tutorials/web-assets-tips-for-better-organization-and-performance--net-33950)
+[웹사이트 속도 개선을 위한 팁들](https://www.evernote.com/l/ABBPz69NTzJGc65JQz0TCfW-zy1VehVp-24) - 원문 : [Web Assets - Tips for Better Organization and Performance](http://hub.tutsplus.com/tutorials/web-assets-tips-for-better-organization-and-performance--net-33950)
 
 [외국의 어느 웹 개발자가 밝히는 HTML5 웹개발자로써의 로드맵](http://www.html5korea.co.kr/html5programming/764) - 원문 : [Would you recommend starting from HTML5 & CSS3 for beginners?](http://stackoverflow.com/questions/4744906/would-you-recommend-starting-from-html5-css3-for-beginners)
 
