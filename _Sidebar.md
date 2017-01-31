@@ -13,7 +13,7 @@
       * [Angular.js](https://github.com/nolboo/nolboo.github.io/wiki#angularjs)
       * [Ember.js](https://github.com/nolboo/nolboo.github.io/wiki#emberjs)
       * [Backbone.js](https://github.com/nolboo/nolboo.github.io/wiki#backbonejs)
-* [Go](https://github.com/nolboo/nolboo.github.io/wiki#go)
+* [Golang](https://github.com/nolboo/nolboo.github.io/wiki#golang)
 * [Ruby](https://github.com/nolboo/nolboo.github.io/wiki#ruby)
     - [Rails](https://github.com/nolboo/nolboo.github.io/wiki#rails)
 * [PHP](https://github.com/nolboo/nolboo.github.io/wiki#php)
