@@ -441,6 +441,8 @@
 
 ## Go
 
+[Go by Example](https://mingrammer.com/gobyexample/) - 원문 : [Go by Example](https://gobyexample.com/)
+
 [GO에서 애플리케이션 설계하기](https://mingrammer.com/translation-structuring-applications-in-go) - 원문 : [Structuring Applications in Go – Medium](https://medium.com/@benbjohnson/structuring-applications-in-go-3b04be4ff091#.y3o9ktt4g)
 
 [EffectiveGo - golang-korea - Go언어 잘 사용하는 방법](https://code.google.com/p/golang-korea/wiki/EffectiveGo) - 원문 : [Effective Go - The Go Programming Language](https://golang.org/doc/effective_go.html)
