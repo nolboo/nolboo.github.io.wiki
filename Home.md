@@ -439,7 +439,9 @@
 
 [Gulp.js 한국어 참조 문서](https://github.com/preco21/gulp-docs-ko) - 원문 : [Gulp Documentation](https://github.com/gulpjs/gulp/tree/master/docs) 
 
-## Go
+## Golang
+
+[Go 프로그래밍 입문](http://codingnuri.com/golang-book/) - 원문 : [An Introduction to Programming in Go | Go Resources](http://www.golang-book.com/books/intro)
 
 [Go by Example](https://mingrammer.com/gobyexample/) - 원문 : [Go by Example](https://gobyexample.com/)
 
