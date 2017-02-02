@@ -517,6 +517,8 @@
 
 ## Python
 
+[이터레이터와 제너레이터](https://mingrammer.com/translation-iterators-vs-generators) - 원문 : [Iterables vs. Iterators vs. Generators » nvie.com](http://nvie.com/posts/iterators-vs-generators/)
+
 [파이썬 리스트 vs. 튜플](http://www.haruair.com/blog/3725) - 원문 : [Ned Batchelder: Lists vs. Tuples](http://nedbatchelder.com/blog/201608/lists_vs_tuples.html)
 
 [파이썬을 배우는 최고의 방법](http://nolboo.github.io/blog/2014/08/10/the-best-way-to-learn-python/) - 원문 : [The Best Way to Learn Python - Tuts+ Code Article](http://code.tutsplus.com/articles/the-best-way-to-learn-python--net-26288)
