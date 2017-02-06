@@ -168,8 +168,6 @@
 
 ### Mobile
 
-[왜 나는 리액트 네이티브 개발자가 되지 않았나?](http://canapio.tistory.com/73) - 원문 : [Why I'm not a React Native Developer](https://arielelkin.github.io/articles/why-im-not-a-react-native-developer.html)
-
 [Android Application Architecture](https://medium.com/@jason_kim/android-application-architecture-%EB%B2%88%EC%97%AD-4134d20b2781) - 원문 : [Android Application Architecture — ribot labs — Medium](https://medium.com/ribot-labs/android-application-architecture-8b6e34acda65)
 
 [당신의 HTML5 사이트를 “모바일화”하기](http://gc8134.tistory.com/40) - 원문 : [“Mobifying” Your HTML5 Site](http://www.html5rocks.com/en/mobile/mobifying/)
@@ -330,6 +328,8 @@
 
 #### React.js
 
+[리액티브 프로그래밍 대 리액티브 시스템](http://blog.lespinside.com/reactive-programming-versus-reactive-systems/) - 원문 : [Reactive Programming versus Reactive Systems](https://www.lightbend.com/reactive-programming-versus-reactive-systems)
+
 [리액트 죽음의 다섯 손가락. 이 다섯 가지 개념을 마스터 한 다음 리액트를 마스터하라](https://www.vobour.com/book/view/fzfscDgHWQDeqr3B5) - 원문 : [React’s Five Fingers of Death. Master these five concepts, then master React.](https://medium.freecodecamp.com/the-5-things-you-need-to-know-to-understand-react-a1dbd5d114a3#.o0w785e1v)
 
 [TDD기반 React,Redux,Immutable 시작하기 (1)](https://github.com/FEDevelopers/tech.description/wiki/TDD%EA%B8%B0%EB%B0%98-React,Redux,Immutable-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-(1)) - 원문 : [Getting Started with React, Redux and Immutable: a Test-Driven Tutorial (Part 1) | Theodo](http://www.theodo.fr/blog/2016/03/getting-started-with-react-redux-and-immutable-a-test-driven-tutorial-part-1/)
@@ -343,6 +343,8 @@
 [React.js를 이해하다](http://bit.ly/1JwB2ju) - 원문 : [一人React.js Advent Calendar 2014 - Qiita](http://qiita.com/advent-calendar/2014/reactjs)
 
 [시작해보기 | React](http://reactkr.github.io/react/docs/getting-started-ko-KR.html) - 원문 : [React Native | A framework for building native apps using React](https://facebook.github.io/react-native/docs/getting-started.html)
+
+[왜 나는 리액트 네이티브 개발자가 되지 않았나?](http://canapio.tistory.com/73) - 원문 : [Why I'm not a React Native Developer](https://arielelkin.github.io/articles/why-im-not-a-react-native-developer.html)
 
 #### Node.js
 
