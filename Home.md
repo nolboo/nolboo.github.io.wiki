@@ -517,6 +517,8 @@
 
 ## Python
 
+[중급 파이썬: 파이썬 팁들](https://ddanggle.gitbooks.io/interpy-kr/) - 원문 : [Intermediate Python — Python Tips 0.1 documentation](http://book.pythontips.com/en/latest/)
+
 [이터레이터와 제너레이터](https://mingrammer.com/translation-iterators-vs-generators) - 원문 : [Iterables vs. Iterators vs. Generators » nvie.com](http://nvie.com/posts/iterators-vs-generators/)
 
 [파이썬 리스트 vs. 튜플](http://www.haruair.com/blog/3725) - 원문 : [Ned Batchelder: Lists vs. Tuples](http://nedbatchelder.com/blog/201608/lists_vs_tuples.html)
