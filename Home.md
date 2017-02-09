@@ -823,7 +823,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [글쓰기를 위한 GitHub](http://j.mp/17VuDZQ "9/10") - 원문 : [Github For Writers](http://madebyloren.com/github-for-writers)
 
-[Git 은 어떻게 동작하는가? - Git from the bottom up](http://j.mp/18xm9qy) - 원문 : [Git from the bottom up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+[Git은 어떻게 동작하는가? - Google Play 북](https://play.google.com/store/books/details/John_Wiegley_Git%EC%9D%80_%EC%96%B4%EB%96%BB%EA%B2%8C_%EB%8F%99%EC%9E%91%ED%95%98%EB%8A%94%EA%B0%80?id=QR3BhpxgnCgC) - 원문 : [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/)
 
 [Pro Git book v2](http://git-scm.com/book/ko/v2) - 원문 : [Pro Git book v2](http://git-scm.com/book/en/v2)
 
