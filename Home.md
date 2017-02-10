@@ -881,6 +881,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[프로토타입 첫걸음](https://brunch.co.kr/@ebprux/418) - 원문 : [What Is a Prototype: A Guide to Functional UX](https://www.uxpin.com/studio/blog/what-is-a-prototype-a-guide-to-functional-ux/)
+
 [신은 디테일 안에 있다](https://medium.com/@steadyslow/god-is-in-the-details-korean-554111031388#.u96jvz3a3) - 원문 : [“God is in the details.”](https://medium.com/prevue-app/god-is-in-the-details-bc3a9a9a5d88#.oxkgnfpc9)
 
 [스케치 활용 등 UX 디자인의 26 Steps 노하우 공개](https://brunch.co.kr/@ebprux/159) - 원문 : [26 Steps of Product & Dashboard Design – Design + Sketch App – Medium](https://medium.com/sketch-app-sources/26-steps-of-product-dashboard-design-c97af84c4146#.mku1dchtb)
