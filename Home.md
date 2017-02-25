@@ -10,8 +10,13 @@
 
 ## Static & Write
 
+[Vim을 시작하는 법](https://nolboo.kim/blog/2017/02/24/getting-started-with-vim/) - 원문 : [Getting started with Vim](http://lucapette.me/getting-started-with-vim)
+
 [Vim 텍스트 개체: 궁극의 가이드](https://nolboo.kim/blog/2016/10/13/vim-text-objects-definitive-guide/) - 원문 : [Vim Text Objects: The Definitive Guide](http://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/)
 
+[Vim에 대해 점진적으로 학습하기](http://www.mimul.com/pebble/default/2014/07/15/1405420918073.html) - 원문 : [YBlog - Learn Vim Progressively](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)
+
+[Vim의 탭은 그렇게 쓰는 게 아니다. 버퍼와 탭의 사용법](http://bakyeono.net/post/2015-08-13-vim-tab-madness-translate.html) - 원문 : [Vim Tab Madness. Buffers vs Tabs](http://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
 [Jekyll • 심플하고 블로그 지향적인 정적 사이트](http://jekyllrb-ko.github.io/) - 원문 : [Jekyll • Simple, blog-aware, static sites](http://jekyllrb.com/)
 
 [Harp로 블로그 만들기](http://j.mp/174gpKP) - 원문 : [Start a blog with Harp](http://kennethormandy.com/journal/start-a-blog-with-harp)
@@ -674,10 +679,6 @@
 [마이크로서비스 트레이드오프](http://haruair.com/blog/3066) - 원문 : [Microservice Trade-Offs](http://martinfowler.com/articles/microservice-trade-offs.html)
 
 [프로그래밍은 왜 어려울까요?](https://medium.com/@cookatrice/why-programming-is-difficult-7a98524fa5c2) - 원문 : [Why Programming is Difficult](http://joearms.github.io/2014/02/07/why-programming-is-difficult.html)
-
-[Vim에 대해 점진적으로 학습하기](http://www.mimul.com/pebble/default/2014/07/15/1405420918073.html) - 원문 : [YBlog - Learn Vim Progressively](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)
-
-[Vim의 탭은 그렇게 쓰는 게 아니다. 버퍼와 탭의 사용법](http://bakyeono.net/post/2015-08-13-vim-tab-madness-translate.html) - 원문 : [Vim Tab Madness. Buffers vs Tabs](http://joshldavis.com/2014/04/05/vim-tab-madness-buffers-vs-tabs/)
 
 [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line/blob/master/README-ko.md) - 원문 : [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
 
