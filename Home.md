@@ -883,6 +883,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## UI &amp; UX
 
+[UI 디자인에서 영문 타이포그래피 잘 쓰는 법](http://slowalk.tistory.com/m/2494) - 원문 : [How to use typography in UI Design](https://blog.prototypr.io/how-to-use-typography-in-ui-design-ce045fa4ff2e#.3l8yrdwcq)
+
 [프로토타입 첫걸음](https://brunch.co.kr/@ebprux/418) - 원문 : [What Is a Prototype: A Guide to Functional UX](https://www.uxpin.com/studio/blog/what-is-a-prototype-a-guide-to-functional-ux/)
 
 [신은 디테일 안에 있다](https://medium.com/@steadyslow/god-is-in-the-details-korean-554111031388#.u96jvz3a3) - 원문 : [“God is in the details.”](https://medium.com/prevue-app/god-is-in-the-details-bc3a9a9a5d88#.oxkgnfpc9)
