@@ -625,6 +625,8 @@
 
 ## 기타(아직 분류하기 애매한 것들)
 
+[좋은 코딩을 위한 13 가지 간단한 규칙](https://mingrammer.com/translation-13-simple-rules-for-good-coding) - 원문 : [13 Simple Rules for Good Coding (from my 15 years of experience)](https://hackernoon.com/few-simple-rules-for-good-coding-my-15-years-experience-96cb29d4acd9)
+
 [확장하기 쉬운 코드가 아니라 삭제하기 쉬운 코드를 작성하자](https://harfangk.github.io/2016/10/30/write-code-that-is-easy-to-delete-not-easy-to-extend-ko.html) - 원문 : [Write code that is easy to delete, not easy to... — programming is terrible](http://programmingisterrible.com/post/139222674273/write-code-that-is-easy-to-delete-not-easy-to)
 
 [웹기술의 부상으로 인한 개발팀의 도전과제 보고서](https://medium.com/@manyoung/%EC%9B%B9%EA%B8%B0%EC%88%A0%EC%9D%98-%EB%B6%80%EC%83%81%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EA%B0%9C%EB%B0%9C%ED%8C%80%EC%9D%98-%EB%8F%84%EC%A0%84%EA%B3%BC%EC%A0%9C-9cd8e069ef24#.qacchc1dp) - 원문 : [The Rise of Web Technology](http://pages.sencha.com/Forrester_Research.html)
