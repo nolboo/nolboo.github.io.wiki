@@ -320,6 +320,10 @@
 
 [자바스크립트 클로저 쉽게 이해하기](http://chanlee.github.io/post/understand-javascript-closure/) - 원문 : [Understand JavaScript Closures With Ease](http://javascriptissexy.com/understand-javascript-closures-with-ease/) 
 
+### Typescript
+
+[TypeScript를 무서워하지 않아도 되는 이유](http://han41858.tistory.com/14?refer=%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%8A%A4%EB%9F%BD%EB%8B%A4) - 원문 : [Why You Shouldn’t Be Scared of TypeScript | Scotch](https://scotch.io/tutorials/why-you-shouldnt-be-scared-of-typescript)
+
 ### Framework
 
 #### Vue.js
@@ -436,6 +440,8 @@
 [주석 번역 Groc 적용 버전](http://zziuni.github.io/backbone.js-kr/backbone.html) - 원문 : [Backbone.js](http://backbonejs.org/)
 
 [Backbone.js by example - Part 1](http://dogfeet.github.io/articles/2012/backbonejs-by-example.html) - 원문 : [Backbone.js by example - Part 1](http://www.sinbadsoft.com/blog/backbone-js-by-example-part-1/)
+
+
 
 #### Flux
 
