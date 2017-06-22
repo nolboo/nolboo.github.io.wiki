@@ -328,6 +328,8 @@
 
 #### Vue.js
 
+[Vue.js 컴포넌트 스타일 가이드](https://pablohpsilva.github.io/vuejs-component-style-guide/#/korean) - 원문 : [Vue.js Component Style Guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/)
+
 [vue.js](http://kr.vuejs.org/) - 원문 : [vue.js](https://vuejs.org/)
 
 [Vuex · GitBook](https://vuex.vuejs.org/kr/) - 원문 : [Introduction · GitBook](https://vuex.vuejs.org/en/)
