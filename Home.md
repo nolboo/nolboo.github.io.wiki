@@ -814,6 +814,8 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 ## Git
 
+[Git 팁 모음집](https://github.com/mingrammer/git-tips#20%EA%B0%9C-%EB%82%B4%EC%99%B8%EC%9D%98-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%A1%9C-git-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0) - 원문 : [git-tips/tips: Most commonly used git tips and tricks.](https://github.com/git-tips/tips)
+
 [GitHub로 남의 프로젝트에 감놓고 배놓기](http://dogfeet.github.io/articles/2012/how-to-github.html) - 원문 : [How to GitHub: Fork, Branch, Track, Squash and Pull Request - Gun.io](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
 
 [Git을 이용한 협업 워크플로우 배우기](http://blog.appkr.kr/learn-n-think/comparing-workflows/) - 원문 : [Git Workflows and Tutorials | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/)
