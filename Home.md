@@ -202,6 +202,8 @@
 
 ## Javascript
 
+[서비스 워커(Service Worker) 정체가 뭐니? - Gibberishes](https://b.limminho.com/archives/1384) - 원문 : [Service Worker, what are you? - Mariko Kosaka](https://kosamari.com/notes/Service-Worker-what-are-you)
+
 [You Don't Need jQuery](https://github.com/oneuijs/You-Dont-Need-jQuery/blob/master/README.ko-KR.md) - 원문 : [You Don't Need jQuery](https://github.com/oneuijs/You-Dont-Need-jQuery/blob/master/README.md)
 
 [Clean Code concepts adapted for JavaScript - 한글 번역판](https://github.com/qkraudghgh/clean-code-javascript-ko) - 원문 : [ryanmcdermott/clean-code-javascript: Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
