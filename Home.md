@@ -477,6 +477,8 @@
 
 ## Ruby
 
+[루비에서 상속을 피하는 방법 « Scratching code](https://emaren84.github.io/blog/archivers/how-to-avoid-inheritance-in-ruby-kor) - 원문 : [How to avoid inheritance in Ruby? – Michał Konarski](http://mjk.space/how-to-avoid-inheritance-in-ruby/)
+
 [루비 블록을 5분 이내에 마스터하기](https://emaren84.github.io/blog/archivers/mastering-ruby-blocks-in-less-than-5minutes-kor) - 원문 : [Mastering ruby blocks in less than 5 minutes](https://mixandgo.com/blog/mastering-ruby-blocks-in-less-than-5-minutes)
 
 [루비로 시작하는 프로그래밍](https://opentutorials.org/module/11) - 원문 : [Learn to Program, by Chris Pine](https://pine.fm/LearnToProgram/)
