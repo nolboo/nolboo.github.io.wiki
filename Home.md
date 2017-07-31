@@ -669,6 +669,8 @@
 
 [클로저 디자인 패턴](http://clojure.or.kr/docs/clojure-and-gof-design-patterns.html) - 원문 : [Clojure Design Patterns](http://mishadoff.com/blog/clojure-design-patterns/)
 
+[Elixir School 한국어판 · Elixir School](https://elixirschool.com/ko/) - 원문 : [Elixir School](https://elixirschool.com/en/)
+
 [elixir-lang.github.com/getting_started at translate-into-korean](https://github.com/changminjeon/elixir-lang.github.com/tree/translate-into-korean/getting_started) - 원문 : [Introduction - Elixir](http://elixir-lang.org/getting-started/introduction.html)
 
 [프로그래머가 되는 방법: 짧고 폭넓고 개인적인 요약](https://wiki.kldp.org/wiki.php/HowToBeAProgrammer) - 원문 : [How to be a Programmer: A Short, Comprehensive, and Personal Summary](https://github.com/braydie/HowToBeAProgrammer)
