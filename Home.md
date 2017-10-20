@@ -26,6 +26,8 @@
 
 ## HTML & CSS
 
+[CSS에 대한 깊은 이해: 폰트 매트릭스, line-height와 vertical-align](http://wit.nts-corp.com/2017/09/25/4903) - 원문 : [Deep dive CSS: font metrics, line-height and vertical-align - Vincent De Oliveira](http://iamvdo.me/en/blog/css-font-metrics-line-height-and-vertical-align)
+
 [html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.ko.md) - 원문 : [html-best-practices](https://github.com/techhtml/html-best-practices/blob/master/README.md)
 
 [웹에서 SVG 사용하기](https://svgontheweb.com/ko/) - 원문 : [A Practical Guide to SVGs on the web](https://svgontheweb.com/)
