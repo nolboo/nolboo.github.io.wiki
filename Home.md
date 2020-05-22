@@ -883,6 +883,7 @@ Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf)
 
 [리눅스와 Git을 싫어하게 된 리누스 토발즈 - 가짜 인터뷰](http://www.looah.com/article/view/1692) - 원문 : [Linus Torvalds goes off on Linux and Git](http://typicalprogrammer.com/?p=143)
 
+[좋은 git 커밋 메시지를 작성하기 위한 8가지 약속](https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/) - 원문 : [Linus Torvalds goes off on Linux and Git](https://chris.beams.io/posts/git-commit/)
 ## Java
 
 [안드로이드 앱이 메모리 누수(Leak)를 만드는 8가지 방법](http://sjava.net/?p=1865) - 원문 : [Eight Ways Your Android App Can Leak Memory](http://blog.nimbledroid.com/2016/05/23/memory-leaks.html)
